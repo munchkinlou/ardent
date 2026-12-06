@@ -189,7 +189,7 @@
   display: inline;
 }
 
-.faelynnt1 incon speak {
+.faelynnt1 incon speak, .faelynnt1 incon b, .faelynnt1 incon .mycode_b {
   display: inline;
   color: #a39eff;
   font-family: "Comfortaa", sans-serif;
