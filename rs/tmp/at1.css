@@ -2,9 +2,6 @@
 
 .at1 {
   --width: 750px;
-  --img: none;
-  --imgw: 100%;
-  --imgh: auto;
   --header: 450px;
   --bg: #1b2a3f;
   --fade: #1b2a3f;
@@ -13,14 +10,17 @@
   --boxborder: #9badc5;
   --radius: 0px;
   --bsize: 2px;
+  --shadow1: #000000;
+  --shadow2: #000000;
+  --img: none;
+  --imgw: 100%;
+  --imgh: auto;
   --font: 'Nunito Sans', sans-serif;
   --text: #e6edf5;
   --size: 12px;
   --speechfont: Georgia, serif;
   --speech: #b9d4f2;
   --speechsize: 13px;
-  --shadow1: #000000;
-  --shadow2: #000000;
 
   position: relative;
   width: var(--width);
@@ -37,7 +37,7 @@
   text-transform: uppercase;
 }
 .at1 credit:after {
-  content: ', template by andy';
+  content: ' | template by andy';
 }
 .at1 credit:empty:after {
   content: 'template by andy';
