@@ -1,177 +1,234 @@
-@import url('https://fonts.googleapis.com/css2?family=New+Rocker&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Grenze:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Amarante&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Grenze:ital,wght@0,100..900;1,100..900&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Sulphur+Point:wght@300;400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Love+Light&display=swap');
 
 .alucardt1 {
-	position: relative;
+  position: relative;
   width: 800px;
   margin: 20px auto 40px;
-  position: relative;
-  overflow: visible;
-  padding: 0;
-  background:transparent;
   box-sizing: border-box;
 }
-
-
 .alucardt1 credit {
+  display: block;
   position: absolute;
   bottom: -25px;
-  right: 0;
+  left: 0;
+  z-index: 10;
   width: 100%;
-  display:block;
-  text-align:center;
-  font-family: arial;
-  text-transform: uppercase;
+  text-align: right;
+  font-family: arial, sans-serif;
   font-size: 11px;
   font-weight: bold;
-  z-index: 10;
+  text-transform: uppercase;
 }
-
-.alucardt1_bor {
-  position: relative;
-  width: 100%;
-  background: linear-gradient(to bottom, #81592e, #4e3d24 90%);
-  padding: 3px;
-  box-sizing: border-box;
-  margin: 0 auto;
-
-  box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.8);
-}
-
-.alucardt1_con {
-  position: relative;
-  width: 100%;
-  padding: 650px 20px 50px;
-  box-sizing: border-box;
-  margin: 0 auto;
-  box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.5);
-
-  background: url('https://ik.imagekit.io/arl60/Ardent/personal/Alucard/__by_zilkesee_dkobmfi.png?updatedAt=1760249046942') no-repeat;
-  background-size: 110%;
-  background-position: 100% -100px;
-  background-attachment: local;
-}
-
-.alucardt1_con::before {
-  position:absolute;
-  content:'';
-  width:100%;
-  height:100%;
-  inset:0;
-
-  box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.8);
-  background: linear-gradient(to bottom, rgba(0,0,0,0) 580px, #1E0C06 700px, #150803);
-
-  z-index:1;
-}
-
-.alucardt1_con > * {
-  position: relative;
-  z-index: 2;
-}
-
-.alucardt1_incon {
-  position: relative;
-  overflow: hidden;
-  padding: 10px 20px;
-  width: 100%;
-  box-sizing: border-box;
-  background: linear-gradient(to bottom, rgba(0,0,0,0), rgba(39, 18, 10, 0.68));
-  text-align: justify;
-  font-family: "Sulphur Point", sans-serif;
-  font-weight: 400;
-  font-size: 12px;
-  color: #ffece7;
-  line-height: 1.2;
-  border: 1px solid;
-  border-image: linear-gradient(to bottom, rgba(0,0,0,0), #806653) 1;
-  border-top:none;
-}
-
-.alucardt1_incon speak, .alucardt1_incon car  {
-  color: #FFDC75;
-  font-family: "Grenze", serif;
-  font-weight: 400;
-  font-size: 16px;
-  text-align: center;
-  text-shadow: none;
-  line-height: 0.9;
-  filter: drop-shadow(0 0 3px rgba(0,0,0,0.8));
-}
-
-.alucardt1_speech {
+.alucardt1_bor,
+.alucardt1 bor {
   display: block;
   position: relative;
-  margin: 10px 0 -50px 0;
+  box-sizing: border-box;
+  padding: 3px;
+  background: linear-gradient(to bottom, #81592e, #4e3d24 90%);
+  box-shadow: 0 0 2px rgba(0, 0, 0, .8);
+}
+.alucardt1_con,
+.alucardt1 con {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  padding: 650px 20px 20px;
+  background: url('https://ik.imagekit.io/arl60/Ardent/personal/Alucard/__by_zilkesee_dkobmfi.png?updatedAt=1760249046942') 100% -100px / 110% no-repeat;
+  box-shadow: inset 0 0 10px rgba(0, 0, 0, .5);
+}
+.alucardt1_con:before,
+.alucardt1 con:before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background: linear-gradient(to bottom, transparent 580px, #1e0c06 700px, #150803);
+  box-shadow: inset 0 0 20px rgba(114, 54, 30, 0.69);
+}
+.alucardt1_incon,
+.alucardt1 incon {
+  display: block;
+  position: relative;
+  z-index: 2;
+  box-sizing: border-box;
+  overflow: hidden;
+  padding: 10px 20px;
+  border: 1px solid;
+  border-top: none;
+  border-image: linear-gradient(to bottom, transparent, #806653) 1;
+  background: linear-gradient(to bottom, transparent, rgb(58, 33, 23));
+  text-align: justify;
+  font-family: 'Sulphur Point', sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.2;
+  color: #ffece7;
+}
+.alucardt1 incon {padding: 10px 20px 0;}
+.alucardt1 speak, .alucardt1 car,
+.alucardt1 b, .alucardt1 .mycode_b {
+  font-family: 'Amarante', serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: .9;
+  text-shadow: none;
+  color: transparent;
+  -webkit-background-clip: text;
+          background-clip: text;
+  filter: drop-shadow(0 0 3px rgba(0, 0, 0, .8));
+}
+.alucardt1 speak, .alucardt1 b, .alucardt1 .mycode_b { background-image: linear-gradient(to bottom, #64bf99, #63e1d0); }
+.alucardt1 car, .alucardt1 b[car] { background-image: linear-gradient(to bottom, #eeae65, #f0790a); }
+.alucardt1 car, .alucardt1 b[car] {
+  font-family: 'Grenze', serif;
+  font-size: 16px;
+}
+.alucardt1_speech,
+.alucardt1 speech {
+  display: block;
+  position: relative;
+  z-index: 2;
+  margin: 5px 0 -20px;
+  padding-top: 5px;
   text-align: center;
 }
-
-.alucardt1_speech speak, .alucardt1_speech car {
-  display: inline;
-  font-family: "New Rocker", system-ui;
-  font-weight: 400;
-  text-shadow: none;
-  font-size: 30px;
-  line-height: 1.1;
-  filter: drop-shadow(0 0 3px rgba(0,0,0,0.8)) drop-shadow(0 0 2px rgba(0, 0, 0, 0.8));
-}
-
-.alucardt1_speech car {
-  font-size:25px;
-}
-
-.alucardt1_incon speak, .alucardt1_speech speak {
-  color: transparent;
-  background: linear-gradient(to bottom, #64bf99, #63e1d0);
-  -webkit-background-clip: text;
-  background-clip: text;
-}
-
-.alucardt1_incon car, .alucardt1_speech car {
-  color: transparent;
-  background: linear-gradient(to bottom, #eeae65, #f0790a);
-  -webkit-background-clip: text;
-  background-clip: text;
-}
-
-.alucardt1_speech::before {
+.alucardt1_speech:before,
+.alucardt1 speech:before {
   content: '';
   position: absolute;
   top: 0;
   left: 10px;
   width: 100%;
   height: 1.2px;
-  margin: 0px auto 0;
-  background: linear-gradient(to right, transparent, rgba(255, 255, 255, 0.5), transparent);
+  background: linear-gradient(to right, transparent, rgba(255, 255, 255, .5), transparent);
+}
+.alucardt1_speech speak, .alucardt1_speech car,
+.alucardt1 speech speak, .alucardt1 speech car,
+.alucardt1 speech b, .alucardt1 speech .mycode_b {
+  font-family: 'Love Light', cursive;
+  font-size: 50px;
+  line-height: 1.1;
+}
+.alucardt1_speech car,
+.alucardt1 speech car,
+.alucardt1 speech b[car] {
+  display: block;
+  margin-top: -20px;
+  padding-left: 55px;
+  font-size: 29px;
+  text-transform: lowercase;
+}
+
+.alucardt1 incon > b:nth-last-of-type(2):has(+ b[car]),
+.alucardt1 incon > b:last-of-type:not([car]) {
+  display: block;
+  position: relative;
+  margin: 10px 0 0;
+  padding: 20px 0 0;
+  text-align: center;
+  font-family: 'Love Light', cursive;
+  font-size: 50px;
+  line-height: 1.1;
+}
+.alucardt1 incon > b:nth-last-of-type(2):has(+ b[car]):before,
+.alucardt1 incon > b:last-of-type:not([car]):before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform:translateX(-50%);
+  width: 50%;
+  height: 1.2px;
+  background: linear-gradient(to right, transparent, rgb(192, 135, 58), transparent);
+}
+.alucardt1 incon > b[car]:last-of-type {
+  display: block;
+  margin: -20px 0 -15px;
+  padding-left: 55px;
+  text-align: center;
+  font-family: 'Love Light', cursive;
+  font-size: 29px;
+  line-height: 1.1;
+  text-transform: lowercase;
 }
 
 @media (max-width: 1200px) {
-
-.alucardt1 {
-  width: 100%;
-}
-
-.alucardt1_con {
-  padding: 0;
-  background:none;
-}
-
-  .alucardt1_con::before {
-    display: none;
+  .alucardt1 {
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    max-width: 450px;
+    margin: 20px 0 10px;
   }
-
-  .alucardt1_speech {
-  margin: 0 auto;
-}
-
-
-.alucardt1 credit {
-  position: relative;
-  inset:auto;
-  display:block;
-  transform: none;
-  margin-top:10px;
-}
-
+  .alucardt1_bor, .alucardt1 bor,
+  .alucardt1_con, .alucardt1 con,
+  .alucardt1_incon, .alucardt1 incon,
+  .alucardt1_speech, .alucardt1 speech {
+    position: static;
+    margin: 0;
+    padding: 0;
+    border: none;
+    border-radius: 0;
+    background: none;
+    box-shadow: none;
+    filter: none;
+    line-height: 1.2;
+  }
+  .alucardt1_img, .alucardt1 pic, .alucardt1 d,
+  .alucardt1 credit,
+  .alucardt1_con:before, .alucardt1 con:before,
+  .alucardt1_speech:before, .alucardt1 speech:before { display: none; }
+  .alucardt1_incon, .alucardt1 incon {
+    color: inherit;
+    text-shadow: none;
+  }
+  .alucardt1 speak, .alucardt1 car, .alucardt1 b, .alucardt1 b[car], .alucardt1 .mycode_b,
+  .alucardt1_speech speak, .alucardt1_speech car,
+  .alucardt1 speech speak, .alucardt1 speech car,
+  .alucardt1 speech b, .alucardt1 speech b[car], .alucardt1 speech .mycode_b {
+    display: inline;
+    margin: 0;
+    padding: 0;
+    font-family: 'Amarante', serif;
+    font-size: inherit;
+    font-weight: bold;
+    line-height: inherit;
+    text-transform: none;
+    color: inherit;
+    background: none;
+    filter: none;
+  }
+  .alucardt1 incon > b:nth-last-of-type(2):has(+ b[car]),
+.alucardt1 incon > b:last-of-type:not([car]),
+  .alucardt1 incon > b[car]:last-of-type {
+    display: block;
+    position: static;
+    width: auto;
+    margin: 0;
+    padding: 0;
+    border: none;
+    text-align: center;
+    font-family: 'Amarante', serif;
+    font-size: inherit;
+    line-height: inherit;
+    text-transform: none;
+    filter: none;
+  }
+  .alucardt1 incon > b:nth-last-of-type(2):has(+ b[car]):before,
+.alucardt1 incon > b:last-of-type:not([car]):before,
+  .alucardt1 incon:after { display: none; }
+  .alucardt1 car, .alucardt1 b[car],
+  .alucardt1_speech car, .alucardt1 speech car, .alucardt1 speech b[car],
+  .alucardt1 incon > b[car]:last-of-type {
+    font-family: 'Grenze', serif;
+    font-size: 1.15em;
+    font-style: italic;
+  }
+  .alucardt1_speech,
+  .alucardt1 speech { font-size: 12px; }
 }
