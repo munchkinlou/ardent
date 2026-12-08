@@ -1,193 +1,232 @@
+@import url('https://fonts.googleapis.com/css2?family=Grenze:ital,wght@0,100..900;1,100..900&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Love+Light&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Amarante&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Winky+Rough:ital,wght@0,300..900;1,300..900&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Unica+One&display=swap');
 
-/*
-  font-family: "Love Light", cursive;
-  font-weight: 400;
-
-  font-family: "Unica One", sans-serif;
-  font-weight: bold;
-
-  font-family: "Amarante", serif;
-  font-weight: 400;
-
-  font-family: "Winky Rough", sans-serif;
-  font-weight: 400;
-*/
-
-
 .alucardt5 {
-	position: relative;
+  position: relative;
   width: 800px;
   margin: 20px auto 40px;
-  position: relative;
-  overflow: visible;
-  padding: 0;
-  background:transparent;
   box-sizing: border-box;
 }
-
-
 .alucardt5 credit {
+  display: block;
   position: absolute;
   bottom: -23px;
-  right: 0;
-  width: 100%;
-  display:block;
-  text-align:center;
-  font-size: 12px;
-  font-family: "Unica One", sans-serif;
-  font-weight: bold;
+  left: 0;
   z-index: 10;
-}
-
-.alucardt5_bor {
-  position: relative;
   width: 100%;
-  background: linear-gradient(to bottom, #0E151B, #41593E);
-  padding: 3px;
-  box-sizing: border-box;
-  margin: 0 auto;
-
-  box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.8);
-}
-
-.alucardt5_con {
-  position: relative;
-  width: 100%;
-  padding: 480px 20px 20px;
-  box-sizing: border-box;
-  margin: 0 auto;
-  box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.5);
-
-  background: url('https://ik.imagekit.io/arl60/Ardent/personal/Alucard/103%20munchkinlou%20optimized.png?updatedAt=1762791021220') no-repeat;
-  background-size: 100%;
-  background-position: top;
-  background-attachment: local;
-}
-
-.alucardt5_con::before {
-  position:absolute;
-  content:'';
-  width:100%;
-  height:100%;
-  inset:0;
-
-  box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.8);
-  background: linear-gradient(to bottom, rgba(0,0,0,0) 420px, #181F27 520px, #0F1319);
-
-  z-index:1;
-}
-
-.alucardt5_con > * {
-  position: relative;
-  z-index: 2;
-}
-
-.alucardt5_incon {
-  position: relative;
-  overflow: hidden;
-  padding: 10px 20px;
-  width: 100%;
-  box-sizing: border-box;
-  background: linear-gradient(to bottom, rgba(0,0,0,0), #0E1319, #414c3e);
-  text-align: justify;
-  font-family: "Winky Rough", sans-serif;
-  font-weight: 400;
+  text-align: right;
+  font-family: 'Unica One', sans-serif;
   font-size: 12px;
-  color: #ffece7;
-  line-height: 1.2;
-  border: 1px solid;
-  border-image: linear-gradient(to bottom, rgba(0,0,0,0), #88B9B6) 1;
-  border-top:none;
+  font-weight: bold;
 }
-
-.alucardt5_incon speak, .alucardt5_incon car  {
-  font-family: "Amarante", serif;
-  font-weight: 400;
-  font-size: 14px;
-  text-align: center;
-  text-shadow: none;
-  line-height: 0.9;
-  filter: drop-shadow(0 0 1px rgba(0,0,0,0.8)) drop-shadow(0 0 1px rgba(0,0,0,0.8));
-}
-
-.alucardt5_speech {
+.alucardt5_bor,
+.alucardt5 bor {
   display: block;
   position: relative;
+  box-sizing: border-box;
+  padding: 3px;
+  background: linear-gradient(to bottom, #0e151b, #41593e);
+  box-shadow: 0px 0px 3px rgba(0, 0, 0, .8);
+}
+.alucardt5_con,
+.alucardt5 con {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  padding: 470px 20px 20px;
+  background: url('https://ik.imagekit.io/arl60/Ardent/personal/Alucard/103%20munchkinlou%20optimized.png?updatedAt=1762791021220') top / 100% no-repeat;
+  box-shadow: inset 0 0 10px rgba(0, 0, 0, .5);
+}
+.alucardt5_con:before,
+.alucardt5 con:before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background: linear-gradient(to bottom, transparent 450px, #181f27 530px, #1d2930);
+  box-shadow: inset 0 0 10px rgba(8, 51, 47, 0.8);
+}
+.alucardt5_incon,
+.alucardt5 incon {
+  display: block;
+  position: relative;
+  z-index: 2;
+  box-sizing: border-box;
+  overflow: hidden;
+  padding: 30px 20px 0;
+  border: 1px solid;
+  border-top: none;
+  border-image: linear-gradient(to bottom, transparent, #88b9b6) 1;
+  background: linear-gradient(to bottom, transparent, #1f2b25, #304a3b);
+  text-align: justify;
+  font-family: 'Winky Rough', sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.2;
+  color: #ffece7;
+}
+.alucardt5 incon {padding-bottom: 0;}
+.alucardt5 speak, .alucardt5 car,
+.alucardt5 b, .alucardt5 .mycode_b {
+  font-family: 'Amarante', serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: .9;
+  text-shadow: none;
+  color: transparent;
+  -webkit-background-clip: text;
+          background-clip: text;
+  filter: drop-shadow(0 0 1px rgba(0, 0, 0, .8)) drop-shadow(0 0 1px rgba(0, 0, 0, .8));
+}
+.alucardt5 speak, .alucardt5 b, .alucardt5 .mycode_b { background-image: linear-gradient(to bottom, #64bf99, #63e1d0); }
+.alucardt5 car, .alucardt5 b[car] { background-image: linear-gradient(to bottom, #eeae65, #f0790a); }
+.alucardt5 car, .alucardt5 b[car] {
+  font-family: 'Grenze', serif;
+  font-size: 16px;
+}
+.alucardt5_speech,
+.alucardt5 speech {
+  display: block;
+  position: relative;
+  z-index: 2;
   margin: 10px 0 -20px;
   padding-top: 5px;
   text-align: center;
 }
-
-.alucardt5_speech speak, .alucardt5_speech car {
-  display: inline;
-  font-family: "Love Light", cursive;
-  font-weight: 400;
-  text-shadow: none;
-  font-size: 50px;
-  line-height: 1.1;
-  filter: drop-shadow(0 0 1px rgba(0,0,0,0.8)) drop-shadow(0 0 1px rgba(0,0,0,0.8));
-}
-
-.alucardt5_speech car {
-  display: block;
-  font-size: 29px;
-  text-transform: lowercase;
-  padding-left: 55px;
-  margin-top: -20px;
-}
-
-.alucardt5_incon speak, .alucardt5_speech speak {
-  color: transparent;
-  background: linear-gradient(to bottom, #64bf99, #63e1d0);
-  -webkit-background-clip: text;
-  background-clip: text;
-}
-
-.alucardt5_incon car, .alucardt5_speech car {
-  color: transparent;
-  background: linear-gradient(to bottom, #eeae65, #f0790a);
-  -webkit-background-clip: text;
-  background-clip: text;
-}
-
-.alucardt5_speech::before {
+.alucardt5_speech:before,
+.alucardt5 speech:before {
   content: '';
   position: absolute;
   top: 0;
   left: 10px;
   width: 100%;
   height: 1.1px;
-  margin: 0px auto 0;
-  background: linear-gradient(to right, transparent, #88B9B6, transparent);
+  background: linear-gradient(to right, transparent, #88b9b6, transparent);
+}
+.alucardt5_speech speak, .alucardt5_speech car,
+.alucardt5 speech speak, .alucardt5 speech car,
+.alucardt5 speech b, .alucardt5 speech .mycode_b {
+  font-family: 'Love Light', cursive;
+  font-size: 50px;
+  line-height: 1.1;
+}
+.alucardt5_speech car,
+.alucardt5 speech car,
+.alucardt5 speech b[car] {
+  display: block;
+  margin-top: -20px;
+  padding-left: 55px;
+  font-size: 29px;
+  text-transform: lowercase;
+}
+
+.alucardt5 incon > b:nth-last-of-type(2):has(+ b[car]),
+.alucardt5 incon > b:last-of-type:not([car]) {
+  display: block;
+  position: relative;
+  margin: 10px 0 0;
+  padding: 20px 0 0;
+  text-align: center;
+  font-family: 'Love Light', cursive;
+  font-size: 50px;
+  line-height: 1.1;
+}
+.alucardt5 incon > b:nth-last-of-type(2):has(+ b[car]):before,
+.alucardt5 incon > b:last-of-type:not([car]):before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 50%;
+  height: 1.1px;
+  background: linear-gradient(to right, transparent, #88b9b6, transparent);
+}
+.alucardt5 incon > b[car]:last-of-type {
+  display: block;
+  margin: -20px 0 -13px;
+  padding-left: 55px;
+  text-align: center;
+  font-family: 'Love Light', cursive;
+  font-size: 29px;
+  line-height: 1.1;
+  text-transform: lowercase;
 }
 
 @media (max-width: 1200px) {
-
-.alucardt5_con {
-  padding: 0;
-  background:none;
-}
-
-  .alucardt5_con::before {
-    display: none;
+  .alucardt5 {
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    max-width: 450px;
+    margin: 20px 0 10px;
   }
-
-  .alucardt5_speech {
-  margin: 0 auto -30px;
+  .alucardt5_bor, .alucardt5 bor,
+  .alucardt5_con, .alucardt5 con,
+  .alucardt5_incon, .alucardt5 incon,
+  .alucardt5_speech, .alucardt5 speech {
+    position: static;
+    margin: 0;
+    padding: 0;
+    border: none;
+    border-radius: 0;
+    background: none;
+    box-shadow: none;
+    filter: none;
+    line-height: 1.2;
+  }
+  .alucardt5_img, .alucardt5 art, .alucardt5 d,
+  .alucardt5 credit,
+  .alucardt5_con:before, .alucardt5 con:before,
+  .alucardt5_speech:before, .alucardt5 speech:before { display: none; }
+  .alucardt5_incon, .alucardt5 incon {
+    color: inherit;
+    text-shadow: none;
+  }
+  .alucardt5 speak, .alucardt5 car, .alucardt5 b, .alucardt5 b[car], .alucardt5 .mycode_b,
+  .alucardt5_speech speak, .alucardt5_speech car,
+  .alucardt5 speech speak, .alucardt5 speech car,
+  .alucardt5 speech b, .alucardt5 speech b[car], .alucardt5 speech .mycode_b {
+    display: inline;
+    margin: 0;
+    padding: 0;
+    font-family: 'Amarante', serif;
+    font-size: inherit;
+    font-weight: bold;
+    line-height: inherit;
+    text-transform: none;
+    color: inherit;
+    background: none;
+    filter: none;
+  }
+  .alucardt5 incon > b:nth-last-of-type(2):has(+ b[car]),
+.alucardt5 incon > b:last-of-type:not([car]),
+  .alucardt5 incon > b[car]:last-of-type {
+    display: block;
+    position: static;
+    width: auto;
+    margin: 0;
+    padding: 0;
+    border: none;
+    text-align: center;
+    font-family: 'Amarante', serif;
+    font-size: inherit;
+    line-height: inherit;
+    text-transform: none;
+    filter: none;
+  }
+  .alucardt5 incon > b:nth-last-of-type(2):has(+ b[car]):before,
+.alucardt5 incon > b:last-of-type:not([car]):before,
+  .alucardt5 incon:after { display: none; }
+  .alucardt5 car, .alucardt5 b[car],
+  .alucardt5_speech car, .alucardt5 speech car, .alucardt5 speech b[car],
+  .alucardt5 incon > b[car]:last-of-type {
+    font-family: 'Grenze', serif;
+    font-size: 1.15em;
+    font-style: italic;
+  }
 }
-
-
-.alucardt5 credit {
-  position: relative;
-  inset:auto;
-  display:block;
-  transform: none;
-  margin-top:10px;
-}
-
-}
-
