@@ -1,0 +1,134 @@
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&display=swap');
+
+.at2 {
+  --img: none;
+  --imgw: 100%;
+  --imgh: 450px;
+  --imgx: 0px;
+  --width: 450px;
+  --space: 200px;
+  --padtop: 200px;
+  --box: #313131;
+  --border: #dcdcdc;
+  --radius: 300px 300px 10px 10px;
+  --bsize: 5px;
+  --shadow1: #000000;
+  --shadow2: #000000;
+  --font: Garamond, 'EB Garamond', serif;
+  --text: #e1e1e1;
+  --size: 13px;
+  --speechfont: 'Times New Roman', Times, serif;
+  --speech: #ffffff;
+  --speechsize: 13px;
+
+  position: relative;
+  width: var(--width);
+  margin: var(--space) auto 10px;
+  box-sizing: border-box;
+}
+.at2 credit {
+  display: block;
+  margin: 8px 6px 0 0;
+  text-align: right;
+  font-family: arial, sans-serif;
+  font-size: 10px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+.at2 credit:after {
+  content: ' | template by andy';
+}
+.at2 credit:empty:after {
+  content: 'template by andy';
+}
+.at2 pic {
+  position: absolute;
+  top: calc(220px - var(--imgh));
+  left: var(--imgx);
+  width: var(--imgw);
+  height: var(--imgh);
+  z-index: 5;
+  pointer-events: none;
+  background: var(--img) bottom / contain no-repeat;
+  filter: drop-shadow(1px 1px 2px var(--shadow1)) drop-shadow(1px 1px 1px var(--shadow1));
+}
+.at2 bor {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  padding: var(--bsize);
+  border-radius: var(--radius);
+  background: var(--border);
+  box-shadow: 2px 2px 3px var(--shadow1), 1px 1px 2px var(--shadow1);
+}
+.at2 con {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  padding: var(--padtop) 32px 18px;
+  border-radius: var(--radius);
+  background: var(--box);
+  box-shadow: inset 0 0 10px var(--shadow2);
+  text-align: justify;
+  font-family: var(--font);
+  font-size: var(--size);
+  line-height: 1.3;
+  color: var(--text);
+  text-shadow: 1px 1px 1px var(--shadow2);
+}
+.at2 con:before {
+  content: '';
+  position: absolute;
+  inset: 6px;
+  border: 1px solid;
+  border-radius: var(--radius);
+  opacity: .3;
+  pointer-events: none;
+}
+.at2 b,
+.at2 .mycode_b {
+  font-family: var(--speechfont);
+  font-weight: bold;
+  font-size: var(--speechsize);
+  color: var(--speech);
+}
+.at2 con > b:last-of-type {
+  display: block;
+  margin: 10px 0 -10px;
+  text-align: center;
+}
+.at2 con > b:last-of-type:before {
+  content: '';
+  display: block;
+  width: 60%;
+  height: 1px;
+  margin: 0 auto 10px;
+  background: linear-gradient(to right, transparent, currentColor, transparent);
+  opacity: .6;
+}
+
+@media (max-width: 1200px) {
+  .at2 {
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    max-width: 450px;
+    margin: 20px 0 10px;
+  }
+  .at2 bor, .at2 con {
+    padding: 0;
+    background: none;
+    margin: 0;
+    border: none;
+    box-shadow: none;
+  }
+  .at2 pic,
+  .at2 credit,
+  .at2 con:before { display: none; }
+  .at2 b,
+  .at2 .mycode_b {
+    font-family: inherit;
+    font-size: inherit;
+    color: inherit;
+  }
+}
