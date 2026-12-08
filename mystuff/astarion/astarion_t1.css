@@ -33,11 +33,11 @@
 .astariont1_img,
 .astariont1 art {
   position: absolute;
-  bottom: 4px;
-  left: -112px;
+  bottom: -25px;
+  left: -99px;
   z-index: 5;
   width: 100%;
-  height: 152px;
+  height: 141px;
   pointer-events: none;
   background: url('https://ik.imagekit.io/arl60/Ardent/personal/Andy/Astarion2.png?updatedAt=1788643097555') center top / contain no-repeat;
 }
@@ -46,9 +46,9 @@
   display: block;
   position: relative;
   box-sizing: border-box;
-  padding: 5px;
-  border-radius: 10px;
-  background: linear-gradient(to bottom, #edc19b, #000);
+  padding: 3px;
+  border-radius: 0px;
+  background: linear-gradient(to bottom, #ffd2b0, #fae6b8);
   box-shadow: 0 0 3px rgba(0, 0, 0, .8);
 }
 .astariont1_con,
@@ -56,7 +56,7 @@
   display: block;
   position: relative;
   box-sizing: border-box;
-  padding: 20px;
+  padding: 13px;
   border-radius: 10px;
   box-shadow: inset 0 0 10px rgba(0, 0, 0, .5);
 }
@@ -77,7 +77,7 @@
   z-index: 2;
   box-sizing: border-box;
   overflow: hidden;
-  padding: 10px 20px 50px;
+  padding: 10px 20px 60px;
   border-radius: 10px;
   background: rgba(0, 0, 0, .8);
   box-shadow: 0 0 10px 10px rgba(122, 122, 122, .2);
@@ -89,7 +89,7 @@
   color: #fff;
 }
 .astariont1 incon {
-  padding-top: 0;
+  padding: 0 20px 0;
 }
 .astariont1_incon star,
 .astariont1 b,
@@ -98,7 +98,7 @@
   font-size: 14px;
   font-weight: bold;
   line-height: .9;
-  color: #dbba9c;
+  color: #ffe4af;
   filter: drop-shadow(0 0 1px rgba(0, 0, 0, .8)) drop-shadow(0 0 1px rgba(0, 0, 0, .8));
 }
 .astariont1_speech {
