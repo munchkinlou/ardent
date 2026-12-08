@@ -14,8 +14,10 @@
   --boxborder: #9badc5;
   --radius: 0px;
   --bsize: 2px;
+  --font: 'Nunito Sans', sans-serif;
   --text: #e6edf5;
   --size: 12px;
+  --speakfont: Georgia, serif;
   --speak: #b9d4f2;
   --speaksize: 13px;
   --shadow: #000000;
@@ -82,12 +84,12 @@
   display: block;
   position: relative;
   box-sizing: border-box;
-  padding: 24px 34px 22px;
+  padding: 0 34px 0;
   border-radius: var(--radius);
   background: var(--box);
   box-shadow: inset 0 0 10px var(--shadow);
   text-align: justify;
-  font-family: "Nunito Sans", sans-serif;
+  font-family: var(--font);
   font-size: var(--size);
   line-height: 1.45;
   letter-spacing: .3px;
@@ -96,14 +98,14 @@
 }
 .at1 b,
 .at1 .mycode_b {
-  font-family: Georgia, serif;
+  font-family: var(--speakfont);
   font-weight: bold;
   font-size: var(--speaksize);
   color: var(--speak);
 }
 .at1 incon > b:last-of-type {
   display: block;
-  margin-top: 10px;
+  margin: 10px 0 -10px;
   text-align: center;
   letter-spacing: .5px;
 }
@@ -125,13 +127,16 @@
     max-width: 450px;
     margin: 20px 0 10px;
   }
-  .at1 con {
-    padding: calc(var(--header) * .6 - 40px) 12px 12px;
-    background-position: center top, 0 0;
-    background-size: 100% auto, auto;
+  .at1 bor, .at1 con, .at1 inbor, .at1 incon {
+    padding:0;
+    background:none;
+    margin:0;
+    border:none;
+    box-shadow: none;
   }
+  .at1 credit,
   .at1 con:before { display: none; }
-  .at1 incon { padding: 18px 20px; }
+  .at1 incon { padding: 0; }
   .at1 b,
   .at1 .mycode_b {
     font-family: inherit;
