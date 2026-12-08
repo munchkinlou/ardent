@@ -1,0 +1,141 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap');
+
+.at1 {
+  --width: 750px;
+  --img: none;
+  --imgw: 100%;
+  --imgh: auto;
+  --imgpos: center top;
+  --header: 450px;
+  --bg: #1b2a3f;
+  --fade: #1b2a3f;
+  --box: #23354d;
+  --border: #9badc5;
+  --boxborder: #9badc5;
+  --radius: 0px;
+  --bsize: 2px;
+  --text: #e6edf5;
+  --size: 12px;
+  --speak: #b9d4f2;
+  --speaksize: 13px;
+  --shadow: #000000;
+
+  position: relative;
+  width: var(--width);
+  margin: 20px auto 10px;
+  box-sizing: border-box;
+}
+.at1 credit {
+  display: block;
+  margin: 8px 0 0;
+  text-align: center;
+  font-family: arial, sans-serif;
+  font-size: 10px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+.at1 credit:after {
+  content: ', template by andy';
+}
+.at1 credit:empty:after {
+  content: 'template by andy';
+}
+.at1 bor {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  padding: var(--bsize);
+  border-radius: var(--radius);
+  background: var(--border);
+  box-shadow: 2px 2px 3px var(--shadow), 1px 1px 2px var(--shadow);
+}
+.at1 con {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  overflow: hidden;
+  padding: calc(var(--header) - 40px) 18px 18px;
+  border-radius: var(--radius);
+  background: var(--img) var(--imgpos) / var(--imgw) var(--imgh) no-repeat, var(--bg);
+}
+.at1 con:before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background: linear-gradient(to bottom,
+    transparent calc(var(--header) - 120px),
+    var(--fade) calc(var(--header) - 30px));
+}
+.at1 inbor {
+  display: block;
+  position: relative;
+  z-index: 2;
+  box-sizing: border-box;
+  padding: var(--bsize);
+  border-radius: var(--radius);
+  background: var(--boxborder);
+  box-shadow: 2px 2px 3px var(--shadow), 0 0 3px var(--shadow);
+}
+.at1 incon {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  padding: 24px 34px 22px;
+  border-radius: var(--radius);
+  background: var(--box);
+  box-shadow: inset 0 0 10px var(--shadow);
+  text-align: justify;
+  font-family: "Nunito Sans", sans-serif;
+  font-size: var(--size);
+  line-height: 1.45;
+  letter-spacing: .3px;
+  color: var(--text);
+  text-shadow: 1px 1px 1px var(--shadow);
+}
+.at1 b,
+.at1 .mycode_b {
+  font-family: Georgia, serif;
+  font-weight: bold;
+  font-size: var(--speaksize);
+  color: var(--speak);
+}
+.at1 incon > b:last-of-type {
+  display: block;
+  margin-top: 10px;
+  text-align: center;
+  letter-spacing: .5px;
+}
+.at1 incon > b:last-of-type:before {
+  content: '';
+  display: block;
+  width: 40%;
+  height: 1px;
+  margin: 0 auto 10px;
+  background: linear-gradient(to right, transparent, currentColor, transparent);
+  opacity: .6;
+}
+
+@media (max-width: 1200px) {
+  .at1 {
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    max-width: 450px;
+    margin: 20px 0 10px;
+  }
+  .at1 con {
+    padding: calc(var(--header) * .6 - 40px) 12px 12px;
+    background-position: center top, 0 0;
+    background-size: 100% auto, auto;
+  }
+  .at1 con:before { display: none; }
+  .at1 incon { padding: 18px 20px; }
+  .at1 b,
+  .at1 .mycode_b {
+    font-family: inherit;
+    font-size: inherit;
+    color: inherit;
+  }
+}
