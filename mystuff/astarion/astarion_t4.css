@@ -2,204 +2,198 @@
 @import url('https://fonts.googleapis.com/css2?family=Amarante&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Winky+Rough:ital,wght@0,300..900;1,300..900&display=swap');
 
-/*
-  font-family: "Love Light", cursive;
-  font-weight: 400;
-
-  font-family: "Amarante", serif;
-  font-weight: 400;
-
-  font-family: "Winky Rough", sans-serif;
-  font-weight: 400;
-*/
-
 .astariont4 {
-	position: relative;
+  position: relative;
   width: 680px;
   margin: 100px auto 20px;
-  position: relative;
-  overflow: visible;
-  padding: 0;
   box-sizing: border-box;
 }
-
-
 .astariont4 credit {
+  display: flex;
   position: absolute;
-  width: 100px;
-  display: block;
-  font-family: arial;
-  text-transform: uppercase;
-  font-size: 11px;
-  font-weight: bold;
   bottom: 50px;
   left: 28px;
-  display: flex;
+  width: 100px;
   align-items: center;
   justify-content: flex-start;
   transform: rotate(270deg);
+  font-family: arial, sans-serif;
+  font-size: 11px;
+  font-weight: bold;
+  text-transform: uppercase;
 }
-
-.astariont4_img {
+.astariont4_img,
+.astariont4 art {
   position: absolute;
-  top: -102px;
-  left: -52px;
-  width: 108%;
-  height: 616px;
-  background: transparent url('https://ik.imagekit.io/arl60/Ardent/personal/Astarion/AstarionFBShaded2.png?updatedAt=1776736133437') no-repeat bottom;
-    background-size: auto;
-  background-size: contain;
+  top: 47px;
+  left: -124px;
   z-index: 5;
+  width: 128%;
+  height: 493px;
   pointer-events: none;
-  filter: drop-shadow(0 0 2px rgba(120, 136, 149, 0.64)) drop-shadow(0 0 2px rgba(32, 43, 44, 0.9));
+  background: url('https://ik.imagekit.io/arl60/Ardent/personal/Astarion/Extra.png') bottom / contain no-repeat;
+  filter: drop-shadow(0 0 1px rgba(16, 20, 24, .9)) drop-shadow(0 0 14px rgba(171, 185, 192, .55));
 }
-
-.astariont4_bor {
+.astariont4_bor,
+.astariont4 bor {
+  display: block;
   position: relative;
+  box-sizing: border-box;
+  overflow: hidden;
   width: 500px;
-  background: linear-gradient(to bottom, #F5B07D,#FFEFA0,#F5B07D);
+  margin: 0 auto;
   padding: 2px;
-  box-sizing: border-box;
-  margin: 0 auto;
-  box-shadow: 0 0 10px rgba(0, 0, 0, 0.8);
-  overflow:hidden;
   border-radius: 300px 300px 0 0;
+  background: linear-gradient(to bottom, #abb9c0, #3a464c 50%, #abb9c0);
+  box-shadow: 0 0 3px rgba(16, 20, 24, .8);
 }
-
-.astariont4_con {
+.astariont4_con,
+.astariont4 con {
+  display: block;
   position: relative;
-  width: 100%;
-  padding: 15px;
   box-sizing: border-box;
-  pointer-events: none;
-  margin: 0 auto;
+  padding: 15px;
   border-radius: inherit;
 }
-
-.astariont4_con::before{
-  content:'';
-  position:absolute;
-  inset:0;
-  width:100%;
-  height:100%;
-  background: white url('https://ik.imagekit.io/arl60/Ardent/shop/sharedmedia/starrynight.jpg?updatedAt=1753495763500') repeat-y;
-  background-size:100%;
-  background-position:bottom;
-  background-attachment:fixed;
-  box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.9);
-  filter: grayscale(0.9);
-    border-radius: inherit;
+.astariont4_con:before,
+.astariont4 con:before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  background: #fff url('https://ik.imagekit.io/arl60/Ardent/shop/sharedmedia/starrynight.jpg?updatedAt=1753495763500') bottom / 100% repeat-y fixed;
+  box-shadow: inset 0 0 10px rgba(16, 20, 24, .9);
+  filter: grayscale(.9);
 }
-
-.astariont4_con > * {
+.astariont4_incon,
+.astariont4 incon {
+  display: block;
   position: relative;
   z-index: 2;
-}
-
-.astariont4_incon {
-  position: relative;
+  box-sizing: border-box;
   overflow: hidden;
   padding: 500px 15px 70px;
-  width: 100%;
-  box-sizing: border-box;
-  background: linear-gradient(to bottom, #32384e, #18181C5E);
-  box-shadow: 0 0 10px 10px rgba(0, 0, 0, 0.2), inset 0 0 10px rgba(0, 0, 0, 0.8);
+  border-radius: inherit;
+  background: linear-gradient(to bottom, #0c1519, #1946594d 85%);
+  box-shadow: 0 0 10px 10px rgba(16, 20, 24, .2), inset 0 0 10px rgba(16, 20, 24, .8);
   text-align: justify;
-  font-family: "Winky Rough", sans-serif;
-  font-weight: 400;
+  font-family: 'Winky Rough', sans-serif;
   font-size: 12px;
-  color: #fff8f1;
-  line-height: 1.2;
-    border-radius: inherit;
-  
-}
-
-.astariont4_incon d {
-  display:block;
-  margin:0 auto;
-  width:100%;
-  height:10px;
-
-  border-top: 1.1px solid;
-  border-image: linear-gradient(to right, transparent, #F5B07D,#FFEFA0,#F5B07D, transparent) 1;
-}
-
-.astariont4_incon speak {
-  font-family: "Amarante", serif;
   font-weight: 400;
-  font-size: 14px;
-  text-align: center;
-  text-shadow: none;
-  line-height: 0.9;
-  filter: drop-shadow(0 0 1px rgba(0,0,0,0.8)) drop-shadow(0 0 1px rgba(0,0,0,0.8));
+  line-height: 1.2;
+  color: #f4f8f9;
 }
-
+.astariont4 incon {padding: 500px 15px 50px}
+.astariont4 d {
+  display: block;
+  height: 10px;
+  border-top: 1.1px solid;
+  border-image: linear-gradient(to right, transparent, #abb9c0, #e6eef0, #abb9c0, transparent) 1;
+}
+.astariont4 speak,
+.astariont4 b,
+.astariont4 .mycode_b {
+  font-family: 'Amarante', serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: .9;
+  text-shadow: none;
+  color: transparent;
+  background-image: linear-gradient(to bottom, #fbf8b8, #f1c46f, #fffd76);
+  -webkit-background-clip: text;
+          background-clip: text;
+  filter: drop-shadow(0 0 1px rgba(16, 20, 24, .8)) drop-shadow(0 0 1px rgba(16, 20, 24, .8));
+}
 .astariont4_speech {
   display: block;
   position: absolute;
   bottom: 3px;
   left: 50%;
+  width: 100%;
   margin: 0 auto;
-  text-align: center;
-  line-height: 0.8;
   padding-top: 10px;
   transform: translateX(-50%);
-  width: 100%;
+  text-align: center;
+  line-height: .8;
 }
-
 .astariont4_speech speak {
-  font-family: "Love Light", cursive;
-  font-weight: 400;
-  text-shadow: none;
+  font-family: 'Love Light', cursive;
   font-size: 39px;
   line-height: 1.1;
-  filter: drop-shadow(0 0 1px rgba(0,0,0,0.8)) drop-shadow(0 0 1px rgba(0,0,0,0.8));
 }
-
-.astariont4_incon speak, .astariont4_speech speak {
-  color: transparent;
-  background: linear-gradient(to bottom, #F5B07D,#FFEFA0,#F5B07D);
-  -webkit-background-clip: text;
-  background-clip: text;
+.astariont4 incon:after {
+  content: '';
+  position: absolute;
+  bottom: 70px;
+  left: 15px;
+  right: 15px;
+  height: 10px;
+  border-top: 1.1px solid;
+  border-image: linear-gradient(to right, transparent, #abb9c0, #e6eef0, #abb9c0, transparent) 1;
+  pointer-events: none;
+}
+.astariont4 incon > b:last-of-type {
+  display: block;
+  position: absolute;
+  bottom: 17px;
+  left: 0;
+  width: 100%;
+  text-align: center;
+  font-family: 'Love Light', cursive;
+  font-size: 39px;
+  line-height: 1.1;
 }
 
 @media (max-width: 1200px) {
-
   .astariont4 {
-    filter: none;
-    margin: 10px auto;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    max-width: 450px;
+    margin: 20px 0 10px;
   }
-
-  .astariont4_con::before {
-    display: none;
-  }
-
-.astariont4 credit {
-  position: relative;
-  inset:auto;
-  display:block;
-  text-align: center;
-  transform:none;
-  width: 100%;
-}
-
-.astariont4_speech {
-  position: relative;
-  inset:auto;
-  transform: none;
-  padding:0;
-}
-
-.astariont4_img {
-  display: none;
-}
-.astariont4_incon {
-  padding: 10px;
-}
-
-.astariont4_bor {
+  .astariont4_bor, .astariont4 bor,
+  .astariont4_con, .astariont4 con,
+  .astariont4_incon, .astariont4 incon,
+  .astariont4_speech {
+    position: static;
+    width: auto;
+    margin: 0;
+    padding: 0;
+    border: none;
     border-radius: 0;
+    background: none;
+    box-shadow: none;
+    filter: none;
+    transform: none;
+    line-height: 1.2;
   }
-
-
+  .astariont4_img, .astariont4 art, .astariont4 d,
+  .astariont4 credit,
+  .astariont4_con:before, .astariont4 con:before,
+  .astariont4 incon:after { display: none; }
+  .astariont4_incon, .astariont4 incon {
+    color: inherit;
+    text-shadow: none;
+  }
+  .astariont4 speak, .astariont4 b, .astariont4 .mycode_b,
+  .astariont4_speech speak,
+  .astariont4 incon > b:last-of-type {
+    margin: 0;
+    padding: 0;
+    font-family: 'Amarante', serif;
+    font-size: inherit;
+    font-weight: bold;
+    line-height: inherit;
+    color: inherit;
+    background: none;
+    filter: none;
+  }
+  .astariont4 incon > b:last-of-type {
+    display: block;
+    position: static;
+    width: auto;
+    text-align: center;
+  }
 }
