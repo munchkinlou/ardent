@@ -3,193 +3,185 @@
 @import url('https://fonts.googleapis.com/css2?family=Winky+Rough:ital,wght@0,300..900;1,300..900&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Unica+One&display=swap');
 
-/*
-  font-family: "Love Light", cursive;
-  font-weight: 400;
-
-  font-family: "Amarante", serif;
-  font-weight: 400;
-
-  font-family: "Winky Rough", sans-serif;
-  font-weight: 400;
-*/
-
 .astariont3 {
-	position: relative;
-  width: 420px;
-  margin: 20px auto 190px;
   position: relative;
-  overflow: visible;
-  padding: 0;
-  background:transparent;
-  box-sizing: border-box;
   width: 800px;
+  margin: 20px auto 190px;
+  box-sizing: border-box;
 }
-
-
 .astariont3 credit {
+  display: block;
   position: absolute;
-  display:block;
-
-  font-family: "Unica One", arial;
-  text-transform: lowercase;
+  bottom: -20px;
+  right: 191px;
+  font-family: 'Unica One', arial, sans-serif;
   font-size: 12px;
   font-weight: bold;
-
-  bottom:-20px;
-  right:191px;
+  text-transform: lowercase;
 }
-
-.astariont3_img {
+.astariont3_img,
+.astariont3 art {
   position: absolute;
   bottom: -207px;
   left: 11px;
+  z-index: 5;
   width: 107%;
   height: 780px;
-  background: transparent url('https://ik.imagekit.io/arl60/Ardent/personal/Astarion/Wolf_Lines_7%202.png?updatedAt=1775710325665') no-repeat bottom;
-    background-size: auto;
-  background-size: contain;
-  z-index: 5;
   pointer-events: none;
-  filter: drop-shadow(0 0 2px rgba(0, 0, 0, 0.9)) drop-shadow(0 0 2px rgba(0, 0, 0, 0.9));
+  background: url('https://ik.imagekit.io/arl60/Ardent/personal/Astarion/Wolf_Lines_7%202.png?updatedAt=1775710325665') bottom / contain no-repeat;
+  filter: drop-shadow(0 0 2px rgba(0, 0, 0, .9)) drop-shadow(0 0 2px rgba(0, 0, 0, .9));
 }
-
-.astariont3_bor {
+.astariont3_bor,
+.astariont3 bor {
+  display: block;
   position: relative;
+  box-sizing: border-box;
+  overflow: hidden;
   width: 420px;
-  background: linear-gradient(to bottom, #fddd7f,black);
-  padding: 2px;
-  box-sizing: border-box;
   margin: 0 100px 0 auto;
+  padding: 2px;
+  background: linear-gradient(to bottom, #fddd7f, #000);
   box-shadow: 1px 1px 2px black;
-  overflow:hidden;
 }
-
-.astariont3_con {
+.astariont3_con,
+.astariont3 con {
+  display: block;
   position: relative;
-  width: 100%;
-  padding: 15px;
   box-sizing: border-box;
+  padding: 15px;
+}
+.astariont3_con:before,
+.astariont3 con:before {
+  content: '';
+  position: absolute;
+  inset: 0;
   pointer-events: none;
-  margin: 0 auto;
+  background: #fff url('https://ik.imagekit.io/arl60/Ardent/shop/sharedmedia/starrynight.jpg?updatedAt=1753495763500') bottom / 100% repeat-y fixed;
+  box-shadow: inset 0 0 10px rgba(0, 0, 0, .9);
+  filter: grayscale(.4);
 }
-
-.astariont3_con::before{
-  content:'';
-  position:absolute;
-  inset:0;
-  width:100%;
-  height:100%;
-  background: white url('https://ik.imagekit.io/arl60/Ardent/shop/sharedmedia/starrynight.jpg?updatedAt=1753495763500') repeat-y;
-  background-size:100%;
-  background-position:bottom;
-  background-attachment:fixed;
-  box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.9);
-  filter: grayscale(0.4);
-}
-
-.astariont3_con > * {
+.astariont3_incon,
+.astariont3 incon {
+  display: block;
   position: relative;
   z-index: 2;
-}
-
-.astariont3_incon {
-  position: relative;
-  overflow: hidden;
-  padding: 5px 15px 310px;
-  width: 100%;
   box-sizing: border-box;
-  background: linear-gradient(to bottom, #172b46c4, #0a1a2d00);
-  box-shadow: 0 0 10px 10px rgba(0, 0, 0, 0.2), inset 0 0 10px rgba(0, 0, 0, 0.8);
-  text-align: justify;
-  font-family: "Winky Rough", sans-serif;
-  font-weight: 400;
-  font-size: 12px;
-  color: #fff8f1;
-  line-height: 1.2;
-  border-radius:20px;
+  overflow: hidden;
   min-height: 460px;
-}
-
-.astariont3_incon speak {
-  font-family: "Amarante", serif;
+  padding: 5px 15px 310px;
+  border-radius: 20px;
+  background: linear-gradient(to bottom, #172b46c4, #0a1a2d00);
+  box-shadow: 0 0 10px 10px rgba(0, 0, 0, .2), inset 0 0 10px rgba(0, 0, 0, .8);
+  text-align: justify;
+  font-family: 'Winky Rough', sans-serif;
+  font-size: 12px;
   font-weight: 400;
-  font-size: 14px;
-  text-align: center;
-  text-shadow: none;
-  line-height: 0.9;
-  filter: drop-shadow(0 0 1px rgba(0,0,0,0.8)) drop-shadow(0 0 1px rgba(0,0,0,0.8));
+  line-height: 1.2;
+  color: #fff8f1;
 }
-
+.astariont3 incon {
+  padding: 0 15px 290px;
+}
+.astariont3 speak,
+.astariont3 b,
+.astariont3 .mycode_b {
+  font-family: 'Amarante', serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: .9;
+  text-shadow: none;
+  color: transparent;
+  background-image: linear-gradient(to bottom, #f5b07d, #ffefa0, #f5b07d);
+  -webkit-background-clip: text;
+          background-clip: text;
+  filter: drop-shadow(0 0 1px rgba(0, 0, 0, .8)) drop-shadow(0 0 1px rgba(0, 0, 0, .8));
+}
 .astariont3_speech {
   display: block;
-  position:absolute;
+  position: absolute;
   bottom: 226px;
   left: 50%;
-  transform:translateX(-50%);
   width: 100%;
-  padding-right: 20px;
   margin: 0 auto;
-  text-align: center;
-  line-height: 0.8;
-  padding-top: 10px;
-  
+  padding: 10px 20px 0 0;
+  transform: translateX(-50%);
   border-top: 1.1px solid;
-  border-image: linear-gradient(to right, transparent, #FFD778, transparent) 1;
-
+  border-image: linear-gradient(to right, transparent, #ffd778, transparent) 1;
+  text-align: center;
+  line-height: .8;
 }
-
 .astariont3_speech speak {
-  font-family: "Love Light", cursive;
-  font-weight: 400;
-  text-shadow: none;
+  font-family: 'Love Light', cursive;
   font-size: 50px;
   line-height: 1.1;
-  filter: drop-shadow(0 0 1px rgba(0,0,0,0.8)) drop-shadow(0 0 1px rgba(0,0,0,0.8));
 }
-
-.astariont3_incon speak, .astariont3_speech speak {
-  color: transparent;
-  background: linear-gradient(to bottom, #F5B07D,#FFEFA0,#F5B07D);
-  -webkit-background-clip: text;
-  background-clip: text;
+.astariont3 incon > b:last-of-type {
+  display: block;
+  position: absolute;
+  bottom: 236px;
+  left: 50%;
+  width: 100%;
+  padding: 19px 20px 0 0;
+  transform: translateX(-50%);
+  border-top: 1.1px solid;
+  border-image: linear-gradient(to right, transparent, #ffd778, transparent) 1;
+  text-align: center;
+  font-family: 'Love Light', cursive;
+  font-size: 50px;
+  line-height: 1.1;
 }
 
 @media (max-width: 1200px) {
-
   .astariont3 {
-    filter: none;
-    margin: 10px auto;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    max-width: 450px;
+    margin: 20px 0 10px;
   }
-
-  .astariont3_con::before {
-    display: none;
-  }
-  
-  .astariont3_incon {
+  .astariont3_bor, .astariont3 bor,
+  .astariont3_con, .astariont3 con,
+  .astariont3_incon, .astariont3 incon,
+  .astariont3_speech {
+    position: static;
+    width: auto;
     min-height: 0;
+    margin: 0;
+    padding: 0;
+    border: none;
+    border-radius: 0;
+    background: none;
+    box-shadow: none;
+    filter: none;
+    transform: none;
+    line-height: 1.2;
   }
-
-.astariont3 credit {
-  position: relative;
-  inset:auto;
-  display:block;
-  text-align: center;
-}
-
-.astariont3_speech {
-  display: block;
-  position:relative;
-  inset: auto;
-  transform:none;
-  padding-right: 0p;
-}
-
-.astariont3_img {
-  display: none;
-}
-.astariont3_incon {
-  padding: 10px;
-}
-
+  .astariont3_img, .astariont3 art,
+  .astariont3 credit,
+  .astariont3_con:before, .astariont3 con:before { display: none; }
+  .astariont3_incon, .astariont3 incon {
+    color: inherit;
+    text-shadow: none;
+  }
+  .astariont3 speak, .astariont3 b, .astariont3 .mycode_b,
+  .astariont3_speech speak,
+  .astariont3 incon > b:last-of-type {
+    margin: 0;
+    padding: 0;
+    font-family: 'Amarante', serif;
+    font-size: inherit;
+    font-weight: bold;
+    line-height: inherit;
+    color: inherit;
+    background: none;
+    filter: none;
+  }
+  .astariont3 incon > b:last-of-type {
+    display: block;
+    position: static;
+    width: auto;
+    border: none;
+    transform: none;
+    text-align: center;
+  }
 }
