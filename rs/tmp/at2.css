@@ -41,7 +41,7 @@
 .at2 credit:empty:after {
   content: 'template by andy';
 }
-.at2 pic {
+.at2 art {
   position: absolute;
   top: calc(220px - var(--imgh));
   left: var(--imgx);
@@ -113,7 +113,7 @@
     border: none;
     box-shadow: none;
   }
-  .at2 pic,
+  .at2 art,
   .at2 credit,
   .at2 con:before { display: none; }
   .at2 b,
