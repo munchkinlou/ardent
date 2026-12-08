@@ -17,9 +17,9 @@
   --font: 'Nunito Sans', sans-serif;
   --text: #e6edf5;
   --size: 12px;
-  --speakfont: Georgia, serif;
-  --speak: #b9d4f2;
-  --speaksize: 13px;
+  --speechfont: Georgia, serif;
+  --speech: #b9d4f2;
+  --speechsize: 13px;
   --shadow: #000000;
 
   position: relative;
@@ -98,10 +98,10 @@
 }
 .at1 b,
 .at1 .mycode_b {
-  font-family: var(--speakfont);
+  font-family: var(--speechfont);
   font-weight: bold;
-  font-size: var(--speaksize);
-  color: var(--speak);
+  font-size: var(--speechsize);
+  color: var(--speech);
 }
 .at1 incon > b:last-of-type {
   display: block;
