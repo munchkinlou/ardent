@@ -74,7 +74,7 @@
   padding: 0 70px;
   overflow-y: auto;
   clip-path: inset(0 round 10px);
-  background: linear-gradient(to bottom, transparent 340px, #051820d6 397px, #010a0fb5), var(--art) -128.5px -107px / 800px auto no-repeat;
+  background: linear-gradient(to bottom, transparent 340px, #051820e0 397px, #010a0fd6), var(--art) -128.5px -107px / 800px auto no-repeat;
   background-attachment: local;
   --scrollbar-thumb: #1b9fb0;
   --scrollbar-track: transparent;
@@ -151,14 +151,7 @@
     margin: 20px 0 10px;
     filter: none;
   }
-  .astariont7 art, .astariont7 bor:before, .astariont7 incon t:before { display: none; }
-  .astariont7:after {
-    position: relative;
-    display: block;
-    inset: auto;
-    text-align: center;
-    color: inherit;
-  }
+  .astariont7 art, .astariont7:after, .astariont7 bor:before, .astariont7 incon t:before { display: none; }
   .astariont7 bor {
     position: relative;
     inset: auto;
