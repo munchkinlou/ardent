@@ -1,0 +1,189 @@
+@import url('https://fonts.googleapis.com/css2?family=Amarante&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Didact+Gothic&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Unica+One&display=swap');
+@font-face { font-family: "Viking"; src: url('https://munchkinlou.github.io/ardent/rs/font/VikingNormal-36VL.otf') format('opentype'); }
+
+.astariont7 {
+  position: relative;
+  width: 800px;
+  height: 600px;
+  margin: 40px auto;
+  box-sizing: border-box;
+  font-family: "Didact Gothic", sans-serif;
+  filter: drop-shadow(0 2px 3px #05090be0);
+}
+.astariont7:after {
+  content: 'code by andy';
+  position: absolute;
+  bottom: -2px;
+  right: 60px;
+  z-index: 10;
+  font-family: "Unica One", sans-serif;
+  font-size: 12px;
+  color: #000;
+}
+.astariont7 art {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: var(--art) top / contain no-repeat;
+  /*! filter: drop-shadow(0 0 2px #03efff); */
+  pointer-events: none;
+}
+.astariont7 bor {
+  display: block;
+  position: absolute;
+  top: 104px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 5;
+  width: 549px;
+  height: 403px;
+  box-sizing: border-box;
+  padding: 3px;
+}
+.astariont7 bor:before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  box-sizing: border-box;
+  padding: 3px;
+  background: #181c1cc4;
+  pointer-events: none;
+}
+.astariont7 con, .astariont7 inbor {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  height: 100%;
+}
+.astariont7 incon {
+  display: block;
+  position: relative;
+  text-align: justify;
+  font-size: 13px;
+  line-height: 1.55;
+  color: #dbe8ed;
+  text-shadow: 0 1px 2px #000;
+}
+.astariont7 incon t {
+  display: block;
+  position: relative;
+  z-index: 5;
+  height: 397px;
+  padding: 0 70px;
+  overflow-y: auto;
+  clip-path: inset(0 round 10px);
+  background: linear-gradient(to bottom, transparent 340px, #051820d6 397px, #010a0fb5), var(--art) -128.5px -107px / 800px auto no-repeat;
+  background-attachment: local;
+  --scrollbar-thumb: #1b9fb0;
+  --scrollbar-track: transparent;
+  --scrollbar-width: 5px;
+  scrollbar-width: thin;
+  scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
+  &::-webkit-scrollbar { width: var(--scrollbar-width); }
+  &::-webkit-scrollbar-track { background: var(--scrollbar-track); }
+  &::-webkit-scrollbar-thumb { background: var(--scrollbar-thumb); border-radius: 3px; }
+}
+.astariont7 incon t:before { content: ''; display: block; height: 410px; }
+.astariont7 b, .astariont7 .mycode_b {
+  font-family: "Amarante", serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 0.9;
+  color: #fff88b;
+}
+.astariont7 incon t > b:last-of-type {
+  display: block;
+  position: absolute;
+  top: 78px;
+  left: 0;
+  z-index: 10;
+  width: 100%;
+  text-align: center;
+  font-family: "Viking", serif;
+  font-size: 46px;
+  line-height: 1;
+  background: linear-gradient(to bottom, #fff6b8, #f2c95a 28%, #c9e8d8 50%, #6fd3e3 72%, #2ec5d1) 50% 0 / 100% 220%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: none;
+  filter: drop-shadow(0 0 1px #05090b) drop-shadow(0 0 8px #2ec5d166);
+  animation: astariont7_drift 9s ease-in-out infinite, astariont7_mist 6s ease-in-out infinite;
+  pointer-events: none;
+}
+@keyframes astariont7_drift { 0%, 100% { background-position: 50% 0%; } 50% { background-position: 50% 100%; } }
+@keyframes astariont7_mist {
+  0%, 100% { filter: drop-shadow(0 0 1px #05090b) drop-shadow(0 0 6px #2ec5d14d); }
+  50% { filter: drop-shadow(0 0 1px #05090b) drop-shadow(0 0 16px #6fd3e3b3) drop-shadow(0 0 28px #2ec5d166); }
+}
+
+.astariont7 {
+  --art: url('https://ik.imagekit.io/arl60/Ardent/personal/Astarion/IMG_6647.PNG?updatedAt=1795642039771');
+  --shape: var(--art) center / 100% 100% no-repeat;
+}
+.astariont7 bor {
+  --sbar: linear-gradient(black, black) right 3px top 3px / 12px 397px no-repeat;
+  mask: var(--shape), var(--sbar);
+  -webkit-mask: var(--shape), var(--sbar);
+}
+.astariont7 con {
+  --sbar: linear-gradient(black, black) right 0 top 0 / 12px 397px no-repeat;
+  mask: var(--shape), var(--sbar);
+  -webkit-mask: var(--shape), var(--sbar);
+}
+.astariont7 bor:before {
+  --edge: var(--art) center / 100% 100% no-repeat, var(--art) center / 100% 100% no-repeat content-box;
+  -webkit-mask: var(--edge);
+  -webkit-mask-composite: xor;
+  mask: var(--edge);
+  mask-composite: exclude;
+}
+
+@media (max-width: 1200px) {
+  .astariont7 {
+    left: 50%;
+    transform: translatex(-50%);
+    width: 100%;
+    max-width: 450px;
+    height: auto;
+    margin: 20px 0 10px;
+    filter: none;
+  }
+  .astariont7 art, .astariont7 bor:before, .astariont7 incon t:before { display: none; }
+  .astariont7:after {
+    position: relative;
+    display: block;
+    inset: auto;
+    text-align: center;
+    color: inherit;
+  }
+  .astariont7 bor {
+    position: relative;
+    inset: auto;
+    transform: none;
+    width: 100%;
+    height: auto;
+    padding: 0;
+  }
+  .astariont7 bor, .astariont7 con { mask: none; -webkit-mask: none; }
+  .astariont7 incon { color: inherit; text-shadow: none; }
+  .astariont7 incon t {
+    height: auto;
+    overflow: visible;
+    padding: 0;
+    background: none;
+  }
+  .astariont7 b, .astariont7 .mycode_b { font-size: inherit; font-weight: bold; color: inherit; }
+  .astariont7 incon t > b:last-of-type {
+    position: static;
+    font-family: "Amarante", serif;
+    font-size: inherit;
+    color: inherit;
+    background: none;
+    -webkit-text-fill-color: currentColor;
+    filter: none;
+    animation: none;
+  }
+}
