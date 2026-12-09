@@ -63,7 +63,7 @@
   text-align: justify;
   font-size: 15px;
   line-height: 1.2;
-  color: #d9f5ff;
+  color: #ccf0fd;
   text-shadow: 0 1px 2px #000;
 }
 .astariont7 incon t {
@@ -74,7 +74,7 @@
   padding: 0 70px;
   overflow-y: auto;
   clip-path: inset(0 round 10px);
-  background: linear-gradient(to bottom, transparent 340px, #071a23e8 397px, #042a36ed), var(--art) -128.5px -107px / 800px auto no-repeat;
+  background: linear-gradient(to bottom, transparent 340px, #020e13e8 397px, #082029cf), var(--art) -128.5px -107px / 800px auto no-repeat;
   background-attachment: local;
   --scrollbar-thumb: #1b9fb0;
   --scrollbar-track: transparent;
@@ -91,7 +91,7 @@
   font-size: 17px;
   font-weight: 400;
   line-height: 0.9;
-  color: #fff88b;
+  color: #f9d99d;
 }
 .astariont7 incon t > b:last-of-type {
   display: block;
