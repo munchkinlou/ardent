@@ -5,7 +5,7 @@
 .astariont2 {
   position: relative;
   width: 550px;
-  margin: 30px auto 20px;
+  margin: 130px auto 20px;
   box-sizing: border-box;
 }
 .astariont2 credit {
@@ -22,14 +22,15 @@
 }
 .astariont2 art {
   position: absolute;
-  top: -33px;
-  right: -22px;
+  top: -173px;
+  right: -80px;
   z-index: 5;
-  width: 626px;
-  height: 590px;
+  width: 676px;
+  height: 804px;
   pointer-events: none;
-  background: url('https://ik.imagekit.io/arl60/Ardent/personal/Astarion/AstarionFBShaded2.png?updatedAt=1776736133437') bottom / contain no-repeat;
-  filter: drop-shadow(0 0 20px rgba(55, 66, 72, 0.8));
+  background: url('https://ik.imagekit.io/arl60/Ardent/personal/Astarion/8-3-1_edit.png?updatedAt=1793679078246') bottom / contain no-repeat;
+  filter: drop-shadow(0 0 1px rgb(140, 188, 203));
+  transform: rotate(16deg);
 }
 .astariont2_bor,
 .astariont2 bor {
@@ -37,9 +38,9 @@
   position: relative;
   box-sizing: border-box;
   overflow: hidden;
-  padding: 3px;
+  padding: 1px;
   border-radius: 400px 400px 0 0;
-  background: linear-gradient(to bottom, #849bb6, #9cafce);
+  background: linear-gradient(to bottom, #fff, #e1f6f5);
   box-shadow: 0 0 3px rgba(0, 0, 0, .8);
 }
 .astariont2_con,
