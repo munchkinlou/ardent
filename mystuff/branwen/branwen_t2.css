@@ -1,220 +1,207 @@
-@import url('https://fonts.googleapis.com/css2?family=Love+Light&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Didact+Gothic&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Amarante&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Winky+Rough:ital,wght@0,300..900;1,300..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Grenze:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Love+Light&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Unica+One&display=swap');
 
-/*
-
-  font-family: "Unica One", sans-serif;
-
-  font-family: "Love Light", cursive;
-  font-weight: 400;
-
-  font-family: "Amarante", serif;
-  font-weight: 400;
-
-  font-family: "Winky Rough", sans-serif;
-  font-weight: 400;
-*/
-
 .branwent2 {
-	position: relative;
-  width: 420px;
+  position: relative;
+  width: 800px;
   margin: 50px auto 40px;
-  position: relative;
-  overflow: visible;
-  padding: 0;
-  background:transparent;
   box-sizing: border-box;
+  font-family: "Didact Gothic", sans-serif;
+  filter: drop-shadow(0 0 2px #1c140ead);
 }
-
-
-.branwent2 credit {
+.branwent2:after {
+  content: 'code by andy';
   position: absolute;
-  width: 100%;
-  display:block;
-
+  right: 162px;
+  bottom: -20px;
   font-family: "Unica One", sans-serif;
-  font-size: 11px;
-  font-weight: bold;
-
-  bottom:-20px;
-  left:0;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  font-size: 12px;
 }
-
-.branwent2_img {
+.branwent2 credit { display: none; }
+.branwent2_img, .branwent2 art {
   position: absolute;
-  top: -12px;
-  left: -176px;
-  width: 182%;
-  height: 512px;
-  background: transparent url('https://ik.imagekit.io/arl60/Ardent/personal/Branwen/IMG_1995.png?updatedAt=1762807789331') no-repeat top;
-  background-size: contain;
+  top: -58px;
+  left: -5px;
   z-index: 5;
+  width: 800px;
+  height: 496px;
+  background: url('https://ik.imagekit.io/arl60/Ardent/personal/Branwen/IMG_1995.png?updatedAt=1762807789331') top / contain no-repeat;
+  filter: drop-shadow(0 0 2px #1c140e);
   pointer-events: none;
-  filter: drop-shadow(0 0 2px rgba(255, 255, 255, 0.9)) drop-shadow(0 0 2px rgba(227, 198, 172, 0.9));
 }
-
-.branwent2_bor {
+.branwent2_bor, .branwent2 bor {
+  display: block;
   position: relative;
-  width: 100%;
-  background: linear-gradient(to bottom, #F2DAC4, #441d11);
+  box-sizing: border-box;
+  width: 480px;
+  margin: 0 auto;
   padding: 2px;
-  box-sizing: border-box;
-  margin: 0 auto;
-  box-shadow: 0 0 10px rgba(0, 0, 0, 0.8);
-  overflow:hidden;
+  background: #573623;
   border-radius: 300px 300px 0 0;
 }
-
-.branwent2_con {
+.branwent2_con, .branwent2 con {
+  display: block;
   position: relative;
-  width: 100%;
+  box-sizing: border-box;
   padding: 15px;
-  box-sizing: border-box;
+  border-radius: inherit;
+  background: #1c140e;
+}
+.branwent2_con:before, .branwent2 con:before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: url('https://ik.imagekit.io/arl60/Ardent/personal/Branwen/15441662_5608378.jpg?updatedAt=1762806267240') top / 100% repeat-y fixed;
+  filter: sepia(1) brightness(.7);
+  opacity: .35;
   pointer-events: none;
-  margin: 0 auto;
-  border-radius: 300px 300px 0 0;
 }
-
-.branwent2_con::before{
-  content:'';
-  position:absolute;
-  inset:0;
-  width:100%;
-  height:100%;
-  background: white url('https://ik.imagekit.io/arl60/Ardent/personal/Branwen/15441662_5608378.jpg?updatedAt=1762806267240') repeat-y;
-  background-size:100%;
-  background-position:top;
-  background-attachment:fixed;
-  box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.9);
-  border-radius: 30px;
-  opacity: 0.6;
-  border-radius: 300px 300px 0 0;
-}
-
-.branwent2_con > * {
+.branwent2_con > * { position: relative; z-index: 2; }
+.branwent2 inbor {
+  display: block;
   position: relative;
-  z-index: 2;
-}
-
-.branwent2_incon {
-  position: relative;
-  overflow: hidden;
-  padding: 450px 15px 80px;
-  width: 100%;
   box-sizing: border-box;
-  background: linear-gradient(to bottom, #211407, #251608cf);
-  box-shadow: 0 0 10px 10px rgba(0, 0, 0, 0.2), inset 0 0 10px rgba(0, 0, 0, 0.8);
+  z-index: 2;
+  padding: 2px;
+  border-radius: inherit;
+  background: linear-gradient(to bottom, #ffe8cc, #8a5739);
+}
+.branwent2_incon, .branwent2 incon {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  padding: 380px 35px 95px;
+  border-radius: inherit;
+  background: linear-gradient(to bottom, #241a12f0 300px, #341e10f0);
+  box-shadow: inset 0 0 10px #000;
+  overflow: hidden;
   text-align: justify;
-  font-family: "Winky Rough", sans-serif;
-  font-weight: 400;
-  font-size:12px;
-  color: #fff0e1;
+  font-size: 15px;
   line-height: 1.2;
-  border-radius: 300px 300px 0 0;
+  color: #fff0e1;
 }
-
-.branwent2_incon d {
-  display:block;
-  margin:0 auto;
-  width:100%;
-  height:10px;
-
-  border-top: 1.1px solid;
-  border-image: linear-gradient(to right, transparent, #377e28, #83F5D0, #377e28, transparent) 1;
-}
-
-.branwent2_incon speak, .branwent2_incon car {
+.branwent2 speak, .branwent2 car, .branwent2 b, .branwent2 .mycode_b {
   font-family: "Amarante", serif;
+  font-size: 17px;
   font-weight: 400;
-  font-size: 14px;
-  text-align: center;
-  text-shadow: none;
   line-height: 0.9;
-  filter: drop-shadow(0 0 1px rgba(0,0,0,0.8)) drop-shadow(0 0 1px rgba(0,0,0,0.8));
+  color: transparent;
+  background: linear-gradient(to bottom, #83f5d0, #3fae8a);
+  -webkit-background-clip: text;
+  background-clip: text;
 }
-
-.branwent2_speech {
+.branwent2 car, .branwent2 b[car] {
+  font-family: "Grenze", serif;
+  font-size: 19px;
+  background-image: linear-gradient(to bottom, #eeae65, #f0790a);
+}
+.branwent2 incon > b:nth-last-of-type(2):has(+ b[car]),
+.branwent2 incon > b:last-of-type:not([car]),
+.branwent2_speech speak {
   display: block;
-  position:absolute;
-  bottom:-3px;
-  left:117px;
-  margin: 0 auto;
+  position: relative;
+  padding: 22px 0 0;
   text-align: center;
-  line-height: 0.8;
-  padding-top: 10px;
-}
-
-.branwent2_speech speak, .branwent2_speech car {
   font-family: "Love Light", cursive;
-  font-weight: 400;
-  text-shadow: none;
-  font-size: 49px;
+  font-size: 54px;
   line-height: 1.1;
-  filter: drop-shadow(0 0 1px rgba(0,0,0,0.8)) drop-shadow(0 0 1px rgba(0,0,0,0.8));
 }
-
-.branwent2_speech car {
+.branwent2 incon > b:nth-last-of-type(2):has(+ b[car]),
+.branwent2 incon > b:last-of-type:not([car]) { padding-bottom: 17px; }
+.branwent2_incon:after, .branwent2 incon:after {
+  content: '';
+  position: absolute;
+  bottom: 87px;
+  left: 0;
+  width: 100%;
+  height: 49px;
+  background: #fbdac3;
+  --di: url('https://ik.imagekit.io/arl60/Ardent/shop/assets/2378399_323869-P9DO7B-875.png?updatedAt=1774888565684') center / contain no-repeat;
+  mask: var(--di);
+  -webkit-mask: var(--di);
+}
+.branwent2_incon d { display: none; }
+.branwent2 incon > b[car]:last-of-type, .branwent2_speech car {
   display: block;
-  font-size: 28px;
+  padding-left: 54px;
+  text-align: center;
+  font-family: "Love Light", cursive;
+  font-size: 32px;
+  line-height: 1.1;
   text-transform: lowercase;
-  padding-left: 65px;
-  margin-top: -20px;
 }
+.branwent2_speech car { margin: -16px 0 0; }
+.branwent2_speech { display: block; text-align: center; }
+.branwent2 incon > b:nth-last-of-type(2):has(+ b[car]),
+.branwent2 incon > b:last-of-type:not([car]),
+.branwent2 incon > b[car]:last-of-type,
+.branwent2_speech {
+  position: absolute;
+  bottom: 15px;
+  left: -7px;
+  width: 100%;
+}
+.branwent2_speech > br { display: none; }
 
-.branwent2_incon speak, .branwent2_speech speak {
-  color: transparent;
-  background: linear-gradient(to bottom, #377e28, #83F5D0);
-  -webkit-background-clip: text;
-  background-clip: text;
-}
-
-.branwent2_incon car, .branwent2_speech car {
-  color: transparent;
-  background: linear-gradient(to bottom, #eeae65, #f0790a);
-  -webkit-background-clip: text;
-  background-clip: text;
-}
 
 @media (max-width: 1200px) {
-
   .branwent2 {
+    left: 50%;
+    transform: translatex(-50%);
+    width: 100%;
+    max-width: 450px;
+    margin: 20px 0 10px;
     filter: none;
-    margin: 10px auto;
   }
-  
-  .branwent2_bor, .branwent2_con, .branwent2_con::before, .branwent2_incon {
-    border-radius:0;
+  .branwent2_img, .branwent2 art, .branwent2:after, .branwent2_con:before, .branwent2 con:before { display: none; }
+  .branwent2_bor, .branwent2 bor, .branwent2_con, .branwent2 con, .branwent2 inbor {
+    width: 100%;
+    padding: 0;
+    background: none;
+    border-radius: 0;
   }
-
-  .branwent2_con::before {
-    display: none;
+  .branwent2_incon, .branwent2 incon {
+    padding: 0;
+    background: none;
+    box-shadow: none;
+    color: inherit;
+    border-radius: 0;
   }
-
-.branwent2 credit {
-  position: relative;
-  inset:auto;
-  display:block;
-  text-align: center;
-  transform:none;
-}
-
-.branwent2_speech {
-  position: relative;
-  inset:auto;
-  padding:0;
-  margin: -10px auto;
-}
-
-.branwent2_img {
-  display: none;
-}
-.branwent2_incon {
-  padding: 10px;
-}
-
+  .branwent2 speak, .branwent2 b, .branwent2 .mycode_b {
+    font-family: "Amarante", serif;
+    font-size: inherit;
+    font-weight: bold;
+    color: inherit;
+    background: none;
+  }
+  .branwent2 car, .branwent2 b[car] {
+    font-family: "Grenze", serif;
+    font-size: 1.15em;
+    font-style: italic;
+    color: inherit;
+    background: none;
+  }
+  .branwent2 incon > b:nth-last-of-type(2):has(+ b[car]),
+  .branwent2 incon > b:last-of-type:not([car]),
+  .branwent2_speech speak,
+  .branwent2 incon > b[car]:last-of-type,
+  .branwent2_speech car,
+  .branwent2_speech {
+    position: static;
+    width: auto;
+    margin: 0;
+    padding: 0;
+    font-size: inherit;
+    font-weight: bold;
+    text-transform: none;
+  }
+  .branwent2 incon > b:nth-last-of-type(2):has(+ b[car]),
+  .branwent2 incon > b:last-of-type:not([car]),
+  .branwent2_speech speak { font-family: "Amarante", serif; }
+  .branwent2 incon > b[car]:last-of-type, .branwent2_speech car { font-family: "Grenze", serif; font-style: italic; }
+  .branwent2_incon:after, .branwent2 incon:after { display: none; }
 }
