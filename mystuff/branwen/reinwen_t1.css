@@ -169,15 +169,15 @@
 .reinwent1 incon > b:last-of-type {
   font-family: "Metamorphous", serif;
   top: 128px;
-  left: -1px;
+  left: 7px;
   font-size: 41px;
   text-transform: uppercase;
   letter-spacing: 5px;
 }
 .reinwent1 incon > u:last-of-type {
   font-family: "Love Light", cursive;
-  top: 80px;
-  left: -12px;
+  top: 83px;
+  left: -3px;
   font-size: 56px;
 }
 @media (max-width: 1200px) {
