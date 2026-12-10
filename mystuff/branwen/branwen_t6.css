@@ -73,7 +73,7 @@
   box-sizing: border-box;
   padding: 620px 35px 65px;
   border-radius: inherit;
-  background: linear-gradient(to bottom, #412a1a,#593316);
+  background: linear-gradient(to bottom, #20100a,#52341e);
   box-shadow: inset 0 0 10px #000;
   overflow: hidden;
   text-align: justify;
@@ -84,7 +84,7 @@
 .branwent6 incon:before {
   content: '';
   position: absolute;
-  bottom: 41px;
+  bottom: 48px;
   left: 50%;
   transform: translateX(-50%);
   width: 90%;
