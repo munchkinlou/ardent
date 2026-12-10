@@ -1,180 +1,176 @@
+
 @import url('https://fonts.googleapis.com/css2?family=Unica+One&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Amarante&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Didact+Gothic&display=swap');
-@font-face {
-  font-family: 'deadlock1';
-  src: url('ACharmingFontExpanded-ZEpB.ttf');
-}
-
-/* 
-  font-family: "Unica One", sans-serif;
-  font-weight: 400;
-
-  font-family: "Didact Gothic", sans-serif;
-  font-weight: 400;
-
-  font-family: "Amarante", serif;
-  font-weight: 400;
-
-  font-family: "deadlock1", serif;
-  font-weight: 400;
-*/
-
+@font-face { font-family: 'deadlock1'; src: url('ACharmingFontExpanded-ZEpB.ttf'); }
 .deadlockt2 {
-	position: relative;
+  position: relative;
   width: 800px;
   margin: 20px auto 40px;
-  position: relative;
-  overflow: visible;
-  padding: 0;
-  background:transparent;
   box-sizing: border-box;
+  font-family: "Didact Gothic", sans-serif;
 }
-
-
-.deadlockt2 credit {
+.deadlockt2:after { content: 'code by andy'; }
+.deadlockt2 credit,
+.deadlockt2:after {
+  display: block;
   position: absolute;
   bottom: -22px;
   right: 0;
+  z-index: 10;
   width: 100%;
-  display:block;
-  text-align:center;
+  text-align: center;
   font-family: "Unica One", sans-serif;
-  font-weight: 400;
   font-size: 12px;
   font-weight: bold;
-  z-index: 10;
 }
-
-.deadlockt2_bor {
+.deadlockt2_bor,
+.deadlockt2 bor {
+  display: block;
   position: relative;
-  width: 100%;
-  background: linear-gradient(to bottom, #202020, #092516 90%);
+  box-sizing: border-box;
+  margin: 0 auto;
   padding: 3px;
-  box-sizing: border-box;
-  margin: 0 auto;
-
-  box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.8);
+  background: linear-gradient(to bottom, #202020, #092516 90%);
+  box-shadow: 0px 0px 2px #000c;
 }
-
-.deadlockt2_con {
+.deadlockt2_con,
+.deadlockt2 con {
+  display: block;
   position: relative;
-  width: 100%;
-  padding: 530px 20px 20px;
   box-sizing: border-box;
   margin: 0 auto;
-  box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.5);
-
-  background: url('https://ik.imagekit.io/arl60/Ardent/personal/Deadlock/hYxd4yP.jpg?updatedAt=1762810391080') no-repeat;
-  background-size: 110%;
-  background-position: top;
-  background-attachment: local;
+  padding: 530px 20px 20px;
+  background: url('https://ik.imagekit.io/arl60/Ardent/personal/Deadlock/hYxd4yP.jpg?updatedAt=1762810391080') top / 110% no-repeat local;
+  box-shadow: inset 0 0 10px #00000080;
 }
-
-.deadlockt2_con::before {
-  position:absolute;
-  content:'';
-  width:100%;
-  height:100%;
-  inset:0;
-
-  box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.8);
-  background: linear-gradient(to bottom, rgba(0,0,0,0) 420px, #111514 600px, #000);
-
-  z-index:1;
+.deadlockt2_con:before,
+.deadlockt2 con:before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(to bottom, #0000 420px, #111514 600px, #000);
+  box-shadow: inset 0 0 10px #000c;
 }
-
-.deadlockt2_con > * {
+.deadlockt2_con > *,
+.deadlockt2 con > * {
   position: relative;
   z-index: 2;
 }
-
-.deadlockt2_incon {
+.deadlockt2 inbor { display: block; }
+.deadlockt2_incon,
+.deadlockt2 incon {
+  display: block;
   position: relative;
-  overflow: hidden;
-  padding: 10px 20px;
-  width: 100%;
   box-sizing: border-box;
-  background: linear-gradient(to bottom, rgba(0,0,0,0), #2A3430AD);
-  text-align: justify;
-  font-family: "Didact Gothic", sans-serif;
-  font-weight: 400;
-  font-size: 11px;
-  color: #afafaf;
-  line-height: 1.2;
+  padding: 10px 20px;
+  overflow: hidden;
+  background: linear-gradient(to bottom, #0000, #2a3430ad);
   border: 1px solid;
-  border-image: linear-gradient(to bottom, rgba(0,0,0,0), #8bbea9) 1;
-  border-top:none;
+  border-top: none;
+  border-image: linear-gradient(to bottom, #0000, #8bbea9) 1;
+  text-align: justify;
+  font-size: 14px;
+  line-height: 1.2;
+  color: #afafaf;
 }
-
-.deadlockt2_incon speak {
+.deadlockt2 incon > br:first-child { display: none; }
+.deadlockt2_incon speak,
+.deadlockt2 incon b,
+.deadlockt2 incon .mycode_b {
   font-family: "Amarante", serif;
+  font-size: 15px;
   font-weight: 400;
-  font-size: 12px;
+  line-height: 0.9;
   text-align: center;
   text-shadow: none;
-  line-height: 0.9;
-  filter: drop-shadow(0 0 1px rgba(0,0,0,0.8)) drop-shadow(0 0 1px rgba(0,0,0,0.8));
+  color: transparent;
+  background: linear-gradient(to bottom, #67ccb0, #429948);
+  -webkit-background-clip: text;
+  background-clip: text;
+  filter: drop-shadow(0 0 1px #000c)
+    drop-shadow(0 0 1px #000c);
 }
-
-.deadlockt2_speech {
+.deadlockt2_speech,
+.deadlockt2 incon > b:last-of-type {
   display: block;
   position: relative;
   margin: 10px 0 -10px;
   padding-top: 5px;
   text-align: center;
 }
-
-.deadlockt2_speech speak {
-  display: inline;
+.deadlockt2_speech speak,
+.deadlockt2 incon > b:last-of-type {
   font-family: "deadlock1", serif;
-  font-weight: 400;
-  text-shadow: none;
   font-size: 41px;
   line-height: 1.1;
-  filter: drop-shadow(0 0 1px rgba(0,0,0,0.8)) drop-shadow(0 0 1px rgba(0,0,0,0.8));
 }
-
-.deadlockt2_incon speak, .deadlockt2_speech speak {
-  color: transparent;
-  background: linear-gradient(to bottom, #67ccb0, #429948);
-  -webkit-background-clip: text;
-  background-clip: text;
+.deadlockt2 incon > b:last-of-type {
+  padding: 18px 0 13px;
 }
-
-.deadlockt2_speech::before {
+.deadlockt2 incon > b:last-of-type ~ br { display: none; }
+.deadlockt2_speech:before,
+.deadlockt2 incon > b:last-of-type:before {
   content: '';
   position: absolute;
   top: 0;
   left: 10px;
   width: 100%;
   height: 1.1px;
-  margin: 0px auto 0;
-  background: linear-gradient(to right, transparent, #6C9B8A, transparent);
+  background: linear-gradient(to right, transparent, #6c9b8a, transparent);
 }
-
 @media (max-width: 1200px) {
-
-.deadlockt2_con {
-  padding: 0;
-  background:none;
-}
-
-  .deadlockt2_con::before {
+  .deadlockt2 {
+    left: 50%;
+    width: 100%;
+    max-width: 450px;
+    margin: 20px 0 10px;
+    transform: translateX(-50%);
+  }
+  .deadlockt2 credit,
+  .deadlockt2:after,
+  .deadlockt2_con:before,
+  .deadlockt2 con:before,
+  .deadlockt2_speech:before,
+  .deadlockt2 incon > b:last-of-type:before {
     display: none;
   }
-
-  .deadlockt2_speech {
-  margin: 0 auto -10px;
-}
-
-
-.deadlockt2 credit {
-  position: relative;
-  inset:auto;
-  display:block;
-  transform: none;
-  margin-top:10px;
-}
-
+  .deadlockt2_bor,
+  .deadlockt2 bor,
+  .deadlockt2_con,
+  .deadlockt2 con {
+    padding: 0;
+    background: none;
+    box-shadow: none;
+  }
+  .deadlockt2_incon,
+  .deadlockt2 incon {
+    padding: 0;
+    background: none;
+    border: none;
+    font-size: inherit;
+    color: inherit;
+  }
+  .deadlockt2_incon speak,
+  .deadlockt2 incon b,
+  .deadlockt2 incon .mycode_b {
+    font-size: inherit;
+    font-weight: bold;
+    line-height: inherit;
+    color: inherit;
+    background: none;
+    filter: none;
+  }
+  .deadlockt2_speech,
+  .deadlockt2_speech speak,
+  .deadlockt2 incon > b:last-of-type {
+    margin: 0;
+    padding: 0;
+    font-family: "Amarante", serif;
+    font-size: inherit;
+    line-height: inherit;
+    text-align: left;
+  }
+  .deadlockt2_speech > br { display: none; }
 }
