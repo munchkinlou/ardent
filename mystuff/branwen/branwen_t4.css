@@ -1,211 +1,207 @@
-@import url('https://fonts.googleapis.com/css2?family=Amarante&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Unica+One&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Didact+Gothic&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=WindSong:wght@400;500&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Amarante&display=swap');
-
+@import url('https://fonts.googleapis.com/css2?family=Grenze:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Love+Light&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Unica+One&display=swap');
 .branwent4 {
-	position: relative;
-  width: 850px;
-  margin: 0 auto 0px;
   position: relative;
-  overflow: visible;
-  padding: 20px 0 0;
+  width: 800px;
+  margin: 90px auto 40px;
   box-sizing: border-box;
   font-family: "Didact Gothic", sans-serif;
-  background-image: url('https://ik.imagekit.io/arl60/Ardent/personal/Branwen/Mun3.png');
-  background-size: contain;
-  background-repeat: no-repeat;
-  background-position: top;
-  height: 850px;
-  filter: drop-shadow(0 0 1px #000000a3);
+  filter: drop-shadow(0 0 2px #140f0aad);
 }
-
 .branwent4:after {
   content: 'code by andy';
-  position:absolute;
-  bottom: 21px;
-  left:50%;
-  transform:translate(-50%);
-  font-size:10px;
-  margin: 10px 10px 0 auto;
+  position: absolute;
+  right: 185px;
+  bottom: -22px;
   font-family: "Unica One", sans-serif;
-  font-weight: bold;
+  font-size: 12px;
+  color: #ffe8cc;
 }
-
+.branwent4 art {
+  position: absolute;
+  top: -28px;
+  left: 3px;
+  z-index: 5;
+  width: 800px;
+  height: 399px;
+  background: url('https://ik.imagekit.io/arl60/Ardent/personal/Branwen/autumnbran.png') top / contain no-repeat;
+  pointer-events: none;
+  filter: drop-shadow(0 0 2px black);
+}
 .branwent4 bor {
   display: block;
   position: relative;
   box-sizing: border-box;
-  width: 370px;
-  padding: 2;
-  margin: 0px 192px 0 auto;
-  
-  border: 2px solid;
-  border-image: linear-gradient(to bottom, #dbeed9, #cdd6cc) 1;
-  
-  border-radius: 0;
-  
-  filter: drop-shadow(1px 1px 2px black);
-}
-.branwent4 bor:before {
-  content: '';
-  position: absolute;
-  inset: 3px;
-  z-index: 1;
-  pointer-events: none;
-  border: 2px solid;
-  border-image: linear-gradient(to bottom, #90a271, #849e64) 1;
+  width: 440px;
+  margin: 0 auto;
+  padding: 2px;
+  border-radius: 300px 300px 0 0;
+  background: #3a2216;
+  --scal:
+    linear-gradient(#000, #000) top / 100% calc(100% - 10px) no-repeat,
+    radial-gradient(circle 10px at 50% 0, #000 96%, #0000) bottom / 20px 10px repeat-x;
+  mask: var(--scal);
+  -webkit-mask: var(--scal);
 }
 .branwent4 con {
   display: block;
   position: relative;
   box-sizing: border-box;
+  padding: 14px 14px 24px;
   border-radius: inherit;
-  width: 100%;
-  padding: 0px;
-  box-sizing: border-box;
-  margin: 0 auto;
+  background: #1f130c;
 }
-
+.branwent4 con:before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: url('https://ik.imagekit.io/arl60/Ardent/personal/Branwen/filibg.png?updatedAt=1775870643706');
+  background-size: cover;
+  filter: sepia(1) saturate(4) brightness(0.6);
+  opacity: 0.5;
+  pointer-events: none;
+}
 .branwent4 inbor {
   display: block;
   position: relative;
   box-sizing: border-box;
-  background: linear-gradient(to bottom, #80501e78, #44290682);
   padding: 2px;
-  border-radius: 0;
+  border-radius: inherit;
+  background: #af8a77;
 }
-
 .branwent4 incon {
   display: block;
   position: relative;
   box-sizing: border-box;
+  padding: 320px 35px 65px;
   border-radius: inherit;
-  padding: 0;
-  width: 100%;
-  height: auto;
-  box-shadow: inset 0 0 10px rgb(36, 13, 7);
+  background: linear-gradient(to bottom, #805539,#321d10);
+  box-shadow: inset 0 0 10px #000;
+  overflow: hidden;
   text-align: justify;
-  font-weight: 400;
-  font-size:13px;
-  color: #dddddd;
-  line-height: 1.2;
-}
-.branwent4 incon t {
-  position: relative;
-  display: block;
-  height: 310px;
-  overflow-y: auto;
-  cursor: pointer;
-  z-index: 10;
-  padding: 10px 10px 0 20px;
-  margin-bottom: -20px;
-  letter-spacing: 0;
-  
-  --scrollbar-thumb: #AAC091;
-  --scrollbar-track: transparent;
-  --scrollbar-width: 6px;
-
-  scrollbar-width: thin;
-  scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
-
-  &::-webkit-scrollbar {
-    width: var(--scrollbar-width);
-  }
-  &::-webkit-scrollbar-track {
-    background: var(--scrollbar-track);
-  }
-  &::-webkit-scrollbar-thumb {
-    background: var(--scrollbar-thumb);
-    border-radius: 3px;
-  }
-}
-.branwent4 incon t > br:first-of-type{display: none;}
-.branwent4 incon b, .branwent4 incon .mycode_b {
-  color: transparent !important;
-  background: linear-gradient(to bottom, #FFE994, #D8BD52) !important;
-  -webkit-background-clip: text !important;
-          background-clip: text !important;
-  text-shadow: none !important;
-  font-family: "Amarante", serif;
   font-size: 15px;
-  font-weight: 400;
-  text-shadow: 0px 0px 2px #000000;
-  line-height: 0.9;
+  line-height: 1.2;
+  color: #ffefe0;
 }
-
+.branwent4 incon:after {
+  content: '';
+  position: absolute;
+  bottom: 77px;
+  left: 0;
+  width: 100%;
+  height: 34px;
+  background: #ffe9cc;
+  --di: url('https://ik.imagekit.io/arl60/Ardent/shop/assets/2378399_323869-P9DO7B-875.png?updatedAt=1774888565684') center / contain no-repeat;
+  mask: var(--di);
+  -webkit-mask: var(--di);
+}
+.branwent4 b,
+.branwent4 .mycode_b {
+  font-family: "Amarante", serif;
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 0.9;
+  color: transparent;
+  background: linear-gradient(to bottom, #6be8c0, #11946b);
+  -webkit-background-clip: text;
+  background-clip: text;
+}
+.branwent4 b[car] {
+  font-family: "Grenze", serif;
+  font-size: 19px;
+  background-image: linear-gradient(to bottom, #ffb877, #f07a2e);
+}
+.branwent4 incon > b:nth-last-of-type(2):has(+ b[car]),
+.branwent4 incon > b:last-of-type:not([car]) {
+  padding: 22px 0 17px;
+  font-family: "Love Light", cursive;
+  font-size: 41px;
+  line-height: 1.1;
+}
+.branwent4 incon > b[car]:last-of-type {
+  display: block;
+  bottom: 23px;
+  padding-left: 45px;
+  font-family: "Love Light", cursive;
+  font-size: 24px;
+  line-height: 1.1;
+  text-transform: lowercase;
+}
+.branwent4 incon > b:nth-last-of-type(2):has(+ b[car]),
 .branwent4 incon > b:last-of-type {
   display: block;
   position: absolute;
-  z-index: 10;
-  bottom: -385px;
-  left: 72px;
+  bottom: 15px;
+  left: -6px;
   width: 100%;
-  font-size:49px;
-  color: #6171d2;
-  font-family: "WindSong", cursive;
-  text-shadow: 1px 1px 2px #0a0906;
+  box-sizing: border-box;
   text-align: center;
-  line-height: 1;
-  text-transform: capitalize;
-  letter-spacing: 0px;
 }
-
-/*
-
 @media (max-width: 1200px) {
-  
   .branwent4 {
+    left: 50%;
     width: 100%;
-    margin: 0;
-  }
-
-  .branwent4 bor {s
     max-width: 450px;
-    width: 100%;
+    margin: 20px 0 10px;
+    filter: none;
+    transform: translateX(-50%);
   }
-  .branwent4 con {
-    padding: 10px;
-  }
-  
-  .branwent4 ely {
+  .branwent4 art,
+  .branwent4:after,
+  .branwent4 con:before,
+  .branwent4 incon:after {
     display: none;
   }
-  
+  .branwent4 bor,
+  .branwent4 con,
   .branwent4 inbor {
-    border-radius: 0;
-  }
-  
-  .branwent4 incon {
-    padding: 10px 20px 0;
-  }
-  
-  .branwent4 incon br:first-child {
-    display: none;
-  }
-
-  .branwent4:after {
-    content: 'code by andy';
-    position:relative;
-    inset: 0;
-    display: block;
-    text-align: center;
-    margin: 10px auto 5px;
-  }
-
-  .branwent4 incon > b:last-of-type {
-    display: block;
     width: 100%;
-    margin: 30px auto -10px;
-    font-size:25px;
-    color: #6171d2;
-    text-shadow: 1px 1px 2px #0a0906;
-    text-align: center;
-    line-height: 1;
-    text-transform: uppercase;
-    letter-spacing: 5px;
+    padding: 0;
+    border-radius: 0;
+    background: none;
+    mask: none;
+    -webkit-mask: none;
   }
-
-
+  .branwent4 incon {
+    padding: 0;
+    border-radius: 0;
+    background: none;
+    box-shadow: none;
+    color: inherit;
+  }
+  .branwent4 b, .branwent4 .mycode_b {
+    font-family: "Amarante", serif;
+    font-size: inherit;
+    font-weight: bold;
+    line-height: inherit;
+    color: inherit;
+    background: none;
+  }
+  .branwent4 b[car] {
+    font-family: "Grenze", serif;
+    font-size: 1.15em;
+    font-style: italic;
+    background: none;
+  }
+  .branwent4 incon > b:nth-last-of-type(2):has(+ b[car]),
+  .branwent4 incon > b:last-of-type:not([car]),
+  .branwent4 incon > b[car]:last-of-type {
+    position: static;
+    width: auto;
+    padding: 0;
+    font-size: inherit;
+    line-height: inherit;
+    text-transform: none;
+  }
+  .branwent4 incon > b:nth-last-of-type(2):has(+ b[car]),
+  .branwent4 incon > b:last-of-type:not([car]) {
+    font-family: "Amarante", serif;
+  }
+  .branwent4 incon > b[car]:last-of-type {
+    font-family: "Grenze", serif;
+  }
 }
