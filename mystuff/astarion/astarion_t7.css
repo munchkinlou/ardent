@@ -61,9 +61,9 @@
   display: block;
   position: relative;
   text-align: justify;
-  font-size: 15px;
+  font-size: 16px;
   line-height: 1.2;
-  color: #ccf0fd;
+  color: #bfebfb;
   text-shadow: 0 1px 2px #000;
 }
 .astariont7 incon t {
@@ -74,7 +74,7 @@
   padding: 0 70px;
   overflow-y: auto;
   clip-path: inset(0 round 10px);
-  background: linear-gradient(to bottom, transparent 340px, #020e13e8 397px, #082029cf), var(--art) -128.5px -107px / 800px auto no-repeat;
+  background: linear-gradient(to bottom, transparent 340px, #21495de8 397px, #071b23ed), var(--art) -128.5px -107px / 800px auto no-repeat;
   background-attachment: local;
   --scrollbar-thumb: #1b9fb0;
   --scrollbar-track: transparent;
