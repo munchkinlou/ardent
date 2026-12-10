@@ -105,14 +105,14 @@
   font-weight: 400;
   line-height: 0.9;
   color: transparent;
-  background: linear-gradient(to bottom, #6be8c0, #11946b);
+  background: linear-gradient(to bottom, #93ffdc, #4bff67);
   -webkit-background-clip: text;
   background-clip: text;
 }
 .branwent4 b[car] {
   font-family: "Grenze", serif;
   font-size: 19px;
-  background-image: linear-gradient(to bottom, #ffb877, #f07a2e);
+  background-image: linear-gradient(to bottom, #ffb877, #ff9f61);
 }
 .branwent4 incon > b:nth-last-of-type(2):has(+ b[car]),
 .branwent4 incon > b:last-of-type:not([car]) {
