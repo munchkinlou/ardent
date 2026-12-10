@@ -1,208 +1,234 @@
 @import url('https://fonts.googleapis.com/css2?family=Unica+One&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Amarante&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Didact+Gothic&display=swap');
-@font-face {
-  font-family: 'deadlock1';
-  src: url('ACharmingFontExpanded-ZEpB.ttf');
-}
-
-/* 
-  font-family: "Unica One", sans-serif;
-  font-weight: 400;
-
-  font-family: "Didact Gothic", sans-serif;
-  font-weight: 400;
-
-  font-family: "Amarante", serif;
-  font-weight: 400;
-
-  font-family: "deadlock1", serif;
-  font-weight: 400;
-*/
-
+@font-face { font-family: 'deadlock1'; src: url('ACharmingFontExpanded-ZEpB.ttf'); }
 .deadlockt3 {
-	position: relative;
-  width: 420px;
-  margin: 120px auto 40px;
   position: relative;
-  overflow: visible;
-  padding: 0;
-  background:transparent;
+  width: 550px;
+  margin: 30px auto 40px;
   box-sizing: border-box;
+  font-family: "Didact Gothic", sans-serif;
 }
-
-
-.deadlockt3 credit {
-  position: absolute;
-  width: 100%;
-  display:block;
-
-  font-family: "Unica One", sans-serif;
-  font-weight: 400;
-  font-size: 12px;
-  font-weight: bold;
-
-  bottom:-18px;
-  left:0;
+.deadlockt3:after { content: 'code by andy'; }
+.deadlockt3 credit,
+.deadlockt3:after {
   display: flex;
+  position: absolute;
+  bottom: -30px;
+  left: 0;
+  width: 100%;
   align-items: center;
   justify-content: center;
+  font-family: "Unica One", sans-serif;
+  font-size: 12px;
+  font-weight: bold;
 }
-
-.deadlockt3_img {
-  position: absolute;
-  top: -118px;
-  left: -162px;
-  width: 182%;
-  height: 585px;
-  background: transparent url('https://ik.imagekit.io/arl60/Ardent/personal/Deadlock/deadlock_bust.png?updatedAt=1761441407401') no-repeat top;
-  background-size: contain;
-  z-index: 5;
-  pointer-events: none;
-  filter: drop-shadow(0 0 2px rgb(255, 0, 0)) drop-shadow(0 0 2px rgba(0, 0, 0, 0.9));
+.deadlockt3_img { display: none; }
+.deadlockt3_bor,
+.deadlockt3 bor,
+.deadlockt3_con,
+.deadlockt3 con,
+.deadlockt3_incon,
+.deadlockt3 incon {
+  border-radius: 300px 300px 0 0;
 }
-
-.deadlockt3_bor {
+.deadlockt3_bor,
+.deadlockt3 bor {
+  display: block;
   position: relative;
-  width: 100%;
-  background: linear-gradient(to bottom, #000, #8f0000);
+  box-sizing: border-box;
+  margin: 0 auto;
   padding: 2px;
-  box-sizing: border-box;
-  margin: 0 auto;
-  box-shadow: 0 0 10px rgba(0, 0, 0, 0.8);
-  overflow:hidden;
-  border-radius: 300px 300px 0 0;
+  background: linear-gradient(to bottom, #210506, #0b0605);
+  filter: drop-shadow(0 0 1px black);
 }
-
-.deadlockt3_con {
-  position: relative;
-  width: 100%;
-  padding: 15px;
-  box-sizing: border-box;
+.deadlockt3_bor:before,
+.deadlockt3 bor:before {
+  content: '';
+  position: absolute;
+  inset: -8px;
+  padding: 3px;
+  border-radius: 311px 311px 0 0;
+  background: linear-gradient(to bottom, #2b0505, #8f0000 60%, #360909);
+  --ring:
+    linear-gradient(#000, #000) content-box,
+    linear-gradient(#000, #000);
+  -webkit-mask: var(--ring);
+  -webkit-mask-composite: xor;
+  mask: var(--ring);
+  mask-composite: exclude;
   pointer-events: none;
+}
+.deadlockt3_con,
+.deadlockt3 con {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
   margin: 0 auto;
-  border-radius: 300px 300px 0 0;
+  padding: 10px;
+  pointer-events: none;
 }
-
-.deadlockt3_con::before{
-  content:'';
-  position:absolute;
-  inset:0;
-  width:100%;
-  height:100%;
-  background: url('https://ik.imagekit.io/arl60/Ardent/shop/sharedmedia/resource-database-vtqHbCY4lTM-unsplash.jpg?updatedAt=1760642470820') no-repeat;
-  background-size:cover;
-  background-position:center;
-  background-attachment:local;
-  box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.9);
-  border-radius: 30px;
-  border-radius: 300px 300px 0 0;
-}
-
-.deadlockt3_con > * {
+.deadlockt3_con { padding: 12px; }
+.deadlockt3_con > *,
+.deadlockt3 con > * {
   position: relative;
   z-index: 2;
 }
-
-.deadlockt3_incon {
-  position: relative;
-  overflow: hidden;
-  padding: 445px 15px 50px;
-  width: 100%;
-  box-sizing: border-box;
-  background: linear-gradient(to bottom, #0c0202, #460B0B8F, #000);
-  box-shadow: 0 0 10px 10px rgba(0, 0, 0, 0.2), inset 0 0 10px rgba(0, 0, 0, 0.8);
-  text-align: justify;
-  font-family: "Didact Gothic", sans-serif;
-  font-weight: 400;
-  font-size:11.5px;
-  color: #ADD9D7;
-  line-height: 1.2;
-  border-radius: 300px 300px 0 0;
-}
-
-.deadlockt3_incon d {
-  display:block;
-  margin:0 auto;
-  width:100%;
-  height:10px;
-
-  border-top: 1.1px solid;
-  border-image: linear-gradient(to right, transparent, #f42f2f, transparent) 1;
-}
-
-.deadlockt3_incon speak {
-  font-family: "Amarante", serif;
-  font-weight: 400;
-  font-size: 12px;
-  text-align: center;
-  text-shadow: none;
-  line-height: 0.9;
-  filter: drop-shadow(0 0 1px rgba(0,0,0,0.8)) drop-shadow(0 0 1px rgba(0,0,0,0.8));
-}
-
-.deadlockt3_speech {
+.deadlockt3 inbor {
   display: block;
-  position:absolute;
-  bottom:-13px;
-  left:135px;
+  padding: 2px;
+  border-radius: inherit;
+  background: linear-gradient(to bottom, #000, #8f0000);
+}
+.deadlockt3_incon,
+.deadlockt3 incon {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  padding: 490px 30px 50px;
+  overflow: hidden;
+  isolation: isolate;
+  background: linear-gradient(to bottom, #0c0202, #1e01018f, #300202);
+  box-shadow: 0 0 10px 10px #0003, inset 0 0 10px #000c;
+  text-align: justify;
+  font-size: 13.5px;
+  line-height: 1.2;
+  color: #fdded7;
+}
+.deadlockt3 incon { padding-bottom: 80px; }
+.deadlockt3 incon > br:first-child { display: none; }
+.deadlockt3_incon:before,
+.deadlockt3 incon:before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: -1;
+  width: 100%;
+  height: 548px;
+  background: url('https://ik.imagekit.io/arl60/Ardent/personal/Deadlock/9-2.png?updatedAt=1794970279607') top / cover no-repeat;
+  --fade: linear-gradient(to bottom, black 80%, transparent);
+  mask: var(--fade);
+  -webkit-mask: var(--fade);
+  pointer-events: none;
+}
+.deadlockt3_incon d,
+.deadlockt3 incon:after {
+  display: block;
+  width: 100%;
+  height: 10px;
   margin: 0 auto;
-  text-align: center;
-  line-height: 0.8;
-  padding-top: 10px;
+  border-top: 1.1px solid;
+  border-image: linear-gradient(to right, transparent, #6aba98, transparent) 1;
 }
-
-.deadlockt3_speech speak {
-  font-family: "deadlock1", serif;
+.deadlockt3 incon:after {
+  content: '';
+  position: absolute;
+  bottom: 69px;
+  left: 15px;
+  width: calc(100% - 30px);
+}
+.deadlockt3_incon speak,
+.deadlockt3 incon b,
+.deadlockt3 incon .mycode_b {
+  font-family: "Amarante", serif;
+  font-size: 16px;
   font-weight: 400;
+  line-height: 0.9;
+  text-align: center;
   text-shadow: none;
-  font-size: 49px;
-  line-height: 1.1;
-  filter: drop-shadow(0 0 1px rgba(0,0,0,0.8)) drop-shadow(0 0 1px rgba(0,0,0,0.8));
-}
-
-.deadlockt3_incon speak, .deadlockt3_speech speak {
   color: transparent;
-  background: linear-gradient(to bottom, #ff2727, #9A2D2D);
+  background: linear-gradient(to bottom, #98daa8, #49b38b);
   -webkit-background-clip: text;
   background-clip: text;
+  filter: drop-shadow(0 0 1px #000c)
+    drop-shadow(0 0 1px #000c);
 }
-
+.deadlockt3_speech {
+  display: block;
+  position: absolute;
+  bottom: -7px;
+  left: 50%;
+  transform:translatex(-50%);
+  margin: 0 auto;
+  padding-top: 10px;
+  text-align: center;
+  line-height: 0.8;
+}
+.deadlockt3_speech speak,
+.deadlockt3 incon > b:last-of-type {
+  width: 100%;
+  font-family: "deadlock1", serif;
+  font-size: 49px;
+  line-height: 1.1;
+}
+.deadlockt3 incon > b:last-of-type {
+  display: block;
+  position: absolute;
+  bottom: 12px;
+  left: 50%;
+  transform:translateX(-50%);
+}
+.deadlockt3 incon > b:last-of-type ~ br { display: none; }
 @media (max-width: 1200px) {
-
   .deadlockt3 {
-    filter: none;
-    margin: 10px auto;
+    left: 50%;
+    width: 100%;
+    max-width: 450px;
+    margin: 20px 0 10px;
+    transform: translateX(-50%);
   }
-  
-  .deadlockt3_bor, .deadlockt3_con, .deadlockt3_con::before, .deadlockt3_incon {
-    border-radius:0;
-  }
-
-  .deadlockt3_con::before {
+  .deadlockt3 credit,
+  .deadlockt3:after,
+  .deadlockt3_bor:before,
+  .deadlockt3 bor:before,
+  .deadlockt3_con:after,
+  .deadlockt3 con:after,
+  .deadlockt3_incon:before,
+  .deadlockt3 incon:before,
+  .deadlockt3_incon d,
+  .deadlockt3 incon:after {
     display: none;
   }
-
-.deadlockt3 credit {
-  position: relative;
-  inset:auto;
-  display:block;
-  text-align: center;
-  transform:none;
-}
-
-.deadlockt3_speech {
-  position: relative;
-  inset:auto;
-  padding:0;
-  margin: -10px auto;
-}
-
-.deadlockt3_img {
-  display: none;
-}
-.deadlockt3_incon {
-  padding: 10px;
-}
-
+  .deadlockt3_bor,
+  .deadlockt3 bor,
+  .deadlockt3_con,
+  .deadlockt3 con,
+  .deadlockt3 inbor {
+    padding: 0;
+    border-radius: 0;
+    background: none;
+    box-shadow: none;
+  }
+  .deadlockt3_incon,
+  .deadlockt3 incon {
+    padding: 0;
+    border-radius: 0;
+    background: none;
+    box-shadow: none;
+    font-size: inherit;
+    color: inherit;
+  }
+  .deadlockt3_incon speak,
+  .deadlockt3 incon b,
+  .deadlockt3 incon .mycode_b {
+    font-size: inherit;
+    font-weight: bold;
+    line-height: inherit;
+    color: inherit;
+    background: none;
+    filter: none;
+  }
+  .deadlockt3_speech,
+  .deadlockt3_speech speak,
+  .deadlockt3 incon > b:last-of-type {
+    position: static;
+    margin: 0;
+    padding: 0;
+    font-family: "Amarante", serif;
+    font-size: inherit;
+    line-height: inherit;
+    text-align: left;
+  }
+  .deadlockt3_speech > br { display: none; }
 }
