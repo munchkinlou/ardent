@@ -16,10 +16,10 @@
 }
 .astariont6 star {
   position: absolute;
-  bottom: -174px;
-  left: -15px;
+  bottom: -153px;
+  left: -29px;
   width: 109%;
-  height: 860px;
+  height: 808px;
   background: transparent url('https://ik.imagekit.io/arl60/Ardent/personal/Astarion/8-3-1_edit.png') no-repeat center top;
   background-size: contain; 
   z-index: 5;
@@ -34,7 +34,7 @@
   font-family: "Unica One", sans-serif;
   text-align: right;
   width: 213px;
-  right: -15px;
+  right: 7px;
   bottom: 217px;
   transform: rotate(90deg);
 }
@@ -42,7 +42,7 @@
   display: block;
   position: relative;
   box-sizing: border-box;
-  width: 600px;
+  width: 550px;
   margin: 0 auto;
   padding: 2px;
   background: linear-gradient(to bottom, #eee7b8, #f0c08e,#d9cfab);
@@ -92,7 +92,7 @@
   position: relative;
   box-sizing: border-box;
   width: 100%;
-  padding: 85px 45px 580px;
+  padding: 90px 40px 580px;
   border-radius: inherit;
   z-index: 9;
   background: linear-gradient(to bottom, #323d4d, #020404);
@@ -137,8 +137,8 @@
 .astariont6 incon > b:last-of-type {
   display:block;
   position: absolute;
-  bottom: 424px;
-  left: -133px;
+  bottom: 395px;
+  left: -117px;
   width: 100%;
   margin: 40px auto 20px;
   z-index: 11;
