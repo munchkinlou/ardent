@@ -76,14 +76,14 @@
   box-sizing: border-box;
   padding: 200px 35px 320px;
   border-radius: inherit;
-  background: linear-gradient(to bottom, #0e0d0d 250px, #23221f);
+  background: linear-gradient(to bottom, #242c30 250px, #171718);
   box-shadow: inset 0 0 10px #000;
   overflow: hidden;
   isolation: isolate;
   text-align: justify;
   font-size: 15px;
   line-height: 1.2;
-  color: #e0dfdd;
+  color: #c3d2d1;
 }
 .astariont8 incon:before {
   content: '';
@@ -95,7 +95,7 @@
   height: 600px;
   background: url('https://ik.imagekit.io/arl60/Ardent/shop/sharedmedia/starrynight.jpg?updatedAt=1753495763500') top center / cover no-repeat;
   filter: grayscale(1);
-  opacity: 1;
+  opacity: 0.6;
   --fade: linear-gradient(to bottom, black, transparent);
   mask: var(--fade);
   -webkit-mask: var(--fade);
