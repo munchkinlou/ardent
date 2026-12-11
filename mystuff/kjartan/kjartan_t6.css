@@ -1,213 +1,252 @@
+@import url('https://fonts.googleapis.com/css2?family=Didact+Gothic&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Amarante&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Grenze:ital,wght@0,100..900;1,100..900&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Eagle+Lake&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Unica+One&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Didact+Gothic&display=swap');
-@font-face {
-  font-family: 'Kjartan1';
-  src: url('VikingNormal-36VL.otf') format('truetype');
-}
-
-/*
-
-  font-family: "Unica One", sans-serif;
-  font-weight: bold;
-
-  font-family: "Amarante", serif;
-  font-weight: 400;
-
-  font-family: "Kjartan1", serif;
-  font-weight: 400;
-
-  font-family: 'Eagle Lake', serif;
-  font-weight: 400;
-
-  font-family: "Didact Gothic", sans-serif;
-  font-weight: 400; 
-
-*/
-
-
-
+@font-face { font-family: 'Kjartan1'; src: url('VikingNormal-36VL.otf') format('truetype'); }
 .kjartant6 {
-	position: relative;
+  position: relative;
   width: 450px;
   margin: 20px auto 80px;
-  position: relative;
-  overflow: visible;
-  padding: 0;
-  background:transparent;
   box-sizing: border-box;
+  font-family: "Didact Gothic", sans-serif;
 }
-
-
-.kjartant6 credit {
+.kjartant6:after {
+  content: 'code by andy || art by missy';
   position: absolute;
-  bottom: 225px;
   right: -233px;
+  bottom: 225px;
+  z-index: 10;
   width: 100%;
-  display:block;
-  text-align:right;
-  font-size: 11px;
+  text-align: right;
   font-family: "Unica One", sans-serif;
-  font-weight: bold;  z-index: 10;
-  transform: rotate(-270deg);
+  font-size: 11px;
+  font-weight: bold;
+  transform: rotate(90deg);
 }
-
+.kjartant6 credit { display: none; }
+.kjartant6 art,
 .kjartant6_img {
   position: absolute;
   bottom: -130px;
   left: -140px;
+  z-index: 5;
   width: 130%;
   height: 500px;
-  background: transparent url('https://ik.imagekit.io/arl60/Ardent/personal/Kjartan/Kjar_Bgless2.png?updatedAt=1756338580981') no-repeat center bottom;
-  background-size: contain; 
-  z-index: 5;
+  background: url('https://ik.imagekit.io/arl60/Ardent/personal/Kjartan/Kjar_Bgless2.png?updatedAt=1756338580981') center bottom / contain no-repeat;
+  filter: saturate(1.5) brightness(1.1) drop-shadow(0 0 5px #000);
   pointer-events: none;
-  transform: rotate(0deg);
-  filter: saturate(1.5) brightness(1.1) drop-shadow(0 0 5px black);
 }
-
+.kjartant6 bor,
 .kjartant6_bor {
+  display: block;
   position: relative;
-  width: 100%;
-  background: linear-gradient(to bottom, #3c220b, #252525 90%);
+  box-sizing: border-box;
   padding: 5px;
-  box-sizing: border-box;
-  margin: 0 auto;
-  box-shadow: -5px -5px 5px black;
+  background: linear-gradient(to bottom, #3a3a3a, #232323 90%);
+  box-shadow: 0px 0px 2px #000;
 }
-
+.kjartant6 con,
 .kjartant6_con {
+  display: block;
   position: relative;
-  width: 100%;
-  padding: 10px;
   box-sizing: border-box;
-  pointer-events: none;
-  margin: 0 auto;
-  box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.5);
-  background: black;
+  padding: 10px;
+  background: #000;
+  box-shadow: inset 0 0 10px #00000080;
 }
-
-.kjartant6_con::before {
+.kjartant6 con:before,
+.kjartant6_con:before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: url('https://ik.imagekit.io/arl60/Ardent/personal/Kjartan/alena-aenami-serenity.jpg?updatedAt=1756337812096') center / cover no-repeat fixed;
+  box-shadow: inset 0 0 5px #000c;
+  filter: grayscale(.9);
+  pointer-events: none;
+}
+.kjartant6 con > *,
+.kjartant6_con > * {
+  position: relative;
+  z-index: 2;
+}
+.kjartant6 inbor {
+  display: block;
+  padding: 2px;
+  background: linear-gradient(to top, #000, #a3a3a3, #fff);
+}
+.kjartant6 incon,
+.kjartant6_incon {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  padding: 10px 20px 350px;
+  overflow: hidden;
+  background: linear-gradient(to bottom, #181818f7, #1d1d1df2, #000000e0);
+  box-shadow:
+    0 0 10px 10px #0003,
+    inset 0 0 10px #000c;
+  text-align: justify;
+  font-size: 15px;
+  line-height: 1.2;
+  color: #f2f2f2;
+}
+.kjartant6_incon {
+  border: 2px solid;
+  border-image: linear-gradient(to top, #000, #a3a3a3, #fff) 1;
+}
+.kjartant6 incon > br:first-child { display: none; }
+.kjartant6 incon b,
+.kjartant6 incon .mycode_b,
+.kjartant6 incon u,
+.kjartant6 incon .mycode_u,
+.kjartant6_incon speak,
+.kjartant6_incon nor,
+.kjartant6_incon spa {
+  font-family: "Amarante", serif;
+  font-size: 17px;
+  font-weight: 400;
+  line-height: .9;
+  text-decoration: none;
+  color: transparent;
+  background: linear-gradient(to bottom, #faf880, #ea9250);
+  -webkit-background-clip: text;
+  background-clip: text;
+  filter:
+    drop-shadow(0 0 1px #000c)
+    drop-shadow(0 0 1px #000c);
+}
+.kjartant6 incon u,
+.kjartant6 incon .mycode_u,
+.kjartant6_incon nor {
+  font-family: "Grenze", serif;
+  font-size: 19px;
+  color: #60e9f3;
+  background: none;
+}
+.kjartant6_incon spa {
+  color: #e68160;
+  background: none;
+}
+.kjartant6 incon > b:last-of-type,
+.kjartant6_speech kjar,
+.kjartant6_speech speak {
+  display: block;
+  position: relative;
+  text-align: center;
+  font-family: "Kjartan1", serif;
+  font-size: 40px;
+  line-height: 1.1;
+  background-image: linear-gradient(to bottom, #ffdc75, #ea9250);
+  filter: drop-shadow(0 0 3px #000c);
+}
+.kjartant6 incon > b:last-of-type {
+  padding-top: 18px;
+}
+.kjartant6_speech kjar,
+.kjartant6_speech speak {
+  margin-bottom: -30px;
+}
+.kjartant6 incon > b:last-of-type:before,
+.kjartant6_speech:before {
   content: '';
   position: absolute;
   top: 0;
   left: 0;
   width: 100%;
-  height: 100%;
-  background: url('https://ik.imagekit.io/arl60/Ardent/personal/Kjartan/alena-aenami-serenity.jpg?updatedAt=1756337812096') no-repeat center;
-  background-size: cover;
-  background-attachment: fixed;
-  pointer-events: none;
-  overflow: hidden;
-  box-shadow: inset 0 0 5px rgba(0, 0, 0, 0.8);
-  filter: grayscale(0.3);
+  height: 1px;
+  background: linear-gradient(to right, transparent, #ffffff70, transparent);
 }
-
-.kjartant6_con > * {
-  position: relative;
-  z-index: 2;
-}
-
-.kjartant6_incon {
-  position: relative;
-  overflow: hidden;
-  padding: 5px 15px 350px;
-  width: 100%;
-  box-sizing: border-box;
-  background: linear-gradient(to bottom, #181615, #211815f0, #000000d6);
-  height: auto;
-  box-shadow: 0 0 10px 10px rgba(0, 0, 0, 0.2), inset 0 0 10px rgba(0, 0, 0, 0.8);
-  text-align: justify;
-  font-family: "Didact Gothic", sans-serif;
-  font-weight: 400; 
-  font-size: 11px;
-  color: #ffffff;
-  line-height: 1.2;
-  border: 2px solid;
-  border-image: linear-gradient(to top, black, rgb(255, 162, 42), white) 1;
-}
-
-.kjartant6_incon speak, .kjartant6_incon nor, .kjartant6_incon spa {
-	font-family: 'Amarante';
-  font-size: 12px;
+.kjartant6 incon > b:last-of-type + u,
+.kjartant6_speech nor {
+  display: block;
   text-align: center;
-  text-shadow: none;
-  filter: drop-shadow(0 0 1px rgba(0,0,0,0.8)) drop-shadow(0 0 1px rgba(0,0,0,0.8));
+  font-family: "Eagle Lake", serif;
+  font-size: 18px;
+  line-height: 1.2;
 }
-
-.kjartant6_incon speak {
-  color: transparent;
-  background: linear-gradient(to bottom, #FAF880, #EA9250);
-  -webkit-background-clip: text;
-  background-clip: text;
+.kjartant6 incon > b:last-of-type + u {
+  margin-top: -12px;
 }
-
-.kjartant6_incon nor {
-  color: #60e9f3;
+.kjartant6 incon > b:last-of-type ~ br {
+  display: none;
 }
-
-.kjartant6_incon spa {
-  color: #e68160;
-}
-
 .kjartant6_speech {
   display: block;
   position: relative;
-  margin: 0 auto;
   text-align: center;
 }
-
-.kjartant6_speech kjar, .kjartant6_speech speak {
-  display: block;
-  font-family: 'Kjartan1';
-  color: transparent;
-  background: linear-gradient(to bottom, #FFDC75, #EA9250);
-  -webkit-background-clip: text;
-  background-clip: text;
-  text-shadow: none;
-  font-size: 40px;
-  line-height: 1.1;
-  filter: drop-shadow(0 0 3px rgba(0,0,0,0.8));
-  margin-bottom:-30px;
-}
-
-.kjartant6_speech nor {
-  font-family: 'Eagle Lake', serif;
-  font-weight: 400;
-  font-size:18px;
-}
-
-.kjartant6_speech::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 10px;
-  width: 100%;
-  height: 1.5px;
-  margin: 0px auto 0;
-  background: linear-gradient(to right, transparent, rgba(255, 124, 29, 0.5), transparent);
-}
-
 @media (max-width: 1200px) {
-
-.kjartant6_con::before {
-  display: none;
-}
-
-.kjartant6 credit {
-  position: relative;
-  inset:auto;
-  text-align:center;
-  transform: none;
-}
-
-.kjartant6_img {
-  display: none;
-}
-
-.kjartant6_incon {
-  padding:10px;
-}
-
+  .kjartant6 {
+    left: 50%;
+    width: 100%;
+    max-width: 450px;
+    margin: 20px 0 10px;
+    transform: translateX(-50%);
+  }
+  .kjartant6 art,
+  .kjartant6_img,
+  .kjartant6:after,
+  .kjartant6 con:before,
+  .kjartant6_con:before,
+  .kjartant6 incon > b:last-of-type:before,
+  .kjartant6_speech:before {
+    display: none;
+  }
+  .kjartant6 bor,
+  .kjartant6_bor,
+  .kjartant6 con,
+  .kjartant6_con,
+  .kjartant6 inbor {
+    padding: 0;
+    background: none;
+    box-shadow: none;
+  }
+  .kjartant6 incon,
+  .kjartant6_incon {
+    padding: 0;
+    border: none;
+    background: none;
+    box-shadow: none;
+    font-size: inherit;
+    color: inherit;
+  }
+  .kjartant6 incon b,
+  .kjartant6 incon .mycode_b,
+  .kjartant6 incon u,
+  .kjartant6 incon .mycode_u,
+  .kjartant6_incon speak,
+  .kjartant6_incon kjar,
+  .kjartant6_incon nor,
+  .kjartant6_incon spa {
+    font-size: inherit;
+    font-weight: bold;
+    line-height: inherit;
+    color: inherit;
+    background: none;
+    filter: none;
+  }
+  .kjartant6 incon u,
+  .kjartant6 incon .mycode_u,
+  .kjartant6_incon nor {
+    font-size: 15px;
+  }
+  .kjartant6 incon > b:last-of-type,
+  .kjartant6_speech kjar,
+  .kjartant6_speech speak {
+    margin: 0;
+    padding: 0;
+    font-size: 32px;
+    font-weight: 400;
+    color: inherit;
+    background: none;
+    filter: none;
+  }
+  .kjartant6_speech > br { display: none; }
+  .kjartant6 incon > b:last-of-type + u,
+  .kjartant6_speech nor {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 400;
+  }
 }
