@@ -1,0 +1,148 @@
+@import url('https://fonts.googleapis.com/css2?family=Didact+Gothic&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Amarante&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Unica+One&display=swap');
+@font-face { font-family: 'deadlock1'; src: url('ACharmingFontExpanded-ZEpB.ttf'); }
+.deadlockt4 {
+  position: relative;
+  width: 800px;
+  margin: 30px auto 40px;
+  box-sizing: border-box;
+  font-family: "Didact Gothic", sans-serif;
+  filter: drop-shadow(0 0 2px #16182bad);
+}
+.deadlockt4:after {
+  content: 'code by andy';
+  position: absolute;
+  right: 195px;
+  bottom: -20px;
+  font-family: "Unica One", sans-serif;
+  font-size: 12px;
+}
+.deadlockt4 art {
+  position: absolute;
+  top: -32px;
+  left: 49%;
+  z-index: 5;
+  width: 375px;
+  height: 352px;
+  transform: translateX(-50%);
+  background: url('https://ik.imagekit.io/arl60/Ardent/personal/Deadlock/DeadlockChibi1.png?updatedAt=1796927151987') center / contain no-repeat;
+  pointer-events: none;
+}
+.deadlockt4 bor {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  width: 420px;
+  margin: 0 auto;
+  padding: 1px;
+  border-radius: 300px 300px 0 0;
+  background: #bfd9cc;
+}
+.deadlockt4 con {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  padding: 12px;
+  border-radius: inherit;
+  background: #0c4644;
+}
+.deadlockt4 inbor {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  padding: 2px;
+  border-radius: inherit;
+  background: #e7e3d0;
+}
+.deadlockt4 incon {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  padding: 270px 25px 0;
+  border-radius: inherit;
+  background: #1d222c;
+  box-shadow: inset 0 0 10px #000;
+  text-align: justify;
+  font-size: 15px;
+  line-height: 1.2;
+  color: #dbe9e6;
+}
+.deadlockt4 b,
+.deadlockt4 .mycode_b {
+  font-family: "Amarante", serif;
+  font-size: 17px;
+  font-weight: 400;
+  line-height: .9;
+  color: transparent;
+  background: #29e797;
+  -webkit-background-clip: text;
+  background-clip: text;
+}
+.deadlockt4 incon > b:last-of-type {
+  display: block;
+  position: relative;
+  margin: -10px 0 -20px;
+  padding: 26px 0 0;
+  text-align: center;
+  font-family: "deadlock1", serif;
+  font-size: 53px;
+  line-height: 1.1;
+}
+.deadlockt4 incon > b:last-of-type:before {
+  content: '';
+  position: absolute;
+  top: 9px;
+  left: 50%;
+  transform:translateX(-50%);
+  width: 102%;
+  height: 1px;
+  border-bottom: 3px dashed #3e7d73;
+}
+@media (max-width: 1200px) {
+  .deadlockt4 {
+    left: 50%;
+    width: 100%;
+    max-width: 450px;
+    margin: 20px 0 10px;
+    filter: none;
+    transform: translateX(-50%);
+  }
+  .deadlockt4 art,
+  .deadlockt4:after,
+  .deadlockt4 incon > b:last-of-type:before {
+    display: none;
+  }
+  .deadlockt4 bor,
+  .deadlockt4 con,
+  .deadlockt4 inbor {
+    width: 100%;
+    padding: 0;
+    border-radius: 0;
+    background: none;
+  }
+  .deadlockt4 incon {
+    padding: 0;
+    border-radius: 0;
+    background: none;
+    box-shadow: none;
+    font-size: inherit;
+    color: inherit;
+  }
+  .deadlockt4 b,
+  .deadlockt4 .mycode_b {
+    font-size: inherit;
+    font-weight: bold;
+    line-height: inherit;
+    color: inherit;
+    background: none;
+  }
+  .deadlockt4 incon > b:last-of-type {
+    margin: 0;
+    padding: 0;
+    font-family: "Amarante", serif;
+    font-size: inherit;
+    text-align: center;
+    background: none;
+  }
+}
