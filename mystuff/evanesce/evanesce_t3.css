@@ -2,207 +2,216 @@
 @import url('https://fonts.googleapis.com/css2?family=Amarante&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Winky+Rough:ital,wght@0,300..900;1,300..900&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Unica+One&display=swap');
-
-/* 
-  font-family: "Unica One", sans-serif;
-  font-weight: 400;
-
-  font-family: "Didact Gothic", sans-serif;
-  font-weight: 400;
-
-  font-family: "Amarante", serif;
-  font-weight: 400;
-
-  font-family: "Love Light", cursive;
-  font-weight: 400;
-*/
-
 .evanescet3 {
-	position: relative;
+  position: relative;
   width: 450px;
   margin: 110px auto 20px;
-  position: relative;
-  overflow: visible;
-  padding: 0;
-  background:transparent;
   box-sizing: border-box;
+  font-family: "Winky Rough", sans-serif;
+  font-weight: 400;
 }
-
-
-.evanescet3 credit {
+.evanescet3:after { content: 'code by andy'; }
+.evanescet3 credit,
+.evanescet3:after {
+  display: flex;
   position: absolute;
+  bottom: -18px;
+  left: 0;
   width: 100%;
-  display: block;
+  align-items: center;
+  justify-content: center;
   font-family: "Unica One", sans-serif;
   font-size: 12px;
   font-weight: bold;
-  bottom: -18px;
-  left: 0;
-  display: flex;
-  align-items: center;
-  justify-content: center;
 }
-
-.evanescet3_img {
+.evanescet3_img,
+.evanescet3 art {
   position: absolute;
   top: -115px;
   left: -80px;
+  z-index: 5;
   width: 142%;
   height: 653px;
-  background: transparent url('https://ik.imagekit.io/arl60/Ardent/personal/Evanesce/IMG_2031.png') no-repeat bottom;
-    background-size: auto;
-  background-size: contain;
-  z-index: 5;
+  background: url('https://ik.imagekit.io/arl60/Ardent/personal/Evanesce/IMG_2031.png') bottom / contain no-repeat;
+  filter: drop-shadow(0 0 2px #000000e6)
+    drop-shadow(0 0 2px #8bcf81e6);
   pointer-events: none;
-  filter: drop-shadow(0 0 2px rgba(0, 0, 0, 0.9)) drop-shadow(0 0 2px rgba(139, 207, 129, 0.9));
 }
-
-.evanescet3_bor {
+.evanescet3_bor,
+.evanescet3 bor,
+.evanescet3_con,
+.evanescet3 con,
+.evanescet3_con:before,
+.evanescet3 con:before,
+.evanescet3_incon,
+.evanescet3 incon {
+  border-radius: 300px 300px 0 0;
+}
+.evanescet3_bor,
+.evanescet3 bor {
+  display: block;
   position: relative;
-  width: 100%;
-  background: linear-gradient(to bottom, #83C874,#49bac0);
+  box-sizing: border-box;
+  margin: 0 auto;
   padding: 2px;
-  box-sizing: border-box;
-  margin: 0 auto;
-  box-shadow: 0 0 10px rgba(0, 0, 0, 0.8);
-  overflow:hidden;
-  
-  border-radius: 300px 300px 0 0;
+  overflow: hidden;
+  background: linear-gradient(to bottom, #83c874, #49bac0);
+  box-shadow: 0 0 10px #000c;
 }
-
-.evanescet3_con {
+.evanescet3_con,
+.evanescet3 con {
+  display: block;
   position: relative;
-  width: 100%;
-  padding: 15px;
   box-sizing: border-box;
-  pointer-events: none;
   margin: 0 auto;
-  
-  border-radius: 300px 300px 0 0;
-
+  padding: 15px;
+  pointer-events: none;
 }
-
-.evanescet3_con::before{
-  content:'';
-  position:absolute;
-  inset:0;
-  width:100%;
-  height:100%;
-  background: white url('https://ik.imagekit.io/arl60/Ardent/shop/sharedmedia/starrynight.jpg?updatedAt=1753495763500') repeat-y;
-  background-size:100%;
-  background-position:bottom;
-  background-attachment:fixed;
-  box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.9);
+.evanescet3_con:before,
+.evanescet3 con:before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: #fff url('https://ik.imagekit.io/arl60/Ardent/shop/sharedmedia/starrynight.jpg?updatedAt=1753495763500') bottom / 100% repeat-y fixed;
+  box-shadow: inset 0 0 10px #000000e6;
   filter: hue-rotate(-100deg);
-  
-    border-radius: 300px 300px 0 0;
-
 }
-
-.evanescet3_con > * {
+.evanescet3_con > *,
+.evanescet3 con > * {
   position: relative;
   z-index: 2;
 }
-
-.evanescet3_incon {
+.evanescet3 inbor {
+  display: block;
+  border-radius: inherit;
+}
+.evanescet3_incon,
+.evanescet3 incon {
+  display: block;
   position: relative;
-  overflow: hidden;
-  padding: 500px 15px 50px;
-  width: 100%;
   box-sizing: border-box;
+  padding: 500px 15px 50px;
+  overflow: hidden;
   background: linear-gradient(to bottom, transparent, #104648a6, #1e2e5db5);
-  box-shadow: 0 0 10px 10px rgba(0, 0, 0, 0.2), inset 0 0 10px rgba(0, 0, 0, 0.8);
+  box-shadow: 0 0 10px 10px #0003, inset 0 0 10px #000c;
   text-align: justify;
-  font-family: "Winky Rough", sans-serif;
-  font-weight: 400;
   font-size: 10px;
-  color: #E8DAEE;
   line-height: 1.2;
-  border-radius: 300px 300px 0 0;
+  color: #e8daee;
 }
-
-.evanescet3_incon d {
-  display:block;
-  margin:0 auto;
-  width:100%;
-  height:10px;
-
+.evanescet3 incon { padding-bottom: 61px; }
+.evanescet3 incon > br:first-child { display: none; }
+.evanescet3_incon d,
+.evanescet3 incon:after {
+  display: block;
+  width: 100%;
+  height: 10px;
+  margin: 0 auto;
   border-top: 1.1px solid;
-  border-image: linear-gradient(to right, transparent, #6ABBDB, transparent) 1;
+  border-image: linear-gradient(to right, transparent, #6abbdb, transparent) 1;
 }
-
-.evanescet3_incon speak {
+.evanescet3 incon:after {
+  content: '';
+  position: absolute;
+  bottom: 50px;
+  left: 15px;
+  width: calc(100% - 30px);
+}
+.evanescet3_incon speak,
+.evanescet3 incon b,
+.evanescet3 incon .mycode_b {
   font-family: "Amarante", serif;
-  font-weight: 400;
   font-size: 13px;
+  font-weight: 400;
+  line-height: 0.9;
   text-align: center;
   text-shadow: none;
-  line-height: 0.9;
-  filter: drop-shadow(0 0 1px rgba(0,0,0,0.8)) drop-shadow(0 0 1px rgba(0,0,0,0.8));
+  color: transparent;
+  background: linear-gradient(to bottom, #82d970, #29b6bd);
+  -webkit-background-clip: text;
+  background-clip: text;
+  filter: drop-shadow(0 0 1px #000c)
+    drop-shadow(0 0 1px #000c);
 }
-
 .evanescet3_speech {
   display: block;
   position: absolute;
   bottom: -4px;
   left: 141px;
   margin: 0 auto;
+  padding-top: 10px;
   text-align: center;
   line-height: 0.8;
-  padding-top: 10px;
 }
-
-.evanescet3_speech speak {
+.evanescet3_speech speak,
+.evanescet3 incon > b:last-of-type {
   font-family: "Love Light", cursive;
-  font-weight: 400;
-  text-shadow: none;
   font-size: 42px;
   line-height: 1.1;
-  filter: drop-shadow(0 0 1px rgba(0,0,0,0.8)) drop-shadow(0 0 1px rgba(0,0,0,0.8));
 }
-
-.evanescet3_incon speak, .evanescet3_speech speak {
-  color: transparent;
-  background: linear-gradient(to bottom, #82D970,#29B6BD);
-  -webkit-background-clip: text;
-  background-clip: text;
+.evanescet3 incon > b:last-of-type {
+  display: block;
+  position: absolute;
+  bottom: 4px;
+  left: 141px;
 }
-
+.evanescet3 incon > b:last-of-type ~ br { display: none; }
 @media (max-width: 1200px) {
-
   .evanescet3 {
-    filter: none;
-    margin: 10px auto;
+    left: 50%;
+    width: 100%;
+    max-width: 450px;
+    margin: 20px 0 10px;
+    transform: translateX(-50%);
   }
-
-  .evanescet3_bor, .evanescet3_con, .evanescet3_incon {
-    border-radius:0;
-  }
-  
-  .evanescet3_con::before {
+  .evanescet3_img,
+  .evanescet3 art,
+  .evanescet3 credit,
+  .evanescet3:after,
+  .evanescet3_con:before,
+  .evanescet3 con:before,
+  .evanescet3_incon d,
+  .evanescet3 incon:after {
     display: none;
   }
-
-.evanescet3 credit {
-  position: relative;
-  inset:auto;
-  display:block;
-  text-align: center;
-  transform:none;
+  .evanescet3_bor,
+  .evanescet3 bor,
+  .evanescet3_con,
+  .evanescet3 con {
+    padding: 0;
+    border-radius: 0;
+    background: none;
+    box-shadow: none;
+  }
+  .evanescet3_incon,
+  .evanescet3 incon {
+    padding: 0;
+    border-radius: 0;
+    background: none;
+    box-shadow: none;
+    font-size: inherit;
+    color: inherit;
+  }
+  .evanescet3_incon speak,
+  .evanescet3 incon b,
+  .evanescet3 incon .mycode_b {
+    font-size: inherit;
+    font-weight: bold;
+    line-height: inherit;
+    color: inherit;
+    background: none;
+    filter: none;
+  }
+  .evanescet3_speech,
+  .evanescet3_speech speak,
+  .evanescet3 incon > b:last-of-type {
+    position: static;
+    margin: 0;
+    padding: 0;
+    font-size: 32px;
+    font-weight: 400;
+    line-height: 1.1;
+    text-align: center;
+  }
+  .evanescet3_speech > br { display: none; }
 }
-
-.evanescet3_speech {
-  position: relative;
-  inset:auto;
-  padding:0;
-}
-
-.evanescet3_img {
-  display: none;
-}
-.evanescet3_incon {
-  padding: 10px;
-}
-
-}
-
