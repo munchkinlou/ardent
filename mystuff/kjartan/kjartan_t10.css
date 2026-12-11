@@ -2,171 +2,237 @@
 @import url('https://fonts.googleapis.com/css2?family=Eagle+Lake&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Unica+One&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Didact+Gothic&display=swap');
-@font-face {
-  font-family: 'Kjartan1';
-  src: url('VikingNormal-36VL.otf') format('truetype');
-}
-
-/*
-
-  font-family: "Unica One", sans-serif;
-  font-weight: bold;
-
-  font-family: "Amarante", serif;
-  font-weight: 400;
-
-  font-family: "Kjartan1", serif;
-  font-weight: 400;
-
-  font-family: 'Eagle Lake', serif;
-  font-weight: 400;
-
-  font-family: "Didact Gothic", sans-serif;
-  font-weight: 400; 
-
-*/
-
+@import url('https://fonts.googleapis.com/css2?family=Grenze:ital,wght@0,100..900;1,100..900&display=swap');
+@font-face { font-family: 'Kjartan1'; src: url('VikingNormal-36VL.otf') format('truetype'); }
+.kjartant10,
 .kjartant10_bor {
-    position:relative;
-  margin: 20px auto 50px;
-  padding: 3px;
+  position: relative;
   width: 800px;
+  margin: 20px auto 50px;
   box-sizing: border-box;
-  box-shadow: 5px 5px 10px black;
-  background: linear-gradient(to bottom, #211107, #000);
+  font-family: "Didact Gothic", sans-serif;
 }
-
-.kjartant10_bor credit {
+.kjartant10:after { content: 'code by andy'; }
+.kjartant10_bor credit,
+.kjartant10:after {
+  display: block;
   position: absolute;
   bottom: -25px;
+  left: 0;
   right: 0;
-  left:0;
-  width: 100%;
-  display:block;
-  text-align:center;
-  font-size: 11px;
-  font-family: "Unica One", sans-serif;
-  font-weight: bold;
   z-index: 10;
-}
-
-.kjartant10_con {
-  position: relative;
-  z-index: 0;
   width: 100%;
-  padding: 420px 20px 20px;
-  box-sizing: border-box;
-  overflow: hidden;
-  background: #2A3354 url('https://ik.imagekit.io/arl60/Ardent/personal/Kjartan/The_blacksmith_.png?updatedAt=1762891944885') no-repeat top;
-  background-size: 100%;
-  background-position: top;
-  box-shadow: inset 0 0 20px rgba(0, 0, 0, 0.8);
-
+  text-align: center;
+  font-family: "Unica One", sans-serif;
+  font-size: 11px;
+  font-weight: bold;
 }
-
-.kjartant10_con::after {
-  content: '';
-  width:100%;
-  height:100%;
-  position: absolute;
-  inset:0;
-  background: linear-gradient(to bottom, transparent 420px, #111114 480px, #04090B);
-  pointer-events: none;
-  box-shadow: inset 0 0 10px black;
+.kjartant10_bor,
+.kjartant10 bor {
+  display: block;
+  padding: 3px;
+  background: linear-gradient(to bottom, #211107, #000);
+  box-shadow: 5px 5px 10px #000;
 }
-
-.kjartant10_incon {
+.kjartant10 bor {
   position: relative;
+  box-sizing: border-box;
+}
+.kjartant10_con,
+.kjartant10 con {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  z-index: 0;
+  padding: 420px 20px 20px;
+  overflow: hidden;
+  background: #2a3354 url('https://ik.imagekit.io/arl60/Ardent/personal/Kjartan/The_blacksmith_.png?updatedAt=1762891944885') top / 100% no-repeat;
+  box-shadow: inset 0 0 20px #000c;
+}
+.kjartant10_con:after,
+.kjartant10 con:after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, transparent 420px, #111114 480px, #04090b);
+  box-shadow: inset 0 0 10px #000;
+  pointer-events: none;
+}
+.kjartant10 inbor { display: block; }
+.kjartant10_incon,
+.kjartant10 incon {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
   z-index: 6;
   padding: 50px 20px 0;
-  width: 100%;
-  box-sizing: border-box;
-  overflow: visible;
-  background: linear-gradient(to bottom, rgba(0,0,0,0) 15%, #1F1514);
+  background: linear-gradient(to bottom, #0000 15%, #1f1514);
   border: 2px solid;
-  border-image: linear-gradient(to bottom,transparent, #E6D8C1, #D7C69E) 1;
   border-top: none;
-
-  font-family: "Goudy Bookletter 1911", serif;
-  font-family: "Didact Gothic", sans-serif;
-  font-weight: 400; 
-  font-size: 11px;
-  color: #fff;
+  border-image: linear-gradient(to bottom, transparent, #e6d8c1, #d7c69e) 1;
   text-align: justify;
-  line-height:1.2;
+  font-size: 14px;
+  line-height: 1.2;
+  color: #fff;
 }
-
-
-.kjartant10_incon speak, .kjartant10_incon nor, .kjartant10_incon spa {
-	font-family: 'Amarante';
-  font-size: 12px;
-  line-height:1;
-  filter: drop-shadow(0 0 1px rgba(0,0,0,0.8)) drop-shadow(0 0 1px rgba(0,0,0,0.8));
+.kjartant10 incon > br:first-child { display: none; }
+.kjartant10_incon speak,
+.kjartant10_incon nor,
+.kjartant10_incon spa,
+.kjartant10 incon b,
+.kjartant10 incon .mycode_b,
+.kjartant10 incon u,
+.kjartant10 incon .mycode_u {
+  font-family: "Amarante", serif;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1;
+  filter:
+    drop-shadow(0 0 1px #000c)
+    drop-shadow(0 0 1px #000c);
 }
-
-.kjartant10_incon speak {
+.kjartant10_incon speak,
+.kjartant10 incon b,
+.kjartant10 incon .mycode_b {
   color: transparent;
-  background: linear-gradient(to bottom, #FFDC75, #EA9250);
+  background: linear-gradient(to bottom, #ffdc75, #ea9250);
   -webkit-background-clip: text;
   background-clip: text;
 }
-
-.kjartant10_incon nor {
+.kjartant10_incon nor,
+.kjartant10 incon u,
+.kjartant10 incon .mycode_u {
+  font-family: "Grenze", serif;
+  font-size: 18px;
+  text-decoration: none;
   color: #60e9f3;
 }
-
-.kjartant10_incon spa {
-  color: #e68160;
-}
-
-
-.kjartant10_speech::before, .kjartant10_spch::before {
-  content: '';
-  display: block;
-  height: 1.1px;
-  line-height: normal;
-  margin: 0 auto;
-  width:100%;
-  background: linear-gradient(to right, transparent 10%, #C6B58C, #E8DFAF, #C6B58C, transparent 90%);
-}
-
+.kjartant10_incon spa { color: #e68160; }
 .kjartant10_spch {
+  position: relative;
   margin: 0 auto;
   text-align: center;
-  font-family: 'Amarante';
+  font-family: "Amarante", serif;
   font-size: 16px;
   font-weight: bold;
 }
-
-
-.kjartant10_spch speak {
+.kjartant10_spch:before,
+.kjartant10 incon > b:last-of-type:before {
+  content: '';
+  display: block;
+  width: 100%;
+  height: 1.1px;
+  margin: 0 auto;
+  line-height: normal;
+  background: linear-gradient(to right, transparent 10%, #c6b58c, #e8dfaf, #c6b58c, transparent 90%);
+}
+.kjartant10 incon > b:last-of-type:before {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+.kjartant10_spch speak,
+.kjartant10 incon > b:last-of-type {
   display: block;
   margin: 0 auto -25px;
-  font-family: 'Kjartan1';
-  font-size:30px;
+  font-family: "Kjartan1", serif;
+  font-size: 30px;
+  font-weight: bold;
 }
-
-.kjartant10_spch nor {
-  font-family: 'Eagle Lake', serif;
+.kjartant10 incon > b:last-of-type {
+  position: relative;
+  margin: 0;
+  padding-top: 20.3px;
+  line-height: 30px;
+  text-align: center;
+}
+.kjartant10_spch nor,
+.kjartant10 incon > b:last-of-type + u {
+  font-family: "Eagle Lake", serif;
+  font-size: 16px;
   font-weight: 400;
-  font-size:16px;
 }
-
-
+.kjartant10 incon > b:last-of-type + u {
+  display: block;
+  margin-top: -6.8px;
+  padding-bottom: 19.2px;
+  line-height: 17px;
+  text-align: center;
+}
+.kjartant10 incon > b:last-of-type ~ br {
+  display: none;
+}
 @media (max-width: 1200px) {
+  .kjartant10,
+  .kjartant10_bor {
+    left: 50%;
+    width: 100%;
+    max-width: 450px;
+    margin: 20px auto 10px;
+    transform: translateX(-50%);
+  }
+  .kjartant10_bor credit,
+  .kjartant10:after,
+  .kjartant10_con:after,
+  .kjartant10 con:after,
   .kjartant10_infade,
-  .kjartant10_con::after {
+  .kjartant10_spch:before,
+  .kjartant10 incon > b:last-of-type:before {
     display: none;
+  }
+  .kjartant10_bor,
+  .kjartant10 bor,
+  .kjartant10_con,
+  .kjartant10 con {
     padding: 0;
+    background: none;
+    box-shadow: none;
   }
-
-  .kjartant10_incon {
-    filter:none;
-    padding:10px;
+  .kjartant10_incon,
+  .kjartant10 incon {
+    padding: 0;
+    background: none;
+    border: none;
+    font-size: inherit;
+    color: inherit;
   }
-
-  .kjartant10_con {
-    padding:0;
-    background:none;
+  .kjartant10_incon speak,
+  .kjartant10_incon nor,
+  .kjartant10_incon spa,
+  .kjartant10 incon b,
+  .kjartant10 incon .mycode_b,
+  .kjartant10 incon u,
+  .kjartant10 incon .mycode_u {
+    font-size: inherit;
+    font-weight: bold;
+    line-height: inherit;
+    color: inherit;
+    background: none;
+    filter: none;
+  }
+  .kjartant10_incon nor,
+  .kjartant10 incon u,
+  .kjartant10 incon .mycode_u {
+    font-size: 15px;
+  }
+  .kjartant10_spch,
+  .kjartant10_spch speak,
+  .kjartant10_spch nor,
+  .kjartant10 incon > b:last-of-type,
+  .kjartant10 incon > b:last-of-type + u {
+    margin: 0;
+    padding: 0;
+    line-height: 1.2;
+    text-align: center;
+  }
+  .kjartant10_spch speak,
+  .kjartant10 incon > b:last-of-type {
+    font-size: 30px;
+  }
+  .kjartant10_spch br { display: none; }
+  .kjartant10_spch nor,
+  .kjartant10 incon > b:last-of-type + u {
+    font-size: 16px;
+    font-weight: 400;
   }
 }
