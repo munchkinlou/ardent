@@ -2,127 +2,161 @@
 @import url('https://fonts.googleapis.com/css2?family=Amarante&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Didact+Gothic&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Love+Light&display=swap');
-
-/* 
-  font-family: "Love Light", cursive;
-  font-weight: 400;
-
-  font-family: "Unica One", arial;
-
-  font-family: "Didact Gothic", sans-serif;
-  font-weight: 400;
-
-  font-family: "Amarante", serif;
-  font-weight: 400;
-*/
-
+.jinwoot6,
 .jinwoot6_bor {
   position: relative;
-  padding: 1px;
-  background: linear-gradient(to bottom, #F1972C, #F2D544,#F1972C);
-  box-sizing: border-box;
   width: 600px;
   margin: 20px auto 30px;
-  box-shadow:
-  0px 0px 10px rgba(0, 0, 0, 0.85);
-
-}
-
-.jinwoot6_bor credit {
-  position: absolute;
-  bottom: -17px;
-  left:50%;
-  transform: translateX(-50%);
-  display:block;
-  text-align:right;
-  font-size:10px;
-  font-weight: bold;
-  font-family: "Unica One", arial;
-
-}
-
-.jinwoot6_con {
-  width: 100%;
-  height: autp;
-  padding: 460px 0 0px;
-  position: relative;
   box-sizing: border-box;
-  overflow: visible;
-  background: #1F1720 url('https://ik.imagekit.io/arl60/Ardent/personal/Jinwoo/babyjin2.png') no-repeat top;
-  background-size: 100%;
-  z-index: 1;
-  pointer-events: none;
-  box-shadow: inset 0 0 10px black;
-}
-
-.jinwoot6_incon {
-  position: relative;
-  width: 100%;
-  min-height: 100px;
-  padding: 10px 25px;
-  box-sizing: border-box;
-  overflow: visible;
-  background: linear-gradient(to bottom, #23161D, #171525);
-  z-index: 3;
-  box-shadow: inset 0 0 10px black;
-
-  color: #fdfbf9;
   font-family: "Didact Gothic", sans-serif;
   font-weight: 400;
-	font-size:10px;
-	line-height:1.4;
-	text-align:justify;
-  
 }
-
-.jinwoot6_incon speak {
-  color: transparent;
-	font-family: 'Amarante';
-  font-size: 13px;
-  color: transparent;
-  line-height:0.9;
-}
-
-.jinwoot6_spch {
-  position: relative;
-  margin: -10px 0 -25px 0;
-  padding-top:12px;
-}
-
-.jinwoot6_spch speak {
+.jinwoot6:after { content: 'code by andy'; }
+.jinwoot6_bor credit,
+.jinwoot6:after {
   display: block;
-  font-family: "Love Light", cursive;
-  font-weight: 400;
-  font-size:30px;
+  position: absolute;
+  bottom: -17px;
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: right;
+  font-family: "Unica One", arial;
+  font-size: 10px;
   font-weight: bold;
-  line-height: 0.9;
 }
-
-.jinwoot6_incon speak, .jinwoot6_spch speak {
-  color: transparent;
+.jinwoot6_bor,
+.jinwoot6 bor {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  padding: 1px;
+  background: linear-gradient(to bottom, #f1972c, #f2d544, #f1972c);
+  box-shadow: 0 0 10px #000000d9;
+}
+.jinwoot6_con,
+.jinwoot6 con {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  z-index: 1;
+  padding: 460px 0 0;
+  background: #1f1720 url('https://ik.imagekit.io/arl60/Ardent/personal/Jinwoo/babyjin2.png') top / 100% no-repeat;
+  box-shadow: inset 0 0 10px #000;
+  pointer-events: none;
+}
+.jinwoot6 inbor { display: block; }
+.jinwoot6_incon,
+.jinwoot6 incon {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  z-index: 3;
+  min-height: 100px;
+  padding: 10px 25px;
+  background: linear-gradient(to bottom, #23161d, #171525);
+  box-shadow: inset 0 0 10px #000;
+  text-align: justify;
+  font-size: 10px;
+  line-height: 1.4;
+  color: #fdfbf9;
+}
+.jinwoot6 incon > br:first-child { display: none; }
+.jinwoot6_incon speak,
+.jinwoot6 incon b,
+.jinwoot6 incon .mycode_b {
+  font-family: "Amarante", serif;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 0.9;
   text-align: center;
+  color: transparent;
   background: linear-gradient(to bottom, #ffe8c4, #e6c28a);
   -webkit-background-clip: text;
   background-clip: text;
-
-  filter: drop-shadow(0 0 1px rgba(0,0,0,0.8)) drop-shadow(0 0 1px rgba(0,0,0,0.8));
+  filter: drop-shadow(0 0 1px #000c)
+    drop-shadow(0 0 1px #000c);
 }
-
-.jinwoot6_spch::before {
+.jinwoot6_spch,
+.jinwoot6 incon > b:last-of-type {
+  position: relative;
+  margin: -10px 0 -25px;
+  padding-top: 12px;
+}
+.jinwoot6_spch speak,
+.jinwoot6 incon > b:last-of-type {
+  display: block;
+  font-family: "Love Light", cursive;
+  font-size: 30px;
+  font-weight: bold;
+  line-height: 0.9;
+}
+.jinwoot6 incon > b:last-of-type {
+  padding: 26px 0 28px;
+}
+.jinwoot6 incon > b:last-of-type ~ br { display: none; }
+.jinwoot6_spch:before,
+.jinwoot6 incon > b:last-of-type:before {
   content: '';
   position: absolute;
   top: 10px;
   left: 50%;
-  transform: translate(-50%);
-  background: linear-gradient(to right, transparent, #FDC283, transparent);
-  height: 1.2px;
   width: 60%;
+  height: 1.2px;
+  transform: translate(-50%);
+  background: linear-gradient(to right, transparent, #fdc283, transparent);
 }
-
 @media (max-width: 1200px) {
-  .jinwoot6_con {
-    background:none;
-    padding:10px;
+  .jinwoot6,
+  .jinwoot6_bor {
+    width: 100%;
+    max-width: 450px;
+    margin: 20px auto 10px;
+    padding: 0;
+    background: none;
+    box-shadow: none;
   }
-
+  .jinwoot6 bor {
+    padding: 0;
+    background: none;
+    box-shadow: none;
+  }
+  .jinwoot6_bor credit,
+  .jinwoot6:after,
+  .jinwoot6_spch:before,
+  .jinwoot6 incon > b:last-of-type:before {
+    display: none;
+  }
+  .jinwoot6_con,
+  .jinwoot6 con {
+    padding: 0;
+    background: none;
+  }
+  .jinwoot6_incon,
+  .jinwoot6 incon {
+    padding: 0;
+    background: none;
+    box-shadow: none;
+    font-size: inherit;
+    color: inherit;
+  }
+  .jinwoot6_incon speak,
+  .jinwoot6 incon b,
+  .jinwoot6 incon .mycode_b {
+    font-size: inherit;
+    font-weight: bold;
+    line-height: inherit;
+    color: inherit;
+    background: none;
+    filter: none;
+  }
+  .jinwoot6_spch,
+  .jinwoot6_spch speak,
+  .jinwoot6 incon > b:last-of-type {
+    margin: 0;
+    padding: 0;
+    font-size: 30px;
+    line-height: 1.1;
+    text-align: center;
+  }
+  .jinwoot6_spch > br { display: none; }
 }
