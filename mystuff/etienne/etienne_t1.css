@@ -1,0 +1,188 @@
+@import url('https://fonts.googleapis.com/css2?family=Didact+Gothic&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Amarante&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=WindSong:wght@400;500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Unica+One&display=swap');
+.etiennet1 {
+  position: relative;
+  width: 800px;
+  margin: 120px auto 40px;
+  box-sizing: border-box;
+  font-family: "Didact Gothic", sans-serif;
+  filter: drop-shadow(0 0 3px #000c);
+}
+.etiennet1:after {
+  content: 'code by andy';
+  position: absolute;
+  left: 7px;
+  bottom: -20px;
+  font-family: "Unica One", sans-serif;
+  font-size: 12px;
+}
+.etiennet1 art {
+  position: absolute;
+  bottom: 2px;
+  left: 2px;
+  z-index: 10;
+  width: 474px;
+  height: 644px;
+  background: url('https://ik.imagekit.io/arl60/Ardent/personal/Gambit/finished_ych_by_slobberingdogg_dn9p10e.png?updatedAt=1795642236517') left bottom / auto 100% no-repeat;
+  pointer-events: none;
+  filter: drop-shadow(0 0 2px #b96a6adb);
+}
+.etiennet1 bor {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  width: 100%;
+  margin: 0 auto;
+  padding: 2px;
+  background: #421522;
+}
+.etiennet1 con {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  padding: 15px;
+  background: #0d0b0c;
+}
+.etiennet1 con:before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: url('https://ik.imagekit.io/arl60/Ardent/shop/sharedmedia/photo-1589560486062-db6aa7947af0.jpg?updatedAt=1754332106581') center / cover no-repeat fixed;
+  filter: hue-rotate(-30deg) saturate(0.3);
+  opacity: .45;
+  pointer-events: none;
+}
+.etiennet1 inbor {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  z-index: 6;
+  width: 427px;
+  margin-left: auto;
+  padding: 1px;
+  background: #602634;
+  filter: drop-shadow(0 0 3px #000);
+}
+.etiennet1 incon {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  padding: 0 0 50px;
+  background: #452528;
+  box-shadow: inset 0 0 10px #000;
+  text-align: justify;
+  font-size: 15px;
+  line-height: 1.2;
+  color: #dec9c9;
+}
+.etiennet1 incon t {
+  display: block;
+  height: 310px;
+  padding: 30px 20px 0 35px;
+  overflow-y: auto;
+  --scrollbar-thumb: #704d51;
+  --scrollbar-track: transparent;
+  --scrollbar-width: 6px;
+  scrollbar-width: thin;
+  scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
+  &::-webkit-scrollbar {
+    width: var(--scrollbar-width);
+  }
+  &::-webkit-scrollbar-track {
+    background: var(--scrollbar-track);
+  }
+  &::-webkit-scrollbar-thumb {
+    background: var(--scrollbar-thumb);
+    border-radius: 3px;
+  }
+}
+.etiennet1 incon t > br:nth-of-type(-n+2) {
+  display: none;
+}
+.etiennet1 b,
+.etiennet1 .mycode_b {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: .9;
+  color: #ff87b4;
+}
+.etiennet1 incon > b:last-of-type {
+  display: block;
+  position: absolute;
+  bottom: 7px;
+  left: -10px;
+  width: 100%;
+  text-align: center;
+  font-family: "WindSong", cursive;
+  font-size: 40px;
+  font-weight: 400;
+  line-height: 1.1;
+}
+.etiennet1 incon:after {
+  content: '';
+  position: absolute;
+  bottom: 50px;
+  left: 20%;
+  width: 60%;
+  height: 24px;
+  background: #c6868d;
+  --di: url('https://ik.imagekit.io/arl60/Ardent/shop/assets/2.png?updatedAt=1761259622322') center / contain no-repeat;
+  mask: var(--di);
+  -webkit-mask: var(--di);
+}
+@media (max-width: 1200px) {
+  .etiennet1 {
+    left: 50%;
+    width: 100%;
+    max-width: 450px;
+    margin: 20px 0 10px;
+    filter: none;
+    transform: translateX(-50%);
+  }
+  .etiennet1 art,
+  .etiennet1:after,
+  .etiennet1 con:before,
+  .etiennet1 con:after,
+  .etiennet1 incon:after {
+    display: none;
+  }
+  .etiennet1 bor,
+  .etiennet1 con,
+  .etiennet1 inbor {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    background: none;
+    filter: none;
+  }
+  .etiennet1 incon {
+    padding: 0;
+    background: none;
+    box-shadow: none;
+    font-size: inherit;
+    color: inherit;
+  }
+  .etiennet1 incon t {
+    height: auto;
+    padding: 0;
+    overflow: visible;
+  }
+  .etiennet1 b,
+  .etiennet1 .mycode_b {
+    font-size: inherit;
+    font-weight: bold;
+    line-height: inherit;
+    color: inherit;
+    background: none;
+  }
+  .etiennet1 incon > b:last-of-type {
+    position: static;
+    font-size: 32px;
+    font-weight: 400;
+    text-align: center;
+  }
+}
