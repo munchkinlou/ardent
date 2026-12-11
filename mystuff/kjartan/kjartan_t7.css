@@ -1,211 +1,245 @@
+@import url('https://fonts.googleapis.com/css2?family=Didact+Gothic&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Amarante&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Grenze:ital,wght@0,100..900;1,100..900&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Eagle+Lake&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Unica+One&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Didact+Gothic&display=swap');
-@font-face {
-  font-family: 'Kjartan1';
-  src: url('VikingNormal-36VL.otf') format('truetype');
-}
-
-/*
-
-  font-family: "Unica One", sans-serif;
-  font-weight: bold;
-
-  font-family: "Amarante", serif;
-  font-weight: 400;
-
-  font-family: "Kjartan1", serif;
-  font-weight: 400;
-
-  font-family: 'Eagle Lake', serif;
-  font-weight: 400;
-
-  font-family: "Didact Gothic", sans-serif;
-  font-weight: 400; 
-
-*/
-
+@font-face { font-family: 'Kjartan1'; src: url('VikingNormal-36VL.otf') format('truetype'); }
 .kjartant7 {
-	position: relative;
-  width: 400px;
-  margin: 20px auto 220px;
   position: relative;
-  overflow: visible;
-  padding: 0;
-  background:transparent;
+  width: 500px;
+  margin: 20px auto 220px;
   box-sizing: border-box;
-  filter: drop-shadow(0 8px 10px rgba(0,0,0,0.75));
+  font-family: "Didact Gothic", sans-serif;
 }
-
-.kjartant7 credit {
+.kjartant7:after {
+  content: 'code by andy';
   position: absolute;
-  bottom: 205px;
-  right: -206px;
-  width: 100%;
-  display:block;
-  text-align:right;
-  font-size: 11px;
-  font-family: "Unica One", sans-serif;
-  font-weight: bold;
+  right: -12px;
+  bottom: -20px;
   z-index: 10;
-  transform: rotate(-270deg);
+  width: 100%;
+  text-align: left;
+  font-family: "Unica One", sans-serif;
+  font-size: 11px;
+  font-weight: bold;
 }
-
-
+.kjartant7 credit { display: none; }
+.kjartant7 art,
 .kjartant7_img {
   position: absolute;
-  bottom: -230px;
-  left: -200px;
-  width: 200%;
-  height: 600px;
-  background: transparent url('https://ik.imagekit.io/arl60/Ardent/personal/Kjartan/kjartan_leap.png?updatedAt=1757722955975') no-repeat center bottom;
-  background-size: 100%; 
+  bottom: -111px;
+  left: -241px;
   z-index: 5;
+  width: 200%;
+  height: 488px;
+  background: url('https://ik.imagekit.io/arl60/Ardent/personal/Kjartan/kjartan_leap.png?updatedAt=1757722955975') center bottom / contain no-repeat;
+  filter: drop-shadow(0 0 5px #000000b2);
   pointer-events: none;
-  filter: drop-shadow(0px 0px 10px rgba(0,0,0,0.75));
 }
-
+.kjartant7 bor,
 .kjartant7_bor {
+  display: block;
   position: relative;
-  width: 100%;
-  background: linear-gradient(to bottom, #202020, #000);
+  box-sizing: border-box;
   padding: 3px;
-  box-sizing: border-box;
-  margin: 0;
+  background: linear-gradient(to bottom, #2a2a2a, #000);
 }
-
+.kjartant7 con,
 .kjartant7_con {
+  display: block;
   position: relative;
-  width: 100%;
-  padding: 10px;
   box-sizing: border-box;
-  pointer-events: none;
-  margin: 0 auto;
-  box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.5);
+  padding: 10px;
+  box-shadow: inset 0 0 10px #00000080;
 }
-
-.kjartant7_con::before {
+.kjartant7 con:before,
+.kjartant7_con:before {
   content: '';
   position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  background: url('https://ik.imagekit.io/arl60/Ardent/personal/Kjartan/mist.jpg?updatedAt=1753534365590') no-repeat center;
-  background-size: cover;
-  background-attachment: fixed;
+  inset: 0;
+  background: url('https://ik.imagekit.io/arl60/Ardent/personal/Kjartan/mist.jpg?updatedAt=1753534365590') center / cover no-repeat fixed;
+  box-shadow: inset 0 0 10px #00000080;
+  filter: grayscale(.6);
   pointer-events: none;
-  overflow: hidden;
-  box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.5);
-  filter: grayscale(0.6);
 }
-
+.kjartant7 con > *,
 .kjartant7_con > * {
   position: relative;
   z-index: 2;
 }
-
+.kjartant7 inbor {
+  display: block;
+  padding: 1px;
+  background: linear-gradient(to bottom, #6b6b6b, #000 40%);
+}
+.kjartant7 incon,
 .kjartant7_incon {
+  display: block;
   position: relative;
-  overflow: hidden;
-  padding: 10px 20px;
-  width: 100%;
   box-sizing: border-box;
-  background: linear-gradient(to bottom, rgba(43, 43, 43, 0.8), #000000ed);
-  height: auto;
-  box-shadow: inset 0 0 10px black, 0 0 10px 10px rgba(122, 122, 122, 0.2);
+  padding: 10px 22px;
+  overflow: hidden;
+  background: linear-gradient(to bottom, #2b2b2bd9, #000000f0);
+  box-shadow:
+    inset 0 0 10px #000,
+    0 0 10px 10px #7a7a7a33;
   text-align: justify;
-  font-family: "Didact Gothic", sans-serif;
-  font-weight: 400;  
-  font-size: 12px;
-  color: #ffffff;
+  font-size: 15px;
   line-height: 1.2;
-  border: 1.5px solid #000000;
+  color: #f2f2f2;
 }
-
-.kjartant7_incon speak, .kjartant7_incon nor, .kjartant7_incon spa {
-	font-family: 'Amarante';
-  font-size: 12px;
-  text-align: center;
-  text-shadow: none;
-  filter: drop-shadow(0 0 1px rgba(0,0,0,0.8)) drop-shadow(0 0 1px rgba(0,0,0,0.8));
-}
-
-.kjartant7_incon speak {
+.kjartant7_incon { border: 1.5px solid #000; }
+.kjartant7 incon > br:first-child { display: none; }
+.kjartant7 incon b,
+.kjartant7 incon .mycode_b,
+.kjartant7 incon u,
+.kjartant7 incon .mycode_u,
+.kjartant7_incon speak,
+.kjartant7_incon nor,
+.kjartant7_incon spa {
+  font-family: "Amarante", serif;
+  font-size: 17px;
+  font-weight: 400;
+  line-height: .9;
+  text-decoration: none;
   color: transparent;
-  background: linear-gradient(to bottom, #FAF880, #EA9250);
+  background: linear-gradient(to bottom, #faf880, #ea9250);
   -webkit-background-clip: text;
   background-clip: text;
+  filter:
+    drop-shadow(0 0 1px #000c)
+    drop-shadow(0 0 1px #000c);
 }
-
+.kjartant7 incon u,
+.kjartant7 incon .mycode_u,
 .kjartant7_incon nor {
+  font-family: "Grenze", serif;
+  font-size: 19px;
   color: #60e9f3;
+  background: none;
 }
-
-.kjartant7_speech spa {
+.kjartant7_incon spa {
   color: #e68160;
+  background: none;
 }
-
-.kjartant7_speech::before {
+.kjartant7 incon > b:last-of-type,
+.kjartant7_speech speak {
+  display: block;
+  position: relative;
+  text-align: center;
+  font-family: "Kjartan1", serif;
+  font-size: 35px;
+  line-height: 1.1;
+  background-image: linear-gradient(to bottom, #ffdc75, #ea9250);
+  filter: drop-shadow(0 0 3px #000c);
+}
+.kjartant7 incon > b:last-of-type {
+  padding: 48px 0 0 150px;
+}
+.kjartant7_speech speak { margin-bottom: -20px; }
+.kjartant7 incon > b:last-of-type:before,
+.kjartant7_speech:before {
   content: '';
   position: absolute;
   top: 0;
   left: 0;
   width: 100%;
-  height: 1.1px;
-  margin: 0 auto;
+  height: 1px;
   background: linear-gradient(to right, transparent, #ffc375, transparent);
 }
-
+.kjartant7 incon > b:last-of-type + u,
+.kjartant7_speech nor {
+  display: block;
+  text-align: center;
+  font-family: "Eagle Lake", serif;
+  font-size: 18px;
+  line-height: 1.2;
+}
+.kjartant7 incon > b:last-of-type + u {
+  margin-top: -2px;
+  padding: 0 0 200px 150px;
+}
+.kjartant7 incon > b:last-of-type ~ br {
+  display: none;
+}
 .kjartant7_speech {
   display: block;
   position: relative;
-  margin: 0 auto;
-  padding: 30px 0 50px 80px;
-  text-align:center;
+  padding: 30px 0 160px 120px;
+  text-align: center;
 }
-
-.kjartant7_speech speak {
-  display: block;
-  font-family: 'Kjartan1';
-  color: transparent;
-  background: linear-gradient(to bottom, #FFDC75, #EA9250);
-  -webkit-background-clip: text;
-  background-clip: text;
-  text-shadow: none;
-  font-size:35px;
-  line-height: 1.1;
-  filter: drop-shadow(0 0 3px rgba(0,0,0,0.8));
-  margin-bottom:-20px;
-}
-
-.kjartant7_speech nor {
-  font-family: 'Eagle Lake', serif;
-  font-weight: 400;
-  font-size:18px;
-}
-
 @media (max-width: 1200px) {
-
   .kjartant7 {
+    left: 50%;
+    width: 100%;
+    max-width: 450px;
+    margin: 20px 0 10px;
     filter: none;
+    transform: translateX(-50%);
   }
-
-  .kjartant7_con::before {
+  .kjartant7 art,
+  .kjartant7_img,
+  .kjartant7:after,
+  .kjartant7 con:before,
+  .kjartant7_con:before,
+  .kjartant7 incon > b:last-of-type:before,
+  .kjartant7_speech:before,
+  .kjartant7_speech > br {
     display: none;
   }
-
-.kjartant7_incon {
-  min-height: 10px;
-}
-
-.kjartant7 credit {
-  position:relative;
-  inset: auto;
-  display:block;
-  text-align:center;
-  transform: none;
-}
-
+  .kjartant7 bor,
+  .kjartant7_bor,
+  .kjartant7 con,
+  .kjartant7_con,
+  .kjartant7 inbor {
+    padding: 0;
+    background: none;
+    box-shadow: none;
+  }
+  .kjartant7 incon,
+  .kjartant7_incon {
+    padding: 0;
+    border: none;
+    background: none;
+    box-shadow: none;
+    font-size: inherit;
+    color: inherit;
+  }
+  .kjartant7 incon b,
+  .kjartant7 incon .mycode_b,
+  .kjartant7 incon u,
+  .kjartant7 incon .mycode_u,
+  .kjartant7_incon speak,
+  .kjartant7_incon nor,
+  .kjartant7_incon spa {
+    font-size: inherit;
+    font-weight: bold;
+    line-height: inherit;
+    color: inherit;
+    background: none;
+    filter: none;
+  }
+  .kjartant7 incon u,
+  .kjartant7 incon .mycode_u,
+  .kjartant7_incon nor {
+    font-size: 15px;
+  }
+  .kjartant7_speech { padding: 0; }
+  .kjartant7 incon > b:last-of-type,
+  .kjartant7_speech speak {
+    margin: 0;
+    padding: 0;
+    font-size: 32px;
+    font-weight: 400;
+    color: inherit;
+    background: none;
+    filter: none;
+  }
+  .kjartant7 incon > b:last-of-type + u,
+  .kjartant7_speech nor {
+    margin: 0;
+    padding: 0;
+    font-size: 16px;
+    font-weight: 400;
+  }
 }
