@@ -59,7 +59,7 @@
   display: block;
   position: relative;
   box-sizing: border-box;
-  padding: 0px 25px 0;
+  padding: 0px 25px 40px;
   min-height: 300px;
   border-radius: inherit;
   background: #7a789e;
