@@ -60,6 +60,7 @@
   position: relative;
   box-sizing: border-box;
   padding: 0px 25px 0;
+  min-height: 300px;
   border-radius: inherit;
   background: #7a789e;
   box-shadow: inset 0 0 10px #3d2e75c9;
@@ -81,10 +82,10 @@
 }
 .hanabit1 incon > b:last-of-type {
   display: block;
-  position: relative;
-  margin: -5px 0 -30px;
-  margin-left: -40px;
-  padding: 26px 0 0;
+  position: absolute;
+  bottom: -11px;
+  left: 76px;
+  padding:20px;
   text-align: center;
   font-family: "WindSong", cursive;
   font-size: 42px;
@@ -144,8 +145,9 @@
   .hanabit1 incon > b:last-of-type {
     margin: 0;
     padding: 0;
-    font-family: "Amarante", serif;
-    font-size: inherit;
+    position: relative;
+    inset:0;
+    font-size: 30px;
     text-align: center;
     background: none;
   }
