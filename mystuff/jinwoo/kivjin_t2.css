@@ -1,223 +1,260 @@
+@import url('https://fonts.googleapis.com/css2?family=Didact+Gothic&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Amarante&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Winky+Rough:ital,wght@0,300..900;1,300..900&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Mea+Culpa&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=WindSong:wght@400;500&display=swap');
-
-/*
-  font-family: "WindSong", cursive;
-  font-weight: 400;
-
-  font-family: "Amarante", serif;
-  font-weight: 400;
-
-  font-family: "Winky Rough", sans-serif;
-  font-weight: 400;
-
-  font-family: "Mea Culpa", cursive;
-  font-weight: 400;
-*/
-
+@import url('https://fonts.googleapis.com/css2?family=Unica+One&display=swap');
 .kivjint2 {
-	position: relative;
-  width: 420px;
+  position: relative;
+  width: 500px;
   margin: 120px auto 40px;
-  position: relative;
-  overflow: visible;
-  padding: 0;
-  background:transparent;
   box-sizing: border-box;
+  font-family: "Didact Gothic", sans-serif;
+  filter: drop-shadow(0 0 1px #000);
 }
-
-
-.kivjint2 credit {
+.kivjint2:after {
+  content: 'code by andy';
   position: absolute;
+  bottom: -30px;
+  left: 0;
   width: 100%;
-  display:block;
-
-  font-family: arial;
-  text-transform: uppercase;
-  font-size: 11px;
-  font-weight: bold;
-
-  bottom:-22px;
-  left:0;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.kivjint2_img {
-  position: absolute;
-  top: -132px;
-  left: -151px;
-  width: 179%;
-  height: 605px;
-  background: transparent url('https://ik.imagekit.io/arl60/Ardent/personal/Jinwoo/Kivara_and_baby.png?updatedAt=1762838463936') no-repeat top;
-  background-size: contain;
-  z-index: 5;
-  pointer-events: none;
-  filter: drop-shadow(0 0 2px rgba(0, 0, 0, 0.9)) drop-shadow(0 0 2px rgba(0, 0, 0, 0.9));
-}
-
-.kivjint2_bor {
-  position: relative;
-  width: 100%;
-  background: linear-gradient(to bottom, #AA9C8F, #a68563);
-  padding: 2px;
-  box-sizing: border-box;
-  margin: 0 auto;
-  box-shadow: 0 0 10px rgba(0, 0, 0, 0.8);
-  overflow:hidden;
-  border-radius: 300px 300px 0 0;
-}
-
-.kivjint2_con {
-  position: relative;
-  width: 100%;
-  padding: 15px;
-  box-sizing: border-box;
-  pointer-events: none;
-  margin: 0 auto;
-  border-radius: 300px 300px 0 0;
-}
-
-.kivjint2_con::before{
-  content:'';
-  position:absolute;
-  inset:0;
-  width:100%;
-  height:100%;
-  background: white url('https://images.unsplash.com/photo-1683143726118-9abaed4e10f9?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1962') repeat-y;
-  background-size:100%;
-  background-position:center;
-  background-attachment:fixed;
-  box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.9);
-  border-radius: 300px 300px 0 0;
-  filter:saturate(0.3);
-}
-
-.kivjint2_con > * {
-  position: relative;
-  z-index: 2;
-}
-
-.kivjint2_incon {
-  position: relative;
-  overflow: hidden;
-  padding: 450px 15px 80px;
-  width: 100%;
-  box-sizing: border-box;
-  background: linear-gradient(to bottom, #100c17e8, #2C2721F2);
-  box-shadow: 0 0 10px 10px rgba(0, 0, 0, 0.2), inset 0 0 10px rgba(0, 0, 0, 0.8);
-  text-align: justify;
-  font-family: "Winky Rough", sans-serif;
-  font-weight: 400;
-  font-size:11px;
-  color: #fff9f4;
-  line-height: 1.2;
-  border-radius: 300px 300px 0 0;
-}
-
-.kivjint2_incon d {
-  display:block;
-  margin:0 auto;
-  width:100%;
-  height:10px;
-
-  border-top: 1.1px solid;
-  border-image: linear-gradient(to right, transparent, #f3bd55, transparent) 1;
-}
-
-.kivjint2_incon kiv, .kivjint2_incon jin {
-  font-family: "Amarante", serif;
-  font-weight: 400;
-  font-size: 13px;
   text-align: center;
-  text-shadow: none;
-  line-height: 0.9;
-  filter: drop-shadow(0 0 1px rgba(0,0,0,0.8)) drop-shadow(0 0 1px rgba(0,0,0,0.8));
+  font-family: "Unica One", sans-serif;
+  font-size: 12px;
 }
-
+.kivjint2 credit { display: none; }
+.kivjint2_img,
+.kivjint2 art {
+  position: absolute;
+  top: -157px;
+  left: -180px;
+  z-index: 5;
+  width: 179%;
+  height: 720px;
+  background: url('https://ik.imagekit.io/arl60/Ardent/personal/Jinwoo/Kivara_and_baby.png?updatedAt=1762838463936') top / contain no-repeat;
+  filter: drop-shadow(0 0 2px #000a);
+  pointer-events: none;
+}
+.kivjint2_bor,
+.kivjint2 bor,
+.kivjint2_con,
+.kivjint2 con,
+.kivjint2 inbor,
+.kivjint2_incon,
+.kivjint2 incon {
+  border-radius: 300px 300px 0 0;
+}
+.kivjint2_bor,
+.kivjint2 bor {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  padding: 2px;
+  background: linear-gradient(to bottom, #000, #ffb62a);
+}
+.kivjint2_bor:before,
+.kivjint2 bor:before {
+  content: '';
+  position: absolute;
+  inset: -11px;
+  padding: 2px;
+  border-radius: 311px 311px 0 0;
+  background: linear-gradient(to bottom, #cf9259, #e4a250);
+  --ring:
+    linear-gradient(#000, #000) content-box,
+    linear-gradient(#000, #000);
+  -webkit-mask: var(--ring);
+  -webkit-mask-composite: xor;
+  mask: var(--ring);
+  mask-composite: exclude;
+  pointer-events: none;
+}
+.kivjint2_con,
+.kivjint2 con {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  padding: 15px;
+  background: #090503;
+}
+.kivjint2 inbor { display: block; }
+.kivjint2_incon,
+.kivjint2 incon {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  padding: 540px 30px 95px;
+  overflow: hidden;
+  background: linear-gradient(to bottom, #734924, #1e243b);
+  box-shadow: inset 0 0 10px #000c;
+  text-align: justify;
+  font-size: 15px;
+  line-height: 1.2;
+  color: #f0ece9;
+}
+.kivjint2 incon > br:first-child { display: none; }
+.kivjint2_incon d,
+.kivjint2 incon:after {
+  display: block;
+  width: 100%;
+  height: 10px;
+  margin: 0 auto;
+  border-top: 1px solid;
+  border-image: linear-gradient(to right, transparent, #ff9108, transparent) 1;
+}
+.kivjint2 incon:after {
+  content: '';
+  position: absolute;
+  bottom: 85px;
+  left: 30px;
+  width: calc(100% - 60px);
+}
+.kivjint2_incon kiv,
+.kivjint2_incon jin,
+.kivjint2 b,
+.kivjint2 .mycode_b,
+.kivjint2 u,
+.kivjint2 .mycode_u {
+  font-family: "Amarante", serif;
+  font-size: 17px;
+  font-weight: 400;
+  line-height: .9;
+  color: transparent;
+  background: linear-gradient(to bottom, #efb870, #da9a46);
+  -webkit-background-clip: text;
+  background-clip: text;
+  text-decoration: none;
+}
+.kivjint2_incon jin,
+.kivjint2 u,
+.kivjint2 .mycode_u {
+  background-image: linear-gradient(to bottom, #9a9edf, #82d2f9);
+}
 .kivjint2_speech {
   display: block;
-  position:absolute;
-  bottom:6px;
-  left:0px;
-  margin: 0 auto;
-  width:100%;
+  position: absolute;
+  bottom: 6px;
+  left: 0;
+  width: 100%;
   text-align: center;
-  line-height: 0.8;
-  padding-top: 10px;
-  font-size:20px;
+  line-height: .8;
+  font-size: 20px;
 }
-
-.kivjint2_speech kiv {
+.kivjint2_speech > br { display: none; }
+.kivjint2_speech kiv,
+.kivjint2 incon > b:last-of-type {
   font-family: "Mea Culpa", cursive;
-  font-weight: 400;
-  text-shadow: none;
   font-size: 49px;
   line-height: 1.1;
-  filter: drop-shadow(0 0 1px rgba(0,0,0,0.8)) drop-shadow(0 0 1px rgba(0,0,0,0.8));
 }
-
-.kivjint2_speech jin {
+.kivjint2_speech jin,
+.kivjint2 incon > u:last-of-type {
   font-family: "WindSong", cursive;
-  font-weight: 400;
-  text-shadow: none;
   font-size: 37px;
   line-height: 1.1;
-  filter: drop-shadow(0 0 1px rgba(0,0,0,0.8)) drop-shadow(0 0 1px rgba(0,0,0,0.8));
 }
-
-.kivjint2_incon kiv, .kivjint2_speech kiv {
-  color: transparent;
-  background: linear-gradient(to bottom, #efb870, #DA9A46);
-  -webkit-background-clip: text;
-  background-clip: text;
+.kivjint2 incon > b:last-of-type,
+.kivjint2 incon > u:last-of-type {
+  position: absolute;
+  bottom: 2px;
+  width: 50%;
+  padding: 20px;
+  box-sizing: border-box;
 }
-
-.kivjint2_incon jin, .kivjint2_speech jin {
-  color: transparent;
-  background: linear-gradient(to bottom, #39A6E2, #248DC7);
-  -webkit-background-clip: text;
-  background-clip: text;
+.kivjint2 incon > b:last-of-type {
+  left: 0;
+  padding-right: 18px;
+  text-align: right;
 }
-
+.kivjint2 incon > u:last-of-type {
+  left: 50%;
+  padding-left: 18px;
+  text-align: left;
+}
+.kivjint2 incon > u:last-of-type:before {
+  content: '&';
+  position: absolute;
+  bottom: 29px;
+  left: 0;
+  transform: translateX(-50%);
+  font-family: "Didact Gothic", sans-serif;
+  font-size: 20px;
+  color: #fff9f4;
+}
+.kivjint2 incon > u:last-of-type ~ br { display: none; }
 @media (max-width: 1200px) {
-
   .kivjint2 {
+    left: 50%;
+    width: 100%;
+    max-width: 450px;
+    margin: 20px 0 10px;
     filter: none;
-    margin: 10px auto;
+    transform: translateX(-50%);
   }
-  
-  .kivjint2_bor, .kivjint2_con, .kivjint2_con::before, .kivjint2_incon {
-    border-radius:0;
-  }
-
-  .kivjint2_con::before {
+  .kivjint2_img,
+  .kivjint2 art,
+  .kivjint2:after,
+  .kivjint2_bor:before,
+  .kivjint2 bor:before,
+  .kivjint2_incon d,
+  .kivjint2 incon:after {
     display: none;
   }
-
-.kivjint2 credit {
-  position: relative;
-  inset:auto;
-  display:block;
-  text-align: center;
-  transform:none;
-}
-
-.kivjint2_speech {
-  position: relative;
-  inset:auto;
-  padding:0;
-  margin: -10px auto;
-}
-
-.kivjint2_img {
-  display: none;
-}
-.kivjint2_incon {
-  padding: 10px;
-}
-
+  .kivjint2_bor,
+  .kivjint2 bor,
+  .kivjint2_con,
+  .kivjint2 con {
+    padding: 0;
+    border-radius: 0;
+    background: none;
+  }
+  .kivjint2_incon,
+  .kivjint2 incon {
+    padding: 0;
+    border-radius: 0;
+    background: none;
+    box-shadow: none;
+    font-size: inherit;
+    color: inherit;
+  }
+  .kivjint2_incon kiv,
+  .kivjint2_incon jin,
+  .kivjint2 b,
+  .kivjint2 .mycode_b,
+  .kivjint2 u,
+  .kivjint2 .mycode_u {
+    font-size: inherit;
+    font-weight: bold;
+    line-height: inherit;
+    color: inherit;
+    background: none;
+  }
+  .kivjint2_speech {
+    position: static;
+    font-size: inherit;
+  }
+  .kivjint2_speech kiv,
+  .kivjint2 incon > b:last-of-type {
+    font-size: 34px;
+    font-weight: 400;
+  }
+  .kivjint2_speech jin,
+  .kivjint2 incon > u:last-of-type {
+    font-size: 28px;
+    font-weight: 400;
+  }
+  .kivjint2 incon > b:last-of-type,
+  .kivjint2 incon > u:last-of-type {
+    display: block;
+    position: static;
+    width: auto;
+    padding: 0;
+    text-align: center;
+  }
+  .kivjint2 incon > u:last-of-type:before {
+    position: static;
+    margin-right: 6px;
+    transform: none;
+    font-size: 16px;
+    color: inherit;
+  }
 }
