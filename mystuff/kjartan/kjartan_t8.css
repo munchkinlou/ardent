@@ -1,208 +1,289 @@
+@import url('https://fonts.googleapis.com/css2?family=Didact+Gothic&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Amarante&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Grenze:ital,wght@0,100..900;1,100..900&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Eagle+Lake&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Unica+One&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Didact+Gothic&display=swap');
-@font-face {
-  font-family: 'Kjartan1';
-  src: url('VikingNormal-36VL.otf') format('truetype');
-}
-
-/*
-
-  font-family: "Unica One", sans-serif;
-  font-weight: bold;
-
-  font-family: "Amarante", serif;
-  font-weight: 400;
-
-  font-family: "Kjartan1", serif;
-  font-weight: 400;
-
-  font-family: 'Eagle Lake', serif;
-  font-weight: 400;
-
-  font-family: "Didact Gothic", sans-serif;
-  font-weight: 400; 
-
-*/
-
+@font-face { font-family: 'Kjartan1'; src: url('VikingNormal-36VL.otf') format('truetype'); }
 .kjartant8 {
-	position: relative;
-  width: 480px;
-  margin: 60px auto 30px;
   position: relative;
-  overflow: visible;
-  padding: 0;
-  background:transparent;
+  width: 550px;
+  margin: 50px auto 20px;
   box-sizing: border-box;
+  font-family: "Didact Gothic", sans-serif;
+  filter: drop-shadow(0 0 4px #000c);
 }
-
-.kjartant8 credit {
+.kjartant8:after {
+  content: 'code by andy';
   position: absolute;
+  bottom: -20px;
+  left: 0;
   width: 100%;
-  display:block;
-
-  font-size: 11px;
+  text-align: center;
   font-family: "Unica One", sans-serif;
+  font-size: 11px;
   font-weight: bold;
-
-  bottom:-20px;
-  left:0;
-  display: flex;
-  align-items: center;
-  justify-content: center;
 }
-
+.kjartant8 credit { display: none; }
+.kjartant8 art,
 .kjartant8_img {
   position: absolute;
-  top: -56px;
-  left: -128px;
-  width: 147%;
-  height: 550px;
-  background: transparent url('https://ik.imagekit.io/arl60/Ardent/personal/Kjartan/Andy_-_Kjartan_bust.png?updatedAt=1762889927677') no-repeat center top;
-  background-size: contain; 
+  top: -49px;
+  left: -56px;
   z-index: 5;
+  width: 631px;
+  height: 618px;
+  background: url('https://ik.imagekit.io/arl60/Ardent/personal/Kjartan/Andy_-_Kjartan_bust.png?updatedAt=1762889927677') center top / contain no-repeat;
+  filter:
+    drop-shadow(0 0 2px #000000bf)
+    drop-shadow(0 10px 14px #000b);
   pointer-events: none;
-  filter: drop-shadow(0 0 2px rgba(0,0,0,0.75)) saturate(1.2);
 }
-
+.kjartant8 bor,
 .kjartant8_bor {
+  display: block;
   position: relative;
-  width: 100%;
-  background: linear-gradient(to bottom, #181717, #602f16);
+  box-sizing: border-box;
   padding: 2px;
-  box-sizing: border-box;
-  margin: 0 auto;
-  box-shadow: 0 0 10px rgba(0, 0, 0, 0.8);
-  border-radius: 300px 300px 0 0;
+  background: #282528;
 }
-
+.kjartant8 con,
 .kjartant8_con {
+  display: block;
   position: relative;
-  width: 100%;
-  padding: 15px;
   box-sizing: border-box;
+  padding: 12px;
+  background: linear-gradient(to bottom, #ad9e84, #564f46);
+}
+.kjartant8 con:before,
+.kjartant8_con:before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: url('https://ik.imagekit.io/arl60/Ardent/personal/Kjartan/The_blacksmith_.png?updatedAt=1762891944885') 
+    center / cover no-repeat;
+  background-attachment: fixed;
+  opacity: .5;
   pointer-events: none;
-  margin: 0 auto;
-  border-radius: 300px 300px 0 0;
 }
-
-
-.kjartant8_con::before {
-  content:'';
-  position:absolute;
-  inset:0;
-  width:100%;
-  height:100%;
-  background: url('https://ik.imagekit.io/arl60/Ardent/personal/Kjartan/alena-aenami-serenity.jpg?updatedAt=1756337812096');
-  background-size:cover;
-  background-position:center;
-  background-attachment:fixed;
-  box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.9);
-  border-radius: 30px;
-  border-radius: 300px 300px 0 0;
-  filter: grayscale(0.8);
-}
-
-.kjartant8_con > * {
-  position: relative;
-  z-index: 2;
-}
-
-.kjartant8_incon {
-  overflow: hidden;
-  padding: 460px 20px 0;
-  width: 100%;
-  box-sizing: border-box;
-  background: linear-gradient(to bottom, #1e1a17, #423a32, #141414);
-  box-shadow: 0 0 10px 10px rgba(0, 0, 0, 0.2), inset 0 0 10px rgba(0, 0, 0, 0.8);
-  text-align: justify;
-  font-family: "Didact Gothic", sans-serif;
-  font-weight: 400; 
-  font-size:11.5px;
-  color: #BDC1C4;
-  line-height: 1.2;
-  border-radius: 300px 300px 0 0;
-}
-
-.kjartant8_incon speak, .kjartant8_incon nor, .kjartant8_incon spa {
-	font-family: 'Amarante';
-  font-size: 12px;
-  text-shadow: none;
-  line-height: 1;
-  filter: drop-shadow(0 0 1px rgba(0,0,0,0.8)) drop-shadow(0 0 1px rgba(0,0,0,0.8));
-}
-
-.kjartant8_incon speak {
-  color: transparent;
-  background: linear-gradient(to bottom, #FAF880, #EA9250);
-  -webkit-background-clip: text;
-  background-clip: text;
-}
-
-.kjartant8_incon nor {
-  color: #60e9f3;
-}
-
-.kjartant8_incon spa {
-  color: #e68160;
-}
-
-.kjartant8_speech {
-  display: block;
-  position: relative;
-  margin: 0 auto;
-  text-align: center;
-}
-
-.kjartant8_speech speak {
-  display: block;
-  font-family: 'Kjartan1';
-  font-size: 40px;
-  margin-bottom:-15px;
-}
-
-.kjartant8_speech nor {
-  font-family: 'Eagle Lake', serif;
-  font-weight: 400;
-  font-size:18px;
-}
-
-.kjartant8_speech::before {
+.kjartant8 incon:before,
+.kjartant8_incon:before {
   content: '';
   position: absolute;
   top: 0;
   left: 0;
   width: 100%;
-  height: 1.1px;
-  margin: 0px auto 0;
-  background: linear-gradient(to right, transparent, #FAA880, transparent);
+  height: 540px;
+  background: url('https://ik.imagekit.io/arl60/Ardent/personal/Kjartan/alena-aenami-serenity.jpg?updatedAt=1756337812096') center top / cover no-repeat;
+  filter: sepia(.5) grayscale(.3) brightness(.8);
+  opacity: .85;
+  --fade: linear-gradient(to bottom, #000 50%, transparent);
+  mask: var(--fade);
+  -webkit-mask: var(--fade);
+  pointer-events: none;
 }
-
-@media (max-width: 1200px) {
-
-.kjartant8 {
-  filter: none;
+.kjartant8 con > *,
+.kjartant8_con > * {
+  position: relative;
+  z-index: 2;
 }
-
-.kjartant8_img {
-  display:none;
+.kjartant8 inbor {
+  display: block;
+  padding: 1px;
+  background: #fbc886;
 }
-
-.kjartant8_con::before {
+.kjartant8 incon,
+.kjartant8_incon {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  padding: 490px 40px 15px;
+  overflow: hidden;
+  background:
+    linear-gradient(#211d1b, #211d1b) 18px 470px / calc(100% - 36px) calc(100% - 478px) no-repeat,
+    #2d2927;
+  box-shadow: inset 0 0 10px #000c;
+  text-align: justify;
+  font-size: 15px;
+  line-height: 1.2;
+  color: #ddd3c7;
+}
+.kjartant8_incon { border: 1px solid #6e4a33; }
+.kjartant8 incon:after,
+.kjartant8_incon:after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: var(--grain);
+  opacity: .16;
+  pointer-events: none;
+}
+.kjartant8 incon > br:first-child,
+.kjartant8_incon > br:first-child {
   display: none;
 }
-
-.kjartant8_incon {
-  padding:10px;
+.kjartant8 incon b,
+.kjartant8 incon .mycode_b,
+.kjartant8 incon u,
+.kjartant8 incon .mycode_u,
+.kjartant8_incon speak,
+.kjartant8_incon nor,
+.kjartant8_incon spa {
+  font-family: "Amarante", serif;
+  font-size: 17px;
+  font-weight: 400;
+  line-height: .9;
+  text-decoration: none;
+  color: transparent;
+  background: linear-gradient(to bottom, #faf880, #ea9250);
+  -webkit-background-clip: text;
+  background-clip: text;
 }
-
-.kjartant8 credit {
+.kjartant8 incon u,
+.kjartant8 incon .mycode_u,
+.kjartant8_incon nor {
+  font-family: "Grenze", serif;
+  font-size: 19px;
+  color: #60e9f3;
+  background: none;
+}
+.kjartant8_incon spa {
+  color: #e68160;
+  background: none;
+}
+.kjartant8 incon > b:last-of-type,
+.kjartant8_speech speak {
+  display: block;
   position: relative;
-  inset:auto;
+  text-align: center;
+  font-family: "Kjartan1", serif;
+  font-size: 40px;
+  line-height: 1;
+  filter:
+    drop-shadow(0 0 1px #000c)
+    drop-shadow(0 0 1px #000c);
 }
-.kjartant8_bor, .kjartant8_con, .kjartant8_con::before, .kjartant8_incon {
-border-radius: 0;
+.kjartant8 incon > b:last-of-type { padding-top: 14px; }
+.kjartant8_speech speak { margin-bottom: -15px; }
+.kjartant8 incon > b:last-of-type:before,
+.kjartant8_speech:before {
+  content: '';
+  position: absolute;
+  top: -5px;
+  left: 0;
+  width: 100%;
+  height: 1px;
+  background: linear-gradient(to right, transparent, #faa880, transparent);
 }
-
+.kjartant8 incon > b:last-of-type + u,
+.kjartant8_speech nor {
+  display: block;
+  text-align: center;
+  font-family: "Eagle Lake", serif;
+  font-size: 18px;
+  line-height: 1;
+}
+.kjartant8 incon > b:last-of-type + u { margin-top: -1px; }
+.kjartant8 incon > b:last-of-type ~ br {
+  display: none;
+}
+.kjartant8_speech {
+  display: block;
+  position: relative;
+  text-align: center;
+  font-size: 11.5px;
+  margin-bottom:-30px;
+}
+.kjartant8 {
+  --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .9 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+.kjartant8 bor,
+.kjartant8_bor,
+.kjartant8 con,
+.kjartant8_con,
+.kjartant8 inbor,
+.kjartant8 incon,
+.kjartant8_incon {
+  --tmtop: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 -26 100 128' preserveAspectRatio='none'%3E%3Cpath d='M 0 100 H 100 V 24 Q 94 24, 94 12 L 80 12 L 50 -26 L 20 12 L 6 12 Q 6 24, 0 24 Z' fill='black'/%3E%3C/svg%3E");
+  --tmask:
+    var(--tmtop) top / 100% 230px no-repeat,
+    linear-gradient(#000, #000) 0 185px / 100% calc(100% - 185px) no-repeat;
+  mask: var(--tmask);
+  -webkit-mask: var(--tmask);
+}
+@media (max-width: 1200px) {
+  .kjartant8 {
+    left: 50%;
+    width: 100%;
+    max-width: 450px;
+    margin: 20px 0 10px;
+    filter: none;
+    transform: translateX(-50%);
+  }
+  .kjartant8 art,
+  .kjartant8_img,
+  .kjartant8:after,
+  .kjartant8 incon:after,
+  .kjartant8_incon:after,
+  .kjartant8 con:before,
+  .kjartant8_con:before,
+  .kjartant8 incon:before,
+  .kjartant8_incon:before,
+  .kjartant8 incon > b:last-of-type:before,
+  .kjartant8_speech:before {
+    display: none;
+  }
+  .kjartant8 bor,
+  .kjartant8_bor,
+  .kjartant8 con,
+  .kjartant8_con,
+  .kjartant8 inbor {
+    padding: 0;
+    background: none;
+    box-shadow: none;
+    mask: none;
+    -webkit-mask: none;
+  }
+  .kjartant8 incon,
+  .kjartant8_incon {
+    padding: 0;
+    background: none;
+    box-shadow: none;
+    border: none;
+    font-size: inherit;
+    color: inherit;
+    mask: none;
+    -webkit-mask: none;
+  }
+  .kjartant8 incon b,
+  .kjartant8 incon .mycode_b,
+  .kjartant8 incon u,
+  .kjartant8 incon .mycode_u,
+  .kjartant8_incon speak,
+  .kjartant8_incon nor,
+  .kjartant8_incon spa {
+    font-size: inherit;
+    font-weight: bold;
+    line-height: inherit;
+    color: inherit;
+    background: none;
+  }
+  .kjartant8 incon u,
+  .kjartant8 incon .mycode_u,
+  .kjartant8_incon nor {
+    font-size: 15px;
+  }
+  .kjartant8 incon > b:last-of-type,
+  .kjartant8_speech speak {
+    margin: 0;
+    padding: 0;
+    font-size: 32px;
+    font-weight: 400;
+    filter: none;
+  }
+  .kjartant8_speech br { display: none; }
+  .kjartant8 incon > b:last-of-type + u,
+  .kjartant8_speech nor {
+    font-size: 16px;
+    font-weight: 400;
+  }
 }
