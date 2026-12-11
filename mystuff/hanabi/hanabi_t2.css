@@ -1,0 +1,185 @@
+@import url('https://fonts.googleapis.com/css2?family=Didact+Gothic&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Amarante&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Unica+One&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=WindSong:wght@400;500&display=swap');
+.hanabit2 {
+  position: relative;
+  width: 800px;
+  margin: 80px auto 25px;
+  box-sizing: border-box;
+  font-family: "Didact Gothic", sans-serif;
+  filter: drop-shadow(0 0 2px #16182bad);
+}
+.hanabit2:after {
+  content: 'code by andy';
+  position: absolute;
+  left: 89px;
+  bottom: -20px;
+  font-family: "Unica One", sans-serif;
+  font-size: 12px;
+}
+.hanabit2 art {
+  position: absolute;
+  top: -178px;
+  right: -122px;
+  z-index: 5;
+  width: 645px;
+  height: 843px;
+  background: url('https://ik.imagekit.io/arl60/Ardent/personal/Hanabi/untitled_by_xxstarspiritxx_dj8d4v4%202.png?updatedAt=1794098075634') center / contain no-repeat;
+  pointer-events: none;
+}
+.hanabit2 bor {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  width: 356px;
+  margin-left: 87px;
+  padding: 1px;
+  border-radius: 5px;
+  background: #97a4ef;
+}
+.hanabit2 con {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  padding: 12px;
+  border-radius: inherit;
+  background: #536597;
+}
+.hanabit2 inbor {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  padding: 2px;
+  border-radius: inherit;
+  background: #d2e2ea;
+}
+.hanabit2 incon {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  padding: 25px 0 60px;
+  border-radius: inherit;
+  background: #7a789e;
+  box-shadow: inset 0 0 10px #3d2e75c9;
+  text-align: justify;
+  font-size: 15px;
+  line-height: 1.2;
+  color: #fefefe;
+}
+.hanabit2 incon t {
+  display: block;
+  height: 400px;
+  padding: 0 13px 0 25px;
+  overflow-y: auto;
+  transform: scaleX(-1);
+  --scrollbar-thumb: #d2e2ea;
+  --scrollbar-track: transparent;
+  --scrollbar-width: 6px;
+  scrollbar-width: thin;
+  scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
+  &::-webkit-scrollbar {
+    width: var(--scrollbar-width);
+  }
+  &::-webkit-scrollbar-track {
+    background: var(--scrollbar-track);
+  }
+  &::-webkit-scrollbar-thumb {
+    background: var(--scrollbar-thumb);
+    border-radius: 3px;
+  }
+}
+.hanabit2 incon t > txt {
+  display: block;
+  transform: scaleX(-1);
+}
+.hanabit2 incon txt > br:nth-of-type(-n+2) {
+  display: none;
+}
+.hanabit2 incon:after {
+  content: '';
+  position: absolute;
+  bottom: 56px;
+  left: 50%;
+  width: 102%;
+  height: 37px;
+  transform: translateX(-50%);
+  background: #daecf6;
+  --di: url('https://ik.imagekit.io/arl60/Ardent/shop/assets/313480-P8XMAL-891.png?updatedAt=1776198482432') center / contain no-repeat;
+  mask: var(--di);
+  -webkit-mask: var(--di);
+}
+.hanabit2 b,
+.hanabit2 .mycode_b {
+  font-family: "Amarante", serif;
+  font-size: 17px;
+  font-weight: 400;
+  line-height: .9;
+  color: transparent;
+  background: #95d2ff;
+  -webkit-background-clip: text;
+  background-clip: text;
+}
+.hanabit2 incon > b:last-of-type {
+  display: block;
+  position: absolute;
+  bottom: 10px;
+  left: -17px;
+  width: 100%;
+  text-align: center;
+  font-family: "WindSong", cursive;
+  font-size: 42px;
+  line-height: 1.1;
+}
+@media (max-width: 1200px) {
+  .hanabit2 {
+    left: 50%;
+    width: 100%;
+    max-width: 450px;
+    margin: 20px 0 10px;
+    filter: none;
+    transform: translateX(-50%);
+  }
+  .hanabit2 art,
+  .hanabit2:after,
+  .hanabit2 incon:after {
+    display: none;
+  }
+  .hanabit2 bor,
+  .hanabit2 con,
+  .hanabit2 inbor {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    border-radius: 0;
+    background: none;
+  }
+  .hanabit2 incon {
+    padding: 0;
+    border-radius: 0;
+    background: none;
+    box-shadow: none;
+    font-size: inherit;
+    color: inherit;
+  }
+  .hanabit2 incon t,
+  .hanabit2 incon t > txt {
+    height: auto;
+    padding: 0;
+    overflow: visible;
+    transform: none;
+  }
+  .hanabit2 b,
+  .hanabit2 .mycode_b {
+    font-size: inherit;
+    font-weight: bold;
+    line-height: inherit;
+    color: inherit;
+    background: none;
+  }
+  .hanabit2 incon > b:last-of-type {
+    position: static;
+    font-size: 40px;
+    text-align: center;
+  }
+}
