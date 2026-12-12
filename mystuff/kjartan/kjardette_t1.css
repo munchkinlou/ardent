@@ -223,31 +223,28 @@
   .kjardettet1 con:after,
   .kjardettet1 incon:before,
   .kjardettet1 incon:after,
-  .kjardettet1 inbor:after {
+  .kjardettet1 inbor:after,
+  .kjardettet1 incon > s:last-of-type {
     display: none;
-  }
-  .kjardettet1 bor,
-  .kjardettet1 con,
-  .kjardettet1 inbor {
-    width: 100%;
-    padding: 0;
-    background: none;
-  }
-  .kjardettet1 incon {
-    padding: 0;
-    background: none;
-    box-shadow: none;
-    color: inherit;
   }
   .kjardettet1 bor,
   .kjardettet1 con,
   .kjardettet1 inbor,
   .kjardettet1 incon {
+    width: 100%;
+    padding: 0;
+    background: none;
+    box-shadow: none;
     mask: none;
     -webkit-mask: none;
   }
+  .kjardettet1 incon {
+    font-size: 15px;
+    line-height: 1.2;
+    color: inherit;
+  }
   .kjardettet1 incon t {
-    height: auto;
+    max-height: none;
     padding: 0;
     overflow: visible;
   }
@@ -257,27 +254,26 @@
   .kjardettet1 incon .mycode_u,
   .kjardettet1 incon s,
   .kjardettet1 incon .mycode_s {
+    font-size: 15px;
     font-weight: bold;
+    line-height: 1.2;
     color: inherit;
     background: none;
     filter: none;
   }
   .kjardettet1 incon s,
   .kjardettet1 incon .mycode_s {
-    font-size: 16px;
-  }
-  .kjardettet1 incon > b:last-of-type,
-  .kjardettet1 incon > u:last-of-type,
-  .kjardettet1 incon > s:last-of-type {
-    position: static;
-    margin: 0;
-    padding: 0;
-    text-align: center;
+    font-size: 17px;
     font-weight: 400;
   }
   .kjardettet1 incon > b:last-of-type,
   .kjardettet1 incon > u:last-of-type {
+    position: static;
+    margin: 0;
+    padding: 0;
+    text-align: center;
     font-size: 32px;
+    font-weight: 400;
+    line-height: 1.2;
   }
-  .kjardettet1 incon > s:last-of-type { font-size: 16px; }
 }
