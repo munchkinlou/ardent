@@ -28,7 +28,7 @@
   display: block;
   position: relative;
   box-sizing: border-box;
-  padding: 9px;
+  padding: 15px;
   background: #2e2220;
 }
 .kjartant11 con {
@@ -74,7 +74,7 @@
   display: block;
   position: relative;
   box-sizing: border-box;
-  padding: 20px 0 70px;
+  padding: 30px 0 70px;
   background: #2a2220;
   box-shadow: inset 0 0 12px #000c;
   text-align: justify;
@@ -161,13 +161,13 @@
   display: none;
 }
 .kjartant11 {
-  --tmtop: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 -26 100 128' preserveAspectRatio='none'%3E%3Cpath d='M 0 100 H 100 V -12 C 90 -30, 70 -28, 50 -2 C 30 -28, 10 -30, 0 -12 Z' fill='black'/%3E%3C/svg%3E");
+  --tmtop: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 -40 100 142' preserveAspectRatio='none'%3E%3Cpath d='M 0 100 H 100 V -6 C 90 -38, 70 -36, 50 0 C 30 -36, 10 -38, 0 -6 Z' fill='black'/%3E%3C/svg%3E");
   --tmbot: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 128' preserveAspectRatio='none'%3E%3Cpath d='M 0 0 H 100 V 112 C 90 94, 70 96, 50 122 C 30 96, 10 94, 0 112 Z' fill='black'/%3E%3C/svg%3E");
 }
 .kjartant11 bor,
 .kjartant11 con {
   --tmask:
-    var(--tmtop) top / 100% 200px no-repeat,
+    var(--tmtop) top / 100% 222px no-repeat,
     linear-gradient(#000, #000) 0 160px / 100% calc(100% - 320px) no-repeat,
     var(--tmbot) bottom / 100% 200px no-repeat;
   mask: var(--tmask);
@@ -175,10 +175,10 @@
 }
 .kjartant11 inbor,
 .kjartant11 incon {
-  --pgtop: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 -26 100 128' preserveAspectRatio='none'%3E%3Cpath d='M 0 100 H 100 V -12 C 80 -30, 40 -28, 0 -2 Z' fill='black'/%3E%3C/svg%3E");
+  --pgtop: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 -40 100 142' preserveAspectRatio='none'%3E%3Cpath d='M 0 100 H 100 V -6 C 80 -38, 40 -36, 0 0 Z' fill='black'/%3E%3C/svg%3E");
   --pgbot: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 128' preserveAspectRatio='none'%3E%3Cpath d='M 0 0 H 100 V 112 C 80 94, 40 96, 0 122 Z' fill='black'/%3E%3C/svg%3E");
   --tmask:
-    var(--pgtop) top / 100% 200px no-repeat,
+    var(--pgtop) top / 100% 222px no-repeat,
     linear-gradient(#000, #000) 0 160px / 100% calc(100% - 320px) no-repeat,
     var(--pgbot) bottom / 100% 200px no-repeat;
   mask: var(--tmask);
