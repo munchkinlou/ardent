@@ -229,7 +229,6 @@
     padding: 0;
     background: none;
     box-shadow: none;
-    font-size: inherit;
     color: inherit;
   }
   .kjardettet1 bor,
@@ -250,16 +249,14 @@
   .kjardettet1 incon .mycode_u,
   .kjardettet1 incon s,
   .kjardettet1 incon .mycode_s {
-    font-size: inherit;
     font-weight: bold;
-    line-height: inherit;
     color: inherit;
     background: none;
     filter: none;
   }
   .kjardettet1 incon s,
   .kjardettet1 incon .mycode_s {
-    font-size: 15px;
+    font-size: 16px;
   }
   .kjardettet1 incon > b:last-of-type,
   .kjardettet1 incon > u:last-of-type,
