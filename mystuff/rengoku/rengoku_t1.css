@@ -6,7 +6,7 @@
 .rengokut1 {
   position: relative;
   width: 800px;
-  margin: 50px auto 40px clamp(20px, 10vw, 250px);
+  margin: 50px auto 40px;
   box-sizing: border-box;
   font-family: "Didact Gothic", sans-serif;
 }
