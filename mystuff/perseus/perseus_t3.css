@@ -2,131 +2,93 @@
 @import url('https://fonts.googleapis.com/css2?family=Eagle+Lake&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Unica+One&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Didact+Gothic&display=swap');
-@font-face {
-  font-family: 'perseus';
-  src: url('VikingNormal-36VL.otf') format('truetype');
-}
-
-/*
-
-  font-family: "Unica One", sans-serif;
-  font-weight: bold;
-
-  font-family: "Amarante", serif;
-  font-weight: 400;
-
-  font-family: "perseus", serif;
-  font-weight: 400;
-
-  font-family: 'Eagle Lake', serif;
-  font-weight: 400;
-
-  font-family: "Didact Gothic", sans-serif;
-  font-weight: 400; 
-
-*/
-
+@font-face { font-family: 'perseus'; src: url('https://munchkinlou.github.io/ardent/mystuff/perseus/VikingNormal-36VL.otf') format('truetype'); }
 .perseust3 {
-	position: relative;
+  position: relative;
   width: 800px;
   margin: auto;
-  position: relative;
-  overflow: visible;
-  padding: 0;
   box-sizing: border-box;
-  
+  font-family: "Didact Gothic", sans-serif;
   --persimgt3: url('https://ik.imagekit.io/arl60/Ardent/personal/Perseus/IMG_5308.png');
 }
-
-.perseust3 credit {
-  position:absolute;
-  bottom:-20px;
-  left:82px;
-  text-align:left;
-  font-size:10px;
+.perseust3:has(> art):after { content: 'code by andy'; }
+.perseust3 credit,
+.perseust3:has(> art):after {
+  display: block;
+  position: absolute;
+  bottom: -20px;
+  left: 82px;
+  z-index: 1;
+  text-align: left;
   font-family: "Unica One", sans-serif;
+  font-size: 10px;
   font-weight: bold;
 }
-
-.perseust3 perseus {
+.perseust3 perseus,
+.perseust3 art {
+  display: block;
   position: absolute;
   top: -500px;
   left: -7px;
+  z-index: 0;
   width: 102%;
   height: 968px;
-  background: var(--persimgt3)
-    no-repeat center;
-  background-size: contain; 
-  z-index: 0;
+  background: var(--persimgt3) center / contain no-repeat;
+  filter: drop-shadow(1px 1px 2px #000);
   pointer-events: none;
-  filter: drop-shadow(1px 1px 2px rgb(0, 0, 0));
 }
-
-
-.perseust3 * {
+.perseust3 bor,
+.perseust3 con,
+.perseust3 inbor,
+.perseust3 incon,
+.perseust3 incon > t,
+.perseust3 txt,
+.perseust3 speech {
   display: block;
   position: relative;
   box-sizing: border-box;
   z-index: 1;
 }
-
 .perseust3 bor {
   width: 400px;
-  padding: 0px;
   margin: 520px auto 40px 70px;
-  box-shadow: 0px 5px 10px black;
-  border-radius: 10px;
-  overflow: hidden;
-  
   padding: 5px;
-  
-  background: #1c597963;
-}
-
-.perseust3 con {
-  border-radius: inherit;
-  margin: 0 auto;
-  
-  background: linear-gradient(to bottom, #8b8bf3, #7baccb);
-  padding: 2px;
-  
-}
-
-.perseust3 inbor {
-  border-radius: inherit;
-  background: linear-gradient(to bottom, rgb(14, 34, 50), #06080a);
-  padding: 0;
-  border-radius: inherit;
-  box-shadow: inset 0 0 10px rgb(0, 0, 0);
   overflow: hidden;
+  border-radius: 10px;
+  background: #1c597963;
+  box-shadow: 0 5px 10px #000;
 }
-
-.perseust3 incon {
+.perseust3 con {
+  margin: 0 auto;
+  padding: 2px;
+  border-radius: inherit;
+  background: linear-gradient(to bottom, #8b8bf3, #7baccb);
+}
+.perseust3 inbor {
+  overflow: hidden;
+  border-radius: inherit;
+  background: linear-gradient(to bottom, #0e2232, #06080a);
+  box-shadow: inset 0 0 10px #000;
+}
+.perseust3 incon:has(> txt),
+.perseust3 incon > t {
   display: flex;
   flex-direction: column;
-  
-  padding: 25px 18px 10px 30px;
-  margin-right: 5px;
-  
-  text-align: justify;
-  font-family: "Didact Gothic", sans-serif;
-  font-weight: 400;
-  font-size:13px;
-  color: #dddddd;
-  line-height: 1.4;
-
   height: 400px;
-  overflow-y: auto;
+  margin-right: 5px;
+  padding: 25px 18px 10px 30px;
   overflow-x: hidden;
+  overflow-y: auto;
+  text-align: justify;
+  font-size: 13px;
+  line-height: 1.4;
+  color: #ddd;
   pointer-events: auto;
- 
-  --scrollbar-thumb: #425B74;
+  --scrollbar-thumb: #425b74;
   --scrollbar-track: transparent;
   --scrollbar-width: 6px;
-
   scrollbar-width: thin;
   scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
-
   &::-webkit-scrollbar {
     width: var(--scrollbar-width);
   }
@@ -136,170 +98,158 @@
   &::-webkit-scrollbar-thumb {
     background: var(--scrollbar-thumb);
     border-radius: 3px;
-  } 
-  
+  }
 }
-
-.perseust3 incon:before {
-  position: absolute;
+.perseust3 incon:has(> t) > br { display: none; }
+.perseust3 incon:has(> txt):before,
+.perseust3 incon > t:before,
+.perseust3 incon:has(> txt):after,
+.perseust3 incon > t:after {
   content: '';
+  z-index: 5;
+  width: 100%;
+  height: 50px;
+  background: url('https://ik.imagekit.io/arl60/Ardent/shop/assets/1155601_OR9Z4R1.png') center / 90% no-repeat;
+  filter:
+    brightness(4) sepia(10) hue-rotate(160deg)
+    drop-shadow(1px 1px 1px #000);
+  opacity: .8;
+  pointer-events: none;
+}
+.perseust3 incon:has(> txt):before,
+.perseust3 incon > t:before {
+  position: absolute;
   top: 5px;
   left: 50%;
-  transform: translateX(-50%);
-  width: 100%;
-  height: 50px;
-  
   margin-left: 8px;
-  
-  background: url('https://ik.imagekit.io/arl60/Ardent/shop/assets/1155601_OR9Z4R1.png')
-    no-repeat center;
-  background-size: 90%;
-  
-  pointer-events: none;
-  
-  filter:brightness(4) sepia(10) hue-rotate(160deg)
-        drop-shadow(1px 1px 1px black);
-  opacity: 0.8;
-  z-index: 5;
+  transform: translateX(-50%);
 }
-
-.perseust3 incon:after {
-  content: '';
+.perseust3 incon:has(> txt):after,
+.perseust3 incon > t:after {
   display: block;
   flex-shrink: 0;
-  margin: auto auto 0;
   order: 1;
-  
-  width: 100%;
-  height: 50px;
-  background: url('https://ik.imagekit.io/arl60/Ardent/shop/assets/1155601_OR9Z4R1.png')
-    no-repeat center;
+  margin: auto auto 0;
   background-size: 80%;
-  pointer-events: none;
-  filter: brightness(4) sepia(10) hue-rotate(160deg) drop-shadow(1px 1px 1px black);
-  opacity: 0.8;
-  z-index: 5;
 }
-
-.perseust3 txt br {
-  display: inline;
-}
-
-.perseust3 incon txt br:nth-last-of-type(-n+2) {
-  display: none;
-}
-
-.perseust3 incon speak {
-  display: inline;
-  color: #b7d8f8;
-	font-family: 'Amarante';
+.perseust3 txt br { display: inline; }
+.perseust3 txt br:nth-last-of-type(-n+2) { display: none; }
+.perseust3 txt speak,
+.perseust3 txt b,
+.perseust3 txt .mycode_b {
+  font-family: "Amarante", serif;
   font-size: 16px;
   font-weight: 400;
-  text-shadow: 0px 0px 2px #000000;
   line-height: 1;
+  color: #b7d8f8;
+  text-shadow: 0 0 2px #000;
 }
-
-.perseust3 speech {
+.perseust3 speech,
+.perseust3 incon > b:last-of-type {
   display: flex;
+  position: relative;
+  z-index: 1;
   align-items: end;
   justify-content: center;
-  padding-bottom: 6px;
-  
+  box-sizing: border-box;
   width: 100%;
   height: 60px;
   margin: auto;
-  font-size:30px;
-  color: #97b3cf;
-  text-shadow: 1px 1px 2px #2f3766, 1px 1px 5px black;
-  text-align: center;
-  line-height: 1;
-  
+  padding-bottom: 6px;
   border-top: 2px solid #6a8497;
-  
   border-radius: 0 0 10px 10px;
   background: #000;
+  text-align: center;
+  font-size: 30px;
+  font-weight: 400;
+  line-height: 1;
+  color: #97b3cf;
+  text-shadow: 1px 1px 2px #2f3766, 1px 1px 5px #000;
 }
-
-.perseust3 speech:before {
+.perseust3 speech:before,
+.perseust3 incon > b:last-of-type:before {
   content: '';
   position: absolute;
-  border-radius: inherit;
-  bottom:0;
-  
+  bottom: 0;
   width: 100%;
   height: 100%;
-  
-  background: var(--persimgt3) no-repeat;
-  background-position: -100px -600px;
-  background-size: 200%;
-  
-  opacity: 0.3;
-  
+  border-radius: inherit;
+  background: var(--persimgt3) -100px -600px / 200% no-repeat;
   filter: brightness(1.3);
+  opacity: .3;
 }
-
-.perseust3 speech speak {
-  font-family: 'perseus';
-  font-weight: bold;
+.perseust3 incon > b:last-of-type:before { z-index: -1; }
+.perseust3 speech speak { position: relative; z-index: 1; }
+.perseust3 speech speak,
+.perseust3 incon > b:last-of-type {
+  font-family: "perseus", serif;
   font-size: 40px;
+  font-weight: bold;
 }
-
-
-
 @media (max-width: 1200px) {
-  
   .perseust3 {
-    max-width: 450px;
-    width: 100%;
-    margin: 0;
     left: 50%;
-    transform:translateX(-50%);
+    width: 100%;
+    max-width: 450px;
+    margin: 20px 0 10px;
+    transform: translateX(-50%);
   }
-  
-  .perseust3 credit {
-    position:relative;
-    inset:0;
-    margin: 5px auto 5px;
-    text-align:center;
-    transform:none;
-  }
-  
-  .perseust3 perseus {
+  .perseust3 credit,
+  .perseust3:has(> art):after,
+  .perseust3 perseus,
+  .perseust3 art,
+  .perseust3 incon:has(> txt):before,
+  .perseust3 incon > t:before,
+  .perseust3 incon:has(> txt):after,
+  .perseust3 incon > t:after,
+  .perseust3 speech:before,
+  .perseust3 incon > b:last-of-type:before,
+  .perseust3 speech br {
     display: none;
   }
-  
-  .perseust3 bor, .perseust3 con, .perseust3 incon {
-    margin: auto;
-    border-radius: 0;
+  .perseust3 bor,
+  .perseust3 con,
+  .perseust3 inbor,
+  .perseust3 incon,
+  .perseust3 incon > t {
     width: 100%;
-  }
-  
-  .perseust3 bor {
-    box-shadow: none;
-    overflow: hidden;
-  }
-  
-  .perseust3 con {
-    padding: 15px 15px 15px;
-    background: #070e13;
-  }
-  
-  .perseust3 inbor {
-    border-radius: 0 0 20px 20px;
-  }
-  
-  .perseust3 incon {
-    padding: 20px 20px 3px;
     height: auto;
+    margin: 0;
+    padding: 0;
+    overflow: visible;
+    border-radius: 0;
+    background: none;
+    box-shadow: none;
   }
-  
-  .perseust3 incon:before {
-    margin: auto;
+  .perseust3 incon:has(> txt),
+  .perseust3 incon > t {
+    display: block;
+    font-size: 15px;
+    line-height: 1.2;
+    color: inherit;
   }
-  
-  .perseust3 speech {
-    margin: auto;
+  .perseust3 txt speak,
+  .perseust3 txt b,
+  .perseust3 txt .mycode_b {
+    font-size: 15px;
+    font-weight: bold;
+    line-height: 1.2;
+    color: inherit;
+    text-shadow: none;
   }
-  
-  
+  .perseust3 speech,
+  .perseust3 speech speak,
+  .perseust3 incon > b:last-of-type {
+    display: block;
+    height: auto;
+    margin: 0;
+    padding: 0;
+    border: none;
+    background: none;
+    text-align: center;
+    font-size: 30px;
+    line-height: 1.2;
+    color: inherit;
+    text-shadow: none;
+  }
 }
