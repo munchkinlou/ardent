@@ -1,334 +1,221 @@
 @import url('https://fonts.googleapis.com/css2?family=Unica+One&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Didact+Gothic&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Amarante&display=swap');
-@font-face {
-  font-family: "A Charming Font Expanded";
-  src: url("https://munchkinlou.github.io/ardent/mystuff/deadlock/ACharmingFontExpanded-ZEpB.ttf") format("truetype");
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
-
-/*
-
-  font-family: "Heatizen", serif;
-  font-weight: 400;
-
-  font-family: "A Charming Font Expanded", serif;
-  font-weight: 400;
-
-  font-family: "Comfortaa", sans-serif;
-  font-weight: 400;
-
-*/
-
+@font-face { font-family: "A Charming Font Expanded"; src: url("https://munchkinlou.github.io/ardent/mystuff/deadlock/ACharmingFontExpanded-ZEpB.ttf") format("truetype"); font-display: swap; }
 .rengokut6 {
+  position: relative;
   width: 800px;
   margin: 20px auto 45px;
-  position: relative;
-  overflow: visible;
-  padding: 0;
   box-sizing: border-box;
-  filter: drop-shadow(0px 0px 3px rgb(0, 0, 0));
+  font-family: "Didact Gothic", sans-serif;
+  filter: drop-shadow(0 0 2px #12050a);
 }
-
-.rengokut6 credit {
-  position: absolute;
-  bottom: 97px;
-  right: 76px;
-  width: 100px;
+.rengokut6:has(> art):after { content: 'code by andy'; }
+.rengokut6 credit,
+.rengokut6:has(> art):after {
   display: block;
-  text-align: left;
-  font-family: "Unica One", arial;
-  text-transform: lowercase;
-  font-size: 14px;
-  font-weight: 400;
-  z-index: 10;
-  transform: rotate(-270deg);
-}
-
-.rengokut6 goku {
   position: absolute;
-  bottom: -118px;
-  left: 36px;
-  width: 112%;
-  height: 824px;
-  background: transparent url('https://ik.imagekit.io/arl60/Ardent/personal/Rengoku/Andy_04.png?updatedAt=1788647331218')
-    no-repeat center;
-  background-size: contain;
+  bottom: -20px;
+  right: 142px;
+  z-index: 10;
+  font-family: "Unica One", sans-serif;
+  font-size: 11px;
+  font-weight: bold;
+}
+.rengokut6 goku,
+.rengokut6 art {
+  display: block;
+  position: absolute;
+  bottom: -111px;
+  left: -62px;
   z-index: 5;
+  width: 134%;
+  height: 756px;
+  background: url('https://ik.imagekit.io/arl60/Ardent/personal/Rengoku/Andy_04.png?updatedAt=1788647331218') center / contain no-repeat;
+  filter: drop-shadow(0 0 20px #dd4f1878);
   pointer-events: none;
-  filter: drop-shadow(0 0 5px #000);
 }
-
-.rengokut6 bor, .rengokut6 con,
-.rengokut6 inbor, .rengokut6 incon {
-  border-radius: 300px 300px 0 0;
-}
-
 .rengokut6 bor {
   display: block;
   position: relative;
+  box-sizing: border-box;
   width: 526px;
   margin: auto;
-  box-sizing: border-box;
-  background: linear-gradient(to bottom, #1e0c14, #330b15,#1e0c14 );
-  padding: 5px 4px 3px;
+  padding: 3px;
+  background: linear-gradient(to bottom, #f57855, #eee5b3);
 }
-
 .rengokut6 con {
   display: block;
   position: relative;
-  width: 100%;
-  background: linear-gradient(to bottom, #2e0a0a, #090101);
-  background-size: cover;
-  background-position: top;
-  background-repeat: no-repeat;
-  padding-top: 50px;
-  padding-bottom: 200px;
   box-sizing: border-box;
-  margin: 0 auto;
+  padding: 67px 31px 67px;
+  background: linear-gradient(to bottom, #5c0808, #000);
+  overflow:hidden;
+}
+.rengokut6 con:before {
+  content: '';
+  position: absolute;
+  bottom: -10px;
+  left: -483px;
+  z-index: 5;
+  width: 1000px;
+  height: 991px;
+  background: url('https://ik.imagekit.io/arl60/Ardent/personal/Rengoku/fire.png?updatedAt=1755231359185') center top / contain no-repeat;
+  filter: drop-shadow(0 10px 10px #000c);
+  opacity: .4;
   pointer-events: none;
-
-  padding: 20px 15px;
-  
-  box-shadow: inset 0 0 5px black;
 }
-
-.rengokut6 sh, .rengokut6 cs {
-  position: relative;
-  display: block;
-  
-  filter: drop-shadow(0 0 3px #000000b0);
+.rengokut6 con:after {
+  content: '';
+  position: absolute;
+  bottom: 613px;
+  left: 140px;
+  z-index: 7;
+  width: 240px;
+  height: 1.1px;
+  background: linear-gradient(to right, transparent, #ffa735, transparent);
 }
-
+.rengokut6 sh { display: block; position: relative; }
 .rengokut6 inbor {
   display: block;
   position: relative;
-  z-index: 6;
-  margin: 0 auto;
-  padding: 2.2px;
-  width: 100%;
   box-sizing: border-box;
-  background: linear-gradient(to bottom, #f57855, #eee5b3);
-  filter: drop-shadow(0 0 10px rgba(0, 0, 0, 0.85));
+  padding: 2px;
+  background: linear-gradient(to bottom, #bf6258, transparent);
 }
-
 .rengokut6 incon {
   display: block;
   position: relative;
-  z-index: 6;
-  padding: 260px 40px 610px;
-  width: 100%;
   box-sizing: border-box;
-  overflow: visible;
-  background: linear-gradient(to bottom, #100207,#1e040b);
+  padding: 150px 30px 550px;
   text-align: justify;
-  font-family: "Didact Gothic", sans-serif;
-  font-weight: 400;
   font-size: 14px;
-  letter-spacing: 1;
-  color: #deeeff;
   line-height: 1.2;
-  overflow:hidden;
+  color: #f4e6dd;
+  box-shadow: inset 0 0 10px black;
+  background: linear-gradient(to bottom, #2d0505, transparent);
 }
-
-.rengokut6 incon:before{
-  content:'';
+.rengokut6 incon:after {
+  content: '';
   position: absolute;
-  inset:0;
+  top:30px;
+  left: -4px;
   width: 100%;
-  height: 100%;
-  opacity: 0.16;
-  background:url('https://ik.imagekit.io/arl60/Ardent/personal/Rengoku/fire.png?updatedAt=1755231359185');
-  background-repeat: no-repeat;
-  background-size: 300%;
-  background-position:60% 100%;
-  transform:scaley(1);
-  filter:drop-shadow(0 0 2px black) drop-shadow(0 0 2px black);
+  height: 100px;
+  background: url('https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/e914d876-1e98-4c78-a977-0d1dd01bb4fc/dbi2m2g-c0aea272-cc48-42f4-a2ad-9fe67e90d6b8.gif?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi9lOTE0ZDg3Ni0xZTk4LTRjNzgtYTk3Ny0wZDFkZDAxYmI0ZmMvZGJpMm0yZy1jMGFlYTI3Mi1jYzQ4LTQyZjQtYTJhZC05ZmU2N2U5MGQ2YjguZ2lmIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0._ywfJens3p-kP4dFZLTeEBSWu-YElcroKXcusk3cuRc') top / contain no-repeat;
+  filter: drop-shadow(0 0 2px #000);
+  pointer-events: none;
 }
-
-.rengokut6 incon:after{
-  content:'';
-  position: absolute;
-  inset:0;
-  width: 100%;
-  height: 100%;
-  opacity: 1;
-  background:url('https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/e914d876-1e98-4c78-a977-0d1dd01bb4fc/dbi2m2g-c0aea272-cc48-42f4-a2ad-9fe67e90d6b8.gif?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi9lOTE0ZDg3Ni0xZTk4LTRjNzgtYTk3Ny0wZDFkZDAxYmI0ZmMvZGJpMm0yZy1jMGFlYTI3Mi1jYzQ4LTQyZjQtYTJhZC05ZmU2N2U5MGQ2YjguZ2lmIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0._ywfJens3p-kP4dFZLTeEBSWu-YElcroKXcusk3cuRc');
-  background-repeat: no-repeat;
-  background-size: 20%;
-  background-position: 50% 100px;
-  filter:drop-shadow(0 0 2px black) drop-shadow(0 0 2px black);
-
-}
-
-.rengokut6 incon br:nth-of-type(-n+2) {
-  display: none;
-}
-
-
-.rengokut6 speech {
-  display: block;
-  box-sizing: border-box;
-  position: relative;
-  text-align: center;
-  margin: 40px auto -30px;
-}
-.rengokut6 speech br {display: none;}
-
-.rengokut6 speech::before {
-  content:'';
-  position:absolute;
-  top:-25px;
-  left:50%;
-  transform: translateX(-50%);
-
-  width:80%;
-  height:1.1px;
-
-  background: linear-gradient(to right, transparent, #FFA735, transparent);
-}
-
-
-.rengokut6 b, .rengokut6 .mycode_b {
+.rengokut6 incon > br:nth-of-type(-n+2) { display: none; }
+.rengokut6 b,
+.rengokut6 .mycode_b {
   font-family: "Amarante", serif;
   font-size: 16px;
-  font-weight: 400 !important;
-  color: transparent !important;
-  background: linear-gradient(to bottom, #edab8a, #e9bf41) !important;
-  -webkit-background-clip: text !important;
-  background-clip: text !important;
-  text-shadow: none;
-}
-
-.rengokut6 speech b {
-  position: absolute;
-  bottom: -163px;
-  left: 188px;
-  font-size: 16px;
-  font-size: 109px;
-  font-family: "A Charming Font Expanded", serif;
   font-weight: 400;
-  z-index: 2;
-  
-  filter: drop-shadow(0 0 2px black);
+  color: transparent;
+  background: linear-gradient(to bottom, #edab8a, #e9bf41);
+  -webkit-background-clip: text;
+  background-clip: text;
 }
-
-.ab00.rengokut6 log {
-  width: 90%;
-  margin: 14px auto 0;
-  border-top: 1px solid;
-  border-image: linear-gradient(to right, transparent, #c98c2c, transparent) 1;
+.rengokut6 speech { display: block; }
+.rengokut6 speech br { display: none; }
+.rengokut6 speech b,
+.rengokut6:has(> art) incon > b:last-of-type {
+  display: block;
+  position: absolute;
+  bottom: 381px;
+  left: 86px;
+  z-index: 10;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px;
+  text-align: center;
+  font-family: "A Charming Font Expanded", serif;
+  font-size: 90px;
+  line-height: 1;
+  filter: drop-shadow(0 0 2px #000);
 }
-
-.ab00.rengokut6 bor,
-.ab00.rengokut6 con,
-.ab00.rengokut6 inbor,
-.ab00.rengokut6 incon {
-  --m: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 750 320'%3e%3cpath d='M0 320Q565 320 750 320 747 209 660 189 685 229 635 249 590 115 375 0 160 115 115 249 65 229 85 189 3 209 0 320Z'/%3e%3c/svg%3e");
-  --mw: 100%;
-  --mh: 340px;
-  --my: 235px;
-  -webkit-mask: var(--m) center -40px / var(--mw) var(--mh) no-repeat,
-    linear-gradient(black, black) 0 var(--my) / 100% 100% no-repeat;
-          mask: var(--m) center -40px / var(--mw) var(--mh) no-repeat,
-    linear-gradient(black, black) 0 var(--my) / 100% 100% no-repeat;
+.rengokut6:has(> art) incon > b:last-of-type ~ br { display: none; }
+.rengokut6 {
+  --tmtop: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 -60 750 220' preserveAspectRatio='none'%3E%3Cpath d='M0 160 H750 V120 C750 84 730 62 700 64 C716 78 708 98 690 90 C676 70 660 56 640 52 C540 52 420 30 375 -60 C330 30 210 52 110 52 C90 56 74 70 60 90 C42 98 34 78 50 64 C20 62 0 84 0 120 Z' fill='black'/%3E%3C/svg%3E");
 }
-
-.ab00.rengokut6 inbor,
-.ab00.rengokut6 incon {
-  --m: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 750 320'%3e%3cpath d='M0 320Q565 320 750 320 747 209 688 192 693 233 635 249 590 115 375 0 160 115 115 249 54 231 55 187 3 209 0 320Z'/%3e%3c/svg%3e");
-  --my: 240px;
-  overflow: hidden;
+.rengokut6 bor {
+  --tmask:
+    var(--tmtop) 0 0 / 526px 220px no-repeat,
+    linear-gradient(#000, #000) 0 210px / 100% 100% no-repeat;
 }
-.ab00.rengokut6 inbor { --mw: 101.6%; --mh: 360px; }
-.ab00.rengokut6 incon { --mw: 103%;   --mh: 380px; }
-
+.rengokut6 con {
+  --tmask:
+    var(--tmtop) -3px 0 / 526px 220px no-repeat,
+    linear-gradient(#000, #000) 0 210px / 100% 100% no-repeat;
+}
+.rengokut6 {
+  --intop: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 457.7 190' preserveAspectRatio='none'%3E%3Cpath d='M0 190 L0 115.3 L4.7 115.7 L19.7 112.7 L22.7 111.3 L30.3 105.7 L38.3 96 L46 82 L51 76 L66.3 75.3 L82.3 73.7 L98.7 71 L123 66 L135.3 62.7 L149 58 L171 48 L187.3 38 L203.3 26 L210.7 19.7 L220.7 9.7 L228.7 0 L236 8.7 L247.3 20 L254.7 26.3 L269.3 37.3 L286 47.7 L299.7 54.3 L310.3 58.7 L325.7 63.7 L337.7 66.7 L362.3 71.7 L375.3 73.7 L392 75.3 L406.7 76 L412 82.7 L419.3 96.3 L426.3 105 L435 111.3 L438 112.7 L453 115.7 L457.7 115.3 L457.7 190 Z' fill='black'/%3E%3C/svg%3E");
+}
+.rengokut6 inbor {
+  --tmask:
+    var(--intop) 0 0 / 458px 190px no-repeat,
+    linear-gradient(#000, #000) 0 188px / 100% 100% no-repeat;
+}
+.rengokut6 incon {
+  --tmask:
+    var(--intop) -2px 0 / 458px 190px no-repeat,
+    linear-gradient(#000, #000) 0 188px / 100% 100% no-repeat;
+}
+.rengokut6 bor,
+.rengokut6 con,
+.rengokut6 inbor,
+.rengokut6 incon {
+  mask: var(--tmask);
+  -webkit-mask: var(--tmask);
+}
 @media (max-width: 1200px) {
-  
   .rengokut6 {
-    margin: 0;
+    left: 50%;
     width: 100%;
-    filter: none;
-  }
-  
-  .rengokut6 bor {
     max-width: 450px;
-    width: 100%;
-    background: none;
-    padding: 0;
+    margin: 20px 0 10px;
+    filter: none;
+    transform: translateX(-50%);
   }
-  
-  .rengokut6 con {
-    background: #081208;
-  }
-  
+  .rengokut6 credit,
+  .rengokut6:has(> art):after,
   .rengokut6 goku,
-  .rengokut6 incon:before,
+  .rengokut6 art,
+  .rengokut6 con:before,
+  .rengokut6 con:after,
   .rengokut6 incon:after {
     display: none;
   }
-  .rengokut6 sh {filter:none;}
-  
-  .rengokut6 bor, .rengokut6 con,
-  .rengokut6 inbor, .rengokut6 incon {
-    clip-path: none;
-  }
-  
+  .rengokut6 bor,
+  .rengokut6 con,
+  .rengokut6 inbor,
   .rengokut6 incon {
-    padding: 5px 5px 0px;
-    background: none;
-  }
-  
-  .rengokut6 bor, .rengokut6 con,
-  .rengokut6 inbor, .rengokut6 incon {
-    background: none;
-    box-shadow: none;
-    filter:none;
-    border-radius: 0;
-    color: inherit;
-  }
-
-  .rengokut6 speech {
-    position: relative;
-    margin: 20px auto 0;
-    filter:none;
-  }
-  
-  .rengokut6 speech:before {
-    top: 0px;
-  }
-  
-  .rengokut6 speech b {display: none;}
-  .rengokut6 b, .rengokut6 .mycode_b {
-    color: inherit !important;
-    background: none !important;
-    -webkit-background-clip: none;
-    background-clip: none;
-    text-shadow: none;
-}
-  .rengokut6 credit {
-    position: relative;
-    inset: 0;
     width: 100%;
-    margin-top: 5px;
-    text-align: center;
-    display: block;
-    transform: none;
+    padding: 0;
+    background: none;
+    mask: none;
+    -webkit-mask: none;
   }
-  .ab00.rengokut6 log dev,
-  .ab00.rengokut6 log approval,
-  .ab00.rengokut6 log skill,
-  .ab00.rengokut6 cue,
-  .ab00.rengokut6 details summary::after{
+  .rengokut6 incon {
+    font-size: 15px;
+    line-height: 1.2;
     color: inherit;
- }
-  .ab00.rengokut6 bor,
-  .ab00.rengokut6 con,
-  .ab00.rengokut6 inbor,
-  .ab00.rengokut6 incon {
-      -webkit-mask: none;
-      mask: none;
+  }
+  .rengokut6 b,
+  .rengokut6 .mycode_b {
+    font-size: 15px;
+    font-weight: bold;
+    color: inherit;
+    background: none;
+  }
+  .rengokut6 speech b,
+  .rengokut6:has(> art) incon > b:last-of-type {
+    position: static;
+    padding: 0;
+    font-size: 30px;
+    font-weight: 400;
+    line-height: 1.2;
+    filter: none;
   }
 }
