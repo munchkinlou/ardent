@@ -1,0 +1,170 @@
+@import url('https://fonts.googleapis.com/css2?family=Didact+Gothic&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Amarante&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Love+Light&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Unica+One&display=swap');
+.erent3 {
+  position: relative;
+  width: 800px;
+  margin: 40px auto 30px;
+  box-sizing: border-box;
+  font-family: "Didact Gothic", sans-serif;
+}
+.erent3:after {
+  content: 'code by andy';
+  position: absolute;
+  bottom: -20px;
+  left: 0;
+  width: 100%;
+  text-align: center;
+  font-family: "Unica One", sans-serif;
+  font-size: 11px;
+  font-weight: bold;
+}
+.erent3 art {
+  position: absolute;
+  top: -50px;
+  left: 209px;
+  z-index: 5;
+  width: 385px;
+  height: 368px;
+  background: url('https://ik.imagekit.io/arl60/Ardent/personal/Eren/ErenChibi.png?updatedAt=1773893287123') bottom / contain no-repeat;
+  filter: drop-shadow(0 0 2px #0d0820);
+  pointer-events: none;
+}
+.erent3 bor,
+.erent3 con,
+.erent3 inbor,
+.erent3 incon {
+  border-radius: 300px 300px 0 0;
+}
+.erent3 bor {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  width: 440px;
+  margin: 0 auto;
+  padding: 2px;
+  background: #2b1660;
+  box-shadow: 0 0 2px black;
+}
+.erent3 con {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  padding: 14px;
+  background: #140b22;
+}
+.erent3 con:before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: url('https://ik.imagekit.io/arl60/Ardent/shop/sharedmedia/2632725_8741.jpg?updatedAt=1760754138078') center / cover no-repeat fixed;
+  opacity: .6;
+  pointer-events: none;
+}
+.erent3 inbor {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  padding: 2px;
+  background: #d4a05d;
+}
+.erent3 incon {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  padding: 290px 32px 80px;
+  overflow: hidden;
+  background: #160c22ed;
+  box-shadow: inset 0 0 10px #000;
+  text-align: justify;
+  font-size: 15px;
+  line-height: 1.2;
+  color: #f3ece4;
+}
+.erent3 incon:after {
+  content: '';
+  position: absolute;
+  bottom: 60px;
+  left: 0;
+  width: 100%;
+  height: 40px;
+  background: #e8a73a;
+  --di: url('https://ik.imagekit.io/arl60/Ardent/shop/assets/1155601_OR9Z4R1.png') center / 60% no-repeat;
+  mask: var(--di);
+  -webkit-mask: var(--di);
+  pointer-events: none;
+}
+.erent3 incon > br:first-child { display: none; }
+.erent3 incon b,
+.erent3 incon .mycode_b {
+  font-family: "Amarante", serif;
+  font-size: 17px;
+  font-weight: 400;
+  line-height: .9;
+  color: transparent;
+  background: linear-gradient(to bottom, #faf880, #ea9250);
+  -webkit-background-clip: text;
+  background-clip: text;
+  filter: drop-shadow(0 0 1px #000c);
+}
+.erent3 incon > b:last-of-type {
+  display: block;
+  position: absolute;
+  bottom: 10px;
+  left: 0;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px;
+  text-align: center;
+  font-family: "Love Light", cursive;
+  font-size: 44px;
+  line-height: 1;
+}
+.erent3 incon > b:last-of-type ~ br { display: none; }
+@media (max-width: 1200px) {
+  .erent3 {
+    left: 50%;
+    width: 100%;
+    max-width: 450px;
+    margin: 20px 0 10px;
+    filter: none;
+    transform: translateX(-50%);
+  }
+  .erent3:after,
+  .erent3 art,
+  .erent3 con:before,
+  .erent3 incon:after {
+    display: none;
+  }
+  .erent3 bor,
+  .erent3 con,
+  .erent3 inbor,
+  .erent3 incon {
+    width: 100%;
+    padding: 0;
+    border-radius: 0;
+    background: none;
+    box-shadow: none;
+  }
+  .erent3 incon {
+    font-size: 15px;
+    color: inherit;
+  }
+  .erent3 incon b,
+  .erent3 incon .mycode_b {
+    font-size: 15px;
+    font-weight: bold;
+    line-height: 1.2;
+    color: inherit;
+    background: none;
+    filter: none;
+  }
+  .erent3 incon > b:last-of-type {
+    position: static;
+    padding: 0;
+    font-size: 32px;
+    font-weight: 400;
+  }
+}
