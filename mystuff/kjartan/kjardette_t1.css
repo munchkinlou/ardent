@@ -45,7 +45,7 @@
   inset: 0;
   background: url('https://ik.imagekit.io/arl60/Ardent/shop/sharedmedia/starrynight.jpg?updatedAt=1753495763500') center / cover no-repeat fixed;
   opacity: .9;
-  filter: hue-rotate(30deg);
+  filter: hue-rotate(30deg) saturate(0.6);
   pointer-events: none;
 }
 .kjardettet1 inbor {
@@ -98,7 +98,7 @@
   display: block;
   position: relative;
   z-index: 5;
-  height: 400px;
+  max-height: 400px;
   padding: 20px 12px 0 20px;
   overflow-y: auto;
   --scrollbar-thumb: #3f374f;
@@ -159,7 +159,7 @@
   left: 23px;
   width: 90%;
   height: 1.1px;
-  background: linear-gradient(to right, transparent, #c9b9f0, #ffc375, transparent);
+  background: linear-gradient(to right, transparent, #d8b9fb, transparent);
   pointer-events: none;
 }
 .kjardettet1 incon > b:last-of-type,
@@ -172,19 +172,19 @@
   line-height: 1;
 }
 .kjardettet1 incon > b:last-of-type {
-  bottom: 93px;
-  left: 203px;
-  font-size: 65px;
+  bottom: 96px;
+  left: 200px;
+  font-size: 69px;
   z-index: 10;
 }
 .kjardettet1 incon > u:last-of-type {
-  bottom: 67px;
+  bottom: 70px;
   left: 150px;
   font-family: "Kjartan1", serif;
   font-size: 40px;
 }
 .kjardettet1 incon > s:last-of-type {
-  bottom: 54px;
+  bottom: 55px;
   left: 335px;
   font-size: 34px;
 }
