@@ -2,251 +2,177 @@
 @import url('https://fonts.googleapis.com/css2?family=Eagle+Lake&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Unica+One&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Didact+Gothic&display=swap');
-@font-face {
-  font-family: 'perseus';
-  src: url('VikingNormal-36VL.otf') format('truetype');
-}
-
-/*
-
-  font-family: "Unica One", sans-serif;
-  font-weight: bold;
-
-  font-family: "Amarante", serif;
-  font-weight: 400;
-
-  font-family: "perseus", serif;
-  font-weight: 400;
-
-  font-family: 'Eagle Lake', serif;
-  font-weight: 400;
-
-  font-family: "Didact Gothic", sans-serif;
-  font-weight: 400; 
-
-*/
-
+@font-face { font-family: 'perseus'; src: url('https://munchkinlou.github.io/ardent/mystuff/perseus/VikingNormal-36VL.otf') format('truetype'); }
 .perseust5 {
-	position: relative;
+  position: relative;
   width: 800px;
   margin: 20px auto 26px;
-  position: relative;
-  overflow: visible;
-  padding: 0;
   box-sizing: border-box;
+  font-family: "Didact Gothic", sans-serif;
 }
-
-.perseust5 credit {
-  position:absolute;
-  bottom:-22px;
-  right:134px;
-  text-align:left;
-  font-size:10px;
+.perseust5:has(> art):after { content: 'code by andy'; }
+.perseust5 credit,
+.perseust5:has(> art):after {
+  display: block;
+  position: absolute;
+  bottom: -22px;
+  right: 134px;
+  text-align: left;
   font-family: "Unica One", sans-serif;
+  font-size: 10px;
   font-weight: bold;
 }
-
-.perseust5 perseus {
+.perseust5 perseus,
+.perseust5 art {
+  display: block;
   position: absolute;
   bottom: -61px;
   left: -107px;
+  z-index: 5;
   width: 120%;
   height: 370px;
-  background: url('https://ik.imagekit.io/arl60/Ardent/personal/Perseus/silly.png?updatedAt=1789017255263')
-    no-repeat center;
-  background-size: contain; 
-  z-index: 5;
+  background: url('https://ik.imagekit.io/arl60/Ardent/personal/Perseus/silly.png?updatedAt=1789017255263') center / contain no-repeat;
+  filter: drop-shadow(1px 1px 2px #000);
   pointer-events: none;
-  filter: drop-shadow(1px 1px 2px rgb(0, 0, 0));
 }
-
-
-.perseust5 * {
+.perseust5 bor {
   display: block;
   position: relative;
   box-sizing: border-box;
-}
-
-.perseust5 bor {
   width: 500px;
-  background: linear-gradient(to bottom, #070e14, #80c8d5);
+  margin: 0 auto;
   padding: 3px;
-  margin: 0 auto;
-  box-shadow: 0px 5px 10px black;
-  border-radius: 0;
   overflow: hidden;
+  background: linear-gradient(to bottom, #070e14, #80c8d5);
+  box-shadow: 0 5px 10px #000;
 }
-
 .perseust5 con {
-  border-radius: inherit;
-  width: 100%;
-  padding: 20px;
+  display: block;
+  position: relative;
   box-sizing: border-box;
-  pointer-events: none;
+  width: 100%;
   margin: 0 auto;
-}
-
-.perseust5 con::before {
+  padding: 20px;
   border-radius: inherit;
-  content:'';
-  position:absolute;
-  inset:0;
-  width:100%;
-  height:100%;
-  background: url('https://ik.imagekit.io/arl60/Ardent/personal/Backgrounds/ethereal_4k.png');
-  background-size:cover;
-  background-position:center;
-  background-attachment:fixed;
-  box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.9);
-  filter:grayscale(0.3);
+  pointer-events: none;
 }
-
+.perseust5 con:before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: url('https://ik.imagekit.io/arl60/Ardent/personal/Backgrounds/ethereal_4k.png') center / cover fixed;
+  box-shadow: inset 0 0 10px #000000e6;
+  filter: grayscale(.3);
+}
 .perseust5 inbor {
-  background: linear-gradient(to top, #0e1721, #a2a0e9);
+  display: block;
+  position: relative;
+  box-sizing: border-box;
   padding: 1px;
   border-radius: inherit;
+  background: linear-gradient(to top, #0e1721, #a2a0e9);
 }
-
 .perseust5 incon {
-  padding: 27px 20px 210px;
+  display: block;
+  position: relative;
+  box-sizing: border-box;
   width: 100%;
-  border-radius: inherit;
-  background: linear-gradient(to bottom, rgb(14, 23, 33), #0f1c29);
-  height: auto;
-  box-shadow: inset 0 0 10px rgb(0, 0, 0);
-  text-align: justify;
-  font-family: "Didact Gothic", sans-serif;
-  font-weight: 400;
-  font-size:13px;
-  color: #dddddd;
-  line-height: 1.4;
+  padding: 27px 20px 210px;
   overflow: hidden;
+  border-radius: inherit;
+  background: linear-gradient(to bottom, #0e1721, #0f1c29);
+  box-shadow: inset 0 0 10px #000;
+  text-align: justify;
+  font-size: 13px;
+  line-height: 1.4;
+  color: #ddd;
 }
-
-.perseust5 incon:before {
-  position: absolute;
-  content: '';
-  top: 10px;
-  left: 50%;
-  transform: translateX(-50%);
-  width: 70%;
-  height: 50px;
-  
-  background: url('https://ik.imagekit.io/arl60/Ardent/shop/assets/1155601_OR9Z4R1.png')
-    no-repeat center;
-  background-size: contain;
-  
-  pointer-events: none;
-  
-  filter:brightness(4) sepia(10) hue-rotate(160deg)
-        drop-shadow(1px 1px 1px black);
-  opacity: 0.8;
-  z-index: 5;
-}
-
+.perseust5 incon:before,
 .perseust5 incon:after {
-  position: absolute;
   content: '';
-  bottom: 212px;
+  position: absolute;
   left: 50%;
-  transform: translateX(-50%);
-  width: 60%;
-  height: 50px;
-  
-  background: url('https://ik.imagekit.io/arl60/Ardent/shop/assets/1155601_OR9Z4R1.png')
-    no-repeat center;
-  background-size: contain;
-  
-  pointer-events: none;
-  
-  filter:brightness(4) sepia(10) hue-rotate(160deg)
-    drop-shadow(1px 1px 1px black);
-  opacity: 0.8;
   z-index: 5;
+  height: 50px;
+  background: url('https://ik.imagekit.io/arl60/Ardent/shop/assets/1155601_OR9Z4R1.png') center / contain no-repeat;
+  filter:
+    brightness(4) sepia(10) hue-rotate(160deg)
+    drop-shadow(1px 1px 1px #000);
+  opacity: .8;
+  transform: translateX(-50%);
+  pointer-events: none;
 }
-
-
-.perseust5 incon br {
-  display: inline;
-}
-
-.perseust5 incon b, .perseust5 incon .mycode_b {
-  display: inline;
-  color: #a2a0e9 !important;
-	font-family: 'Amarante';
+.perseust5 incon:before { top: 10px; width: 70%; }
+.perseust5 incon:after { bottom: 212px; width: 60%; }
+.perseust5 incon b,
+.perseust5 incon .mycode_b {
+  font-family: "Amarante", serif;
   font-size: 16px;
   font-weight: 400;
-  text-shadow: 0px 0px 2px #000000;
-  line-height: 0.9;
+  line-height: .9;
+  color: #a2a0e9;
+  text-shadow: 0 0 2px #000;
 }
-
 .perseust5 incon > b:last-of-type {
   display: block;
   position: absolute;
   bottom: 164px;
   left: 49px;
   width: 100%;
-  font-family: 'perseus';
-  font-weight: bold;
-  font-size: 41px;
-  color: #6171d2;
-  text-shadow: 1px 1px 2px #0a0906;
   text-align: center;
+  font-family: "perseus", serif;
+  font-size: 41px;
+  font-weight: bold;
   line-height: 1;
+  text-shadow: 1px 1px 2px #0a0906;
 }
-
 @media (max-width: 1200px) {
-  
   .perseust5 {
-    max-width: 450px;
-    width: 100%;
-    margin: 0;
     left: 50%;
-    transform:translateX(-50%);
-  }
-  
-  .perseust5 credit {
-    position:relative;
-    inset:0;
     width: 100%;
-    margin: 10px auto 5px;
-    text-align:center;
-    transform:none;
+    max-width: 450px;
+    margin: 20px 0 10px;
+    transform: translateX(-50%);
   }
-  
-  .perseust5 perseus {
-    display: none;
-  }
-  
-  .perseust5 bor, .perseust5 con, .perseust5 inbor, .perseust5 incon {
-    border-radius: 0;
-    width: 100%;
-  }
-  
-  .perseust5 con {
-    padding: 15px;
-  }
-  
-  .perseust5 incon {
-    padding: 0 20px 3px;
-  }
-  
-  .perseust5 incon:before {
-    display: none;
-  }
-  
+  .perseust5 credit,
+  .perseust5:has(> art):after,
+  .perseust5 perseus,
+  .perseust5 art,
+  .perseust5 con:before,
+  .perseust5 incon:before,
   .perseust5 incon:after {
-    bottom:45px;
+    display: none;
+  }
+  .perseust5 bor,
+  .perseust5 con,
+  .perseust5 inbor,
+  .perseust5 incon {
+    width: 100%;
+    padding: 0;
+    border-radius: 0;
+    background: none;
+    box-shadow: none;
+  }
+  .perseust5 incon {
+    font-size: 15px;
+    line-height: 1.2;
+    color: inherit;
+  }
+  .perseust5 incon b,
+  .perseust5 incon .mycode_b {
+    font-size: 15px;
+    font-weight: bold;
+    line-height: 1.2;
+    color: inherit;
+    text-shadow: none;
   }
   .perseust5 incon > b:last-of-type {
-    display: block;
-    position: relative; inset:0;
-    font-size: 30px;
-    margin: 20px 0 -20px;
-    color: #6171d2;
-    text-shadow: 1px 1px 2px #0a0906;
+    position: static;
+    width: 100%;
     text-align: center;
-    line-height: 1;
+    font-size: 30px;
+    font-weight: 400;
+    line-height: 1.2;
   }
-  
 }
