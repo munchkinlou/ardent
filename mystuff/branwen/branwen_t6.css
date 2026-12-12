@@ -5,7 +5,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Unica+One&display=swap');
 .branwent6 {
   position: relative;
-  width: 800px;
+  width: 700px;
   margin: 20px auto 40px;
   box-sizing: border-box;
   font-family: "Didact Gothic", sans-serif;
@@ -14,15 +14,15 @@
 .branwent6:after {
   content: 'code by andy';
   position: absolute;
-  right: 52px;
-  bottom: -18px;
+  right: 313px;
+  bottom: 2px;
   font-family: "Unica One", sans-serif;
   font-size: 12px;
 }
 .branwent6 art {
   position: absolute;
-  top: 19px;
-  left: 56px;
+  top: 25px;
+  left: 0px;
   z-index: 5;
   width: 661px;
   height: 703px;
@@ -34,11 +34,11 @@
   display: block;
   position: relative;
   box-sizing: border-box;
-  width: 700px;
+  width: 635px;
   margin: 0 auto;
   padding: 2px;
   border-radius: 0;
-  background: #5b4b43;
+  background: #162b0e;
 }
 .branwent6 con {
   display: block;
@@ -46,7 +46,7 @@
   box-sizing: border-box;
   padding: 14px 14px;
   border-radius: inherit;
-  background: #2b1b07;
+  background: #47311a;
 }
 .branwent6 con:before {
   content: '';
@@ -54,9 +54,9 @@
   inset: 0;
   border-radius: inherit;
   background: url('https://ik.imagekit.io/arl60/Ardent/personal/Branwen/filibg.png?updatedAt=1775870643706');
-  background-size: cover;
-  filter: sepia(1) saturate(3) brightness(1);
-  opacity: 0.3;
+  background-size: 100%;
+  filter: sepia(1) saturate(2) brightness(0);
+  opacity: 0.6;
   pointer-events: none;
 }
 .branwent6 inbor {
@@ -65,15 +65,15 @@
   box-sizing: border-box;
   padding: 2px;
   border-radius: inherit;
-  background: #795540;
+  background: #9d7350;
 }
 .branwent6 incon {
   display: block;
   position: relative;
   box-sizing: border-box;
-  padding: 620px 35px 65px;
+  padding: 620px 35px 100px;
   border-radius: inherit;
-  background: linear-gradient(to bottom, #20100a,#52341e);
+  background: linear-gradient(to bottom, #966d4f,#432e20);
   box-shadow: inset 0 0 10px #000;
   overflow: hidden;
   text-align: justify;
@@ -84,7 +84,7 @@
 .branwent6 incon:before {
   content: '';
   position: absolute;
-  bottom: 48px;
+  bottom: 82px;
   left: 50%;
   transform: translateX(-50%);
   width: 90%;
@@ -116,7 +116,7 @@
 }
 .branwent6 incon > b[car]:last-of-type {
   display: block;
-  bottom: 23px;
+  bottom: 52px;
   padding-left: 45px;
   font-family: "Love Light", cursive;
   font-size: 24px;
@@ -127,11 +127,33 @@
 .branwent6 incon > b:last-of-type {
   display: block;
   position: absolute;
-  bottom: 15px;
+  bottom: 47px;
   left: -6px;
   width: 100%;
   box-sizing: border-box;
   text-align: center;
+}
+.branwent6 {
+  --tmtop: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 -35 100 140' preserveAspectRatio='none'%3E%3Cpath d='M 0 100 H 100 V 18 Q 90 18, 90 0 H 80 C 65 -35, 35 -35, 20 0 H 10 Q 10 18, 0 18 Z' fill='black'/%3E%3C/svg%3E");
+  --tmbot: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 140' preserveAspectRatio='none'%3E%3Cpath d='M 0 0 H 100 V 82 Q 90 82, 90 100 H 80 C 65 135, 35 135, 20 100 H 10 Q 10 82, 0 82 Z' fill='black'/%3E%3C/svg%3E");
+}
+.branwent6 bor,
+.branwent6 con,
+.branwent6 inbor,
+.branwent6 incon {
+  --tmask:
+    var(--tmtop) top / 100% 250px no-repeat,
+    linear-gradient(#000, #000) 0 200px / 100% calc(100% - 400px) no-repeat,
+    var(--tmbot) bottom / 100% 250px no-repeat;
+  mask: var(--tmask);
+  -webkit-mask: var(--tmask);
+}
+.branwent6 art {
+  --amask:
+    var(--tmtop) 45px -6px / 610px 250px no-repeat,
+    linear-gradient(#000, #000) 45px 194px / 610px 100% no-repeat;
+  mask: var(--amask);
+  -webkit-mask: var(--amask);
 }
 @media (max-width: 1200px) {
   .branwent6 {
@@ -165,6 +187,8 @@
     background: none;
     box-shadow: none;
     color: inherit;
+    mask: none;
+    -webkit-mask: none;
   }
   .branwent6 b, .branwent6 .mycode_b {
     font-family: "Amarante", serif;
