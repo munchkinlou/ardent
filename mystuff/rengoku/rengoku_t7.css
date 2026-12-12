@@ -76,7 +76,7 @@
   display: block;
   position: relative;
   box-sizing: border-box;
-  padding: 560px 25px 130px;
+  padding: 560px 25px 70px;
   background:
     linear-gradient(to bottom, transparent 330px, #160505 580px),
     url('https://ik.imagekit.io/arl60/Ardent/personal/Rengoku/angry.png') center top / 100% auto no-repeat,
@@ -90,7 +90,7 @@
 .rengokut7 incon:after {
   content: '';
   position: absolute;
-  bottom: 110px;
+  bottom: 72px;
   left: 163px;
   width: 240px;
   height: 1.1px;
@@ -113,14 +113,14 @@
 .rengokut7:not(:has(> credit)) incon > b:last-of-type {
   display: block;
   position: absolute;
-  bottom: 20px;
+  bottom: 5px;
   left: 0;
   width: 100%;
   box-sizing: border-box;
   padding: 10px;
   text-align: center;
   font-family: "A Charming Font Expanded", serif;
-  font-size: 70px;
+  font-size: 51px;
   line-height: 1;
   filter: drop-shadow(0 0 2px #000);
 }
