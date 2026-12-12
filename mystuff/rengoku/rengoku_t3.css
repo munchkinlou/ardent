@@ -1,189 +1,178 @@
 @import url('https://fonts.googleapis.com/css2?family=Amarante&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Unica+One&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Didact+Gothic&display=swap');
-@font-face {
-  font-family: 'rengoku';
-  src: url('VikingNormal-36VL.otf') format('truetype');
-}
-
-/*
-
-  font-family: "Unica One", sans-serif;
-  font-weight: bold;
-
-  font-family: "Amarante", serif;
-  font-weight: 400;
-
-  font-family: "rengoku", serif;
-  font-weight: 400;
-
-  font-family: "Didact Gothic", sans-serif;
-  font-weight: 400; 
-
-*/
-
-.rengokut3_content, .rengokut3 {
-	position: relative;
+@font-face { font-family: 'rengoku'; src: url('https://munchkinlou.github.io/ardent/mystuff/rengoku/VikingNormal-36VL.otf') format('truetype'); }
+.rengokut3_content,
+.rengokut3 {
+  position: relative;
   width: 420px;
   margin: 120px auto 10px;
-  position: relative;
-  overflow: visible;
-  padding: 0;
-  background:transparent;
   box-sizing: border-box;
+  font-family: "Didact Gothic", sans-serif;
 }
-
-.rengokut3_content credit, .rengokut3 credit {
-  display:block;
-  text-align:center;
-  font-size:10px;
-  margin: 5px auto 0;
+.rengokut3:after { content: 'code by andy'; }
+.rengokut3_content credit,
+.rengokut3:after {
+  display: block;
+  margin: 5px auto 0 10px;
+  text-align: left;
   font-family: "Unica One", sans-serif;
+  font-size: 10px;
   font-weight: bold;
 }
-
-.rengokut3_img {
+.rengokut3_img,
+.rengokut3 art {
+  display: block;
   position: absolute;
   top: -115px;
   left: -117px;
+  z-index: 5;
   width: 148%;
   height: 522px;
-  background: transparent url('https://ik.imagekit.io/arl60/Ardent/personal/Rengoku/IMG_1862.png?updatedAt=1762967017482') no-repeat bottom;
-  background-size: contain; 
-  z-index: 5;
-  pointer-events: none;
-  filter: drop-shadow(0 0 2px rgb(155, 76, 76)) drop-shadow(0 0 10px rgba(138, 68, 17, 0.8));
+  background: url('https://ik.imagekit.io/arl60/Ardent/personal/Rengoku/IMG_1862.png?updatedAt=1762967017482') bottom / contain no-repeat;
+  filter: drop-shadow(0 0 3px #1a0503);
   transform: rotate(-2deg);
-}
-
-.rengokut3_bor {
-  position: relative;
-  width: 100%;
-  background: linear-gradient(to bottom, #230705, #000000);
-  padding: 5px;
-  border-radius: 10px;
-  box-sizing: border-box;
-  margin: 0 auto;
-  box-shadow: 0 0 10px black;
-  overflow:hidden;
-  border-radius: 400px 400px 10px 10px;
-}
-
-.rengokut3_con {
-  position: relative;
-  width: 100%;
-  padding: 15px 10px 10px;
-  box-sizing: border-box;
-  border-radius: 10px;
   pointer-events: none;
-  margin: 0 auto;
-  overflow: hidden;
-  background: linear-gradient(to bottom, #4D0C0E, #0A0810);
-  box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.5);
-  border-radius: 400px 400px 20px 20px;
 }
-
-.rengokut3_con speech {
-  position: absolute;
-  bottom: 34px;
-  left: 50%;
-  transform: translateX(-50%);
-  padding-right: 10px;
-  font-family: 'rengoku';
-  font-weight: bold;
-  text-shadow: none;
-  font-size: 40px;
+.rengokut3_bor,
+.rengokut3 bor {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  width: 100%;
+  margin: 0 auto;
+  padding: 5px;
+  overflow: hidden;
+  border-radius: 400px 400px 10px 10px;
+  background: linear-gradient(to bottom, #230705, #000);
+  box-shadow: 0 0 3px #1a0503;
+}
+.rengokut3_con,
+.rengokut3 con {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  width: 100%;
+  margin: 0 auto;
+  padding: 15px 10px 10px;
+  overflow: hidden;
+  border-radius: 400px 400px 8px 8px;
+  background: linear-gradient(to bottom, #4d0c0e, #0a0810);
+  box-shadow: inset 0 0 10px #00000080;
+}
+.rengokut3 inbor { display: block; }
+.rengokut3_incon,
+.rengokut3 incon {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 320px;
+  padding: 390px 22px 80px;
+  overflow: hidden;
+  border: 2px solid #e96c42;
+  border-radius: 400px 400px 6px 6px;
+  background: linear-gradient(to top, #2e0d14, #0d0306);
+  box-shadow: 0 0 5px #fddf6e80, inset 0 0 10px #000;
+  text-align: justify;
+  font-size: 14px;
+  line-height: 1.2;
+  color: #fbe4d0;
+}
+.rengokut3 incon > br:first-child { display: none; }
+.rengokut3_incon speak,
+.rengokut3 incon b,
+.rengokut3 incon .mycode_b {
+  font-family: "Amarante", serif;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: .9;
   color: transparent;
+  background: linear-gradient(to bottom, #e96f36, #efca50);
+  -webkit-background-clip: text;
+  background-clip: text;
+  filter: drop-shadow(0 0 1px #000c);
+}
+.rengokut3_con speech,
+.rengokut3 incon > b:last-of-type {
+  position: absolute;
+  bottom: 24px;
+  left: 50%;
+  z-index: 10;
+  padding: 20px 10px 10px;
   border-top: 1px solid;
   border-image: linear-gradient(to right, transparent, #efca50, transparent) 1;
-  padding: 20px 0 0;
-  background: linear-gradient(to bottom, #e96f36, #efca50);
-  -webkit-background-clip: text;
-  background-clip: text;
+  font-family: "rengoku", serif;
+  font-size: 40px;
+  font-weight: bold;
   line-height: 1;
-  filter: drop-shadow(0 0 3px rgba(0,0,0,0.8)) drop-shadow(0 0 1px rgba(0,0,0,0.8));
-  z-index:10;
-}
-
-.rengokut3_con speech > br {
-  font-size:0;
-}
-
-.rengokut3_con > * {
-  position: relative;
-  z-index: 2;
-}
-
-.rengokut3_incon {
-  position: relative;
-  overflow: hidden;
-  border-radius: 10px;
-  border: 2px solid #E96C42;
-  padding: 390px 20px 80px;
-  width: 100%;
-  min-height:320px;
-  box-sizing: border-box;
-  background: linear-gradient(to top, #42141b, black);
-  height: auto;
-  box-shadow: 0 0 10px #FDDF6E, inset 0 0 10px black;
-  text-align: justify;
-  font-family: "Didact Gothic", sans-serif;
-  font-weight: 400; 
-  font-size: 11px;
-  color: #dddddd;
-  line-height: 1.2;
-  border-radius: 400px 400px 20px 20px;
-}
-
-.rengokut3_incon speak {
+  white-space: nowrap;
   color: transparent;
   background: linear-gradient(to bottom, #e96f36, #efca50);
   -webkit-background-clip: text;
   background-clip: text;
-	font-family: 'Amarante';
-  font-size: 12px;
-  font-weight: bold;
-  text-shadow: none !important;
-  line-height: 0.9;
-  filter: drop-shadow(0 0 1px rgba(0,0,0,0.8)) drop-shadow(0 0 1px rgba(0,0,0,0.8));
+  filter: drop-shadow(0 0 3px #000c);
+  transform: translateX(-50%);
 }
-
-
-
+.rengokut3_con speech > br { display: none; }
+.rengokut3 incon > b:last-of-type { display: block; bottom: 12px; }
+.rengokut3 incon > b:last-of-type ~ br { display: none; }
 @media (max-width: 1200px) {
-
-  .rengokut3_content, .rengokut3 {
+  .rengokut3_content,
+  .rengokut3 {
+    left: 50%;
+    width: 100%;
+    max-width: 450px;
+    margin: 20px 0 10px;
+    transform: translateX(-50%);
+  }
+  .rengokut3_content credit,
+  .rengokut3:after,
+  .rengokut3_img,
+  .rengokut3 art {
+    display: none;
+  }
+  .rengokut3_bor,
+  .rengokut3 bor,
+  .rengokut3_con,
+  .rengokut3 con,
+  .rengokut3_incon,
+  .rengokut3 incon {
+    min-height: 0;
+    padding: 0;
+    border: none;
+    border-radius: 0;
+    background: none;
+    box-shadow: none;
+  }
+  .rengokut3_incon,
+  .rengokut3 incon {
+    font-size: 15px;
+    line-height: 1.2;
+    color: inherit;
+  }
+  .rengokut3_incon speak,
+  .rengokut3 incon b,
+  .rengokut3 incon .mycode_b {
+    font-size: 15px;
+    font-weight: bold;
+    line-height: 1.2;
+    color: inherit;
+    background: none;
     filter: none;
-    margin: 0 auto;
   }
-
-  .rengokut3_img {
-    display: none;
-  }  
-  
-  .rengokut3_con::before {
-    display: none;
-  }
-
-  .rengokut3_incon, .rengokut3_con {
-    padding: 10px;
-  }  
-  
-  .rengokut3_con speech {
-    position: relative;
-    bottom: auto;
-    left: auto;
+  .rengokut3_con speech,
+  .rengokut3 incon > b:last-of-type {
     display: block;
+    position: static;
+    padding: 0;
+    border: none;
     text-align: center;
+    font-size: 30px;
+    line-height: 1.2;
+    color: inherit;
+    background: none;
+    filter: none;
     transform: none;
   }
-.rengokut3_content credit {
-  margin: 0 auto;
 }
-
-.rengokut3_incon {
-  min-height:10px;
-}
-
-}
-
