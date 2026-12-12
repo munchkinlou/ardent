@@ -1,0 +1,124 @@
+@import url('https://fonts.googleapis.com/css2?family=Amarante&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Unica+One&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Didact+Gothic&display=swap');
+@font-face { font-family: 'Nereus'; src: url('https://munchkinlou.github.io/ardent/mystuff/nereus/VikingNormal-36VL.otf') format('truetype'); }
+.nereust8 {
+  position: relative;
+  width: 700px;
+  margin: 20px auto 50px;
+  box-sizing: border-box;
+  font-family: "Didact Gothic", sans-serif;
+}
+.nereust8:after {
+  content: 'code by andy';
+  position: absolute;
+  bottom: -20px;
+  right: 5px;
+  font-family: "Unica One", sans-serif;
+  font-size: 11px;
+  font-weight: bold;
+}
+.nereust8 bor {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  padding: 7px;
+  background: #fff;
+  box-shadow: 0 0 3px #1c2a36;
+}
+.nereust8 con {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  padding: 387px 0 0;
+  background: #fff url('https://ik.imagekit.io/arl60/Ardent/personal/Nereus/nereus_final2.png') center -7px / 102% auto no-repeat;
+}
+.nereust8 inbor {
+  display: block;
+  position: relative;
+  z-index: 2;
+}
+.nereust8 incon {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  padding: 15px 20px 0;
+  background: linear-gradient(to bottom, #324758, #1f2d3a);
+  box-shadow: inset 0 0 10px #1c2a36;
+  text-align: justify;
+  font-size: 12px;
+  line-height: 1.2;
+  color: #ddd;
+}
+.nereust8 incon > br:first-child { display: none; }
+.nereust8 incon b,
+.nereust8 incon .mycode_b {
+  font-family: "Amarante", serif;
+  font-size: 12px;
+  font-weight: bold;
+  line-height: .9;
+  color: #afefef;
+  text-shadow: 0 0 2px #000;
+}
+.nereust8 incon > b:last-of-type {
+  display: block;
+  position: relative;
+  margin: 0;
+  padding: 25px 10px 10px;
+  text-align: center;
+  font-family: "Nereus", serif;
+  font-size: 30px;
+  line-height: 1;
+  text-shadow: 1px 1px 2px #0a0906;
+}
+.nereust8 incon > b:last-of-type:before {
+  content: '';
+  position: absolute;
+  top: 10px;
+  left: 0;
+  width: 100%;
+  height: 1.1px;
+  background: linear-gradient(to right, transparent, #ffffff80, transparent);
+}
+.nereust8 incon > b:last-of-type ~ br { display: none; }
+@media (max-width: 1200px) {
+  .nereust8 {
+    left: 50%;
+    width: 100%;
+    max-width: 450px;
+    margin: 20px 0 10px;
+    transform: translateX(-50%);
+  }
+  .nereust8:after,
+  .nereust8 incon > b:last-of-type:before {
+    display: none;
+  }
+  .nereust8 bor,
+  .nereust8 con,
+  .nereust8 incon {
+    padding: 0;
+    border: none;
+    background: none;
+    box-shadow: none;
+  }
+  .nereust8 incon {
+    font-size: 15px;
+    line-height: 1.2;
+    color: inherit;
+  }
+  .nereust8 incon b,
+  .nereust8 incon .mycode_b {
+    font-size: 15px;
+    font-weight: bold;
+    line-height: 1.2;
+    color: inherit;
+    text-shadow: none;
+  }
+  .nereust8 incon > b:last-of-type {
+    margin: 0;
+    padding: 0;
+    font-size: 30px;
+    font-weight: 400;
+    line-height: 1.2;
+  }
+}
