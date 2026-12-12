@@ -1,195 +1,226 @@
 @import url('https://fonts.googleapis.com/css2?family=Amarante&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Unica+One&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Didact+Gothic&display=swap');
-@font-face {
-  font-family: 'rengoku';
-  src: url('VikingNormal-36VL.otf') format('truetype');
-}
-
-/*
-
-  font-family: "Unica One", sans-serif;
-  font-weight: bold;
-
-  font-family: "Amarante", serif;
-  font-weight: 400;
-
-  font-family: "rengoku", serif;
-  font-weight: 400;
-
-  font-family: "Didact Gothic", sans-serif;
-  font-weight: 400; 
-
-*/
-
-.rengokut1_content, .rengokut1 {
-	position: relative;
-  width: 400px;
-  margin: 50px auto 40px clamp(20px, 10vw, 250px);
+@font-face { font-family: 'rengoku'; src: url('https://munchkinlou.github.io/ardent/mystuff/nereus/VikingNormal-36VL.otf') format('truetype'); }
+.rengokut1_content,
+.rengokut1 {
   position: relative;
-  overflow: visible;
-  padding: 0;
-  background:transparent;
+  width: 800px;
+  margin: 50px auto 40px clamp(20px, 10vw, 250px);
   box-sizing: border-box;
+  font-family: "Didact Gothic", sans-serif;
 }
-
-.rengokut1_content credit, .rengokut1 credit {
-  display:block;
-  text-align:center;
-  font-size:10px;
-  margin: 5px auto 0;
+.rengokut1:after { content: 'code by andy'; }
+.rengokut1_content credit,
+.rengokut1:after {
+  display: block;
+  margin: 5px auto 0 10px;
+  text-align: left;
   font-family: "Unica One", sans-serif;
+  font-size: 10px;
   font-weight: bold;
 }
-
-.rengokut1_img {
+.rengokut1_img,
+.rengokut1 art {
+  display: block;
   position: absolute;
-  bottom: -50px;
-  left: 300px;
+  bottom: -47px;
+  left: 105px;
+  z-index: 10;
   width: 130%;
   height: 500px;
-  background: transparent url('https://ik.imagekit.io/arl60/Ardent/personal/Rengoku/dude1.png?updatedAt=1759421649381') no-repeat center bottom;
-  background-size: contain; 
-  z-index: 5;
+  background: url('https://ik.imagekit.io/arl60/Ardent/personal/Rengoku/dude1.png?updatedAt=1759421649381') center bottom / contain no-repeat;
+  filter: drop-shadow(0 0 3px #1a0503);
   pointer-events: none;
-  filter: drop-shadow(0 0 2px rgba(0, 0, 0, 0.8)) drop-shadow(0 0 2px rgba(0, 0, 0, 0.8));
 }
-
-.rengokut1_bor {
+.rengokut1_bor,
+.rengokut1 bor {
+  display: block;
   position: relative;
-  width: 100%;
-  background: linear-gradient(to bottom, #230705, #000000);
+  box-sizing: border-box;
+  width: 400px;
+  margin: 0 auto 0 0;
   padding: 5px;
   border-radius: 10px;
-  box-sizing: border-box;
-  margin: 0 auto;
-  box-shadow: 0 0 10px black;
+  background: linear-gradient(to bottom, #230705, #000);
+  box-shadow: 0 0 3px #1a0503;
 }
-
-.rengokut1_con {
+.rengokut1_con,
+.rengokut1 con {
+  display: block;
   position: relative;
-  width: 100%;
-  padding: 20px;
   box-sizing: border-box;
-  border-radius: 10px;
-  pointer-events: none;
+  width: 100%;
   margin: 0 auto;
+  padding: 20px;
   overflow: hidden;
-  background: linear-gradient(to bottom, rgb(47, 9, 4), black);
-  box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.5);
+  border-radius: 10px;
+  background: linear-gradient(to bottom, #2f0904, #000);
+  box-shadow: inset 0 0 10px #00000080;
 }
-
-.rengokut1_con::before {
+.rengokut1_con:before,
+.rengokut1 con:before {
   content: '';
   position: absolute;
   bottom: -10px;
-  left: 0px;
+  left: 0;
+  z-index: 5;
   width: 100%;
   height: 400px;
-  background: transparent url('https://ik.imagekit.io/arl60/Ardent/personal/Rengoku/fire.png?updatedAt=1755231359185') no-repeat center top;
-  opacity:0.7;
-  background-size: contain; 
-  z-index: 5;
-  filter: drop-shadow(0 10px 10px rgba(0,0,0,0.8));
+  background: url('https://ik.imagekit.io/arl60/Ardent/personal/Rengoku/fire.png?updatedAt=1755231359185') center top / contain no-repeat;
+  filter: drop-shadow(0 10px 10px #000c);
+  opacity: .7;
   pointer-events: none;
 }
-
-.rengokut1_con speech {
-  position: absolute;
-  bottom: 60px;
-  left: 50%;
-  transform: translateX(-50%);
-  padding-right: 10px;
-  font-family: 'rengoku';
-  font-weight: bold;
-  text-shadow: none;
-  font-size: 40px;
+.rengokut1 inbor { display: block; }
+.rengokut1_con > * { position: relative; z-index: 2; }
+.rengokut1_incon,
+.rengokut1 incon {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 320px;
+  padding: 15px 25px 120px;
+  overflow: hidden;
+  border: 2px solid #efca50;
+  border-radius: 8px;
+  background: #1e0416;
+  box-shadow: 0 0 5px 5px #ed69344d, inset 0 0 10px #00000080;
+  text-align: justify;
+  font-size: 14px;
+  line-height: 1.2;
+  color: #fbe4d0;
+}
+.rengokut1 incon > t {
+  display: block;
+  height: 340px;
+  margin-left: -25px;
+  padding: 0px 14px 10px 0px;
+  overflow-y: auto;
+  transform: scaleX(-1);
+  --scrollbar-thumb: #492022;
+  --scrollbar-track: transparent;
+  --scrollbar-width: 6px;
+  scrollbar-width: thin;
+  scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
+  &::-webkit-scrollbar {
+    width: var(--scrollbar-width);
+  }
+  &::-webkit-scrollbar-track {
+    background: var(--scrollbar-track);
+  }
+  &::-webkit-scrollbar-thumb {
+    background: var(--scrollbar-thumb);
+    border-radius: 3px;
+  }
+}
+.rengokut1 incon > t > txt { display: block; transform: scaleX(-1); }
+.rengokut1 incon txt > br:first-child { display: none; }
+.rengokut1 incon > br { display: none; }
+.rengokut1_incon speak,
+.rengokut1_incon .mycode_b,
+.rengokut1 incon b,
+.rengokut1 incon .mycode_b {
+  font-family: "Amarante", serif;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: .9;
   color: transparent;
+  background: linear-gradient(to bottom, #e96f36, #efca50);
+  -webkit-background-clip: text;
+  background-clip: text;
+  filter: drop-shadow(0 0 1px #000c);
+}
+.rengokut1_con speech,
+.rengokut1 incon > b:last-of-type {
+  position: absolute;
+  bottom: 50px;
+  left: 50%;
+  z-index: 10;
+  padding: 30px 10px 10px;
   border-top: 1px solid;
   border-image: linear-gradient(to right, transparent, #efca50, transparent) 1;
-  padding: 30px 0 0;
-  background: linear-gradient(to bottom, #e96f36, #efca50);
-  -webkit-background-clip: text;
-  background-clip: text;
+  font-family: "rengoku", serif;
+  font-size: 40px;
+  font-weight: bold;
   line-height: 1;
-  filter: drop-shadow(0 10px 10px rgba(0,0,0,0.8));
-  z-index:10;
-}
-
-.rengokut1_con > * {
-  position: relative;
-  z-index: 2;
-}
-
-.rengokut1_incon {
-  position: relative;
-  overflow: hidden;
-  border-radius: 10px;
-  border: 2px solid #efca50;
-  padding: 15px 25px 120px;
-  width: 100%;
-  min-height:320px;
-  box-sizing: border-box;
-  background: rgba(0,0,0,0.8);
-  height: auto;
-  box-shadow: 0 0 5px 5px rgba(237, 105, 52, 0.3), inset 0 0 10px rgba(0, 0, 0, 0.5);
-  text-align: justify;
-  font-family: "Didact Gothic", sans-serif;
-  font-weight: 400; 
-  font-size: 11px;
-  color: #dddddd;
-  line-height: 1.2;
-}
-
-.rengokut1_incon speak, .rengokut1_incon .mycode_b {
+  white-space: nowrap;
   color: transparent;
   background: linear-gradient(to bottom, #e96f36, #efca50);
   -webkit-background-clip: text;
   background-clip: text;
-	font-family: 'Amarante';
-  font-size: 12px;
-  font-weight: bold;
-  text-shadow: none !important;
-  line-height: 0.9;
-  filter: drop-shadow(0 10px 10px rgba(0,0,0,0.8));
+  filter: drop-shadow(0 10px 10px #000c);
+  transform: translateX(-50%);
 }
-
-
-
+.rengokut1 incon > b:last-of-type { display: block; bottom: 28px; }
+.rengokut1 incon > b:last-of-type ~ br { display: none; }
 @media (max-width: 1200px) {
-
-  .rengokut1_content, .rengokut1 {
-    filter: none;
-    margin: 0 auto;
+  .rengokut1_content,
+  .rengokut1 {
+    left: 50%;
+    width: 100%;
+    max-width: 450px;
+    margin: 20px 0 10px;
+    transform: translateX(-50%);
   }
-
-  .rengokut1_img {
-    display: none;
-  }  
-  
-  .rengokut1_con::before {
+  .rengokut1_content credit,
+  .rengokut1:after,
+  .rengokut1_img,
+  .rengokut1 art,
+  .rengokut1_con:before,
+  .rengokut1 con:before {
     display: none;
   }
-
-  .rengokut1_incon, .rengokut1_con {
-    padding: 10px;
-  }  
-  
-  .rengokut1_con speech {
-    position: relative;
-    bottom: auto;
-    left: auto;
-    display: block;
-    text-align: center;
+  .rengokut1_bor,
+  .rengokut1 bor,
+  .rengokut1_con,
+  .rengokut1 con,
+  .rengokut1_incon,
+  .rengokut1 incon {
+    min-height: 0;
+    padding: 0;
+    border: none;
+    border-radius: 0;
+    background: none;
+    box-shadow: none;
+  }
+  .rengokut1 incon > t,
+  .rengokut1 incon > t > txt {
+    height: auto;
+    padding: 0;
+    overflow: visible;
     transform: none;
   }
-.rengokut1_content credit {
-  margin: 0 auto;
+  .rengokut1_incon,
+  .rengokut1 incon {
+    font-size: 15px;
+    line-height: 1.2;
+    color: inherit;
+  }
+  .rengokut1_incon speak,
+  .rengokut1_incon .mycode_b,
+  .rengokut1 incon b,
+  .rengokut1 incon .mycode_b {
+    font-size: 15px;
+    font-weight: bold;
+    line-height: 1.2;
+    color: inherit;
+    background: none;
+    filter: none;
+  }
+  .rengokut1_con speech,
+  .rengokut1 incon > b:last-of-type {
+    display: block;
+    position: static;
+    padding: 0;
+    border: none;
+    text-align: center;
+    font-size: 30px;
+    line-height: 1.2;
+    color: inherit;
+    background: none;
+    filter: none;
+    transform: none;
+  }
 }
-
-.rengokut1_incon {
-  min-height:10px;
-}
-
-}
-
