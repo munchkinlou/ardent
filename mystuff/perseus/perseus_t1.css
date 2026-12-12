@@ -2,245 +2,194 @@
 @import url('https://fonts.googleapis.com/css2?family=Eagle+Lake&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Unica+One&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Didact+Gothic&display=swap');
-@font-face {
-  font-family: 'perseus';
-  src: url('VikingNormal-36VL.otf') format('truetype');
-}
-
-/*
-
-  font-family: "Unica One", sans-serif;
-  font-weight: bold;
-
-  font-family: "Amarante", serif;
-  font-weight: 400;
-
-  font-family: "perseus", serif;
-  font-weight: 400;
-
-  font-family: 'Eagle Lake', serif;
-  font-weight: 400;
-
-  font-family: "Didact Gothic", sans-serif;
-  font-weight: 400; 
-
-*/
-
+@font-face { font-family: 'perseus'; src: url('https://munchkinlou.github.io/ardent/mystuff/nereus/VikingNormal-36VL.otf') format('truetype'); }
 .perseust1 {
-	position: relative;
+  position: relative;
   width: 800px;
   margin: 30px auto;
-  position: relative;
-  overflow: visible;
-  padding: 0;
   box-sizing: border-box;
+  font-family: "Didact Gothic", sans-serif;
 }
-
-.perseust1 credit {
-  position:absolute;
-  bottom:25px;
-  right:112px;
-  text-align:right;
-  font-size:10px;
+.perseust1:has(> art):after { content: 'code by andy'; }
+.perseust1 credit,
+.perseust1:has(> art):after {
+  display: block;
+  position: absolute;
+  bottom: 25px;
+  right: 112px;
   margin: 10px 10px 0 auto;
+  text-align: right;
   font-family: "Unica One", sans-serif;
+  font-size: 10px;
   font-weight: bold;
-  transform:rotate(90deg);
+  transform: rotate(90deg);
 }
-
-.perseust1 perseus {
+.perseust1 perseus,
+.perseust1 art {
+  display: block;
   position: absolute;
   top: -53px;
   left: -443px;
+  z-index: 5;
   width: 200%;
   height: 482px;
-  background: url('https://ik.imagekit.io/arl60/Ardent/personal/Perseus/Shuhnn.png')
-    no-repeat center;
-  background-size: contain; 
-  z-index: 5;
+  background: url('https://ik.imagekit.io/arl60/Ardent/personal/Perseus/Shuhnn.png') center / contain no-repeat;
+  filter: drop-shadow(1px 1px 2px #000);
   pointer-events: none;
-  filter: drop-shadow(1px 1px 2px rgb(0, 0, 0));
 }
-
-
-.perseust1 * {
+.perseust1 bor {
   display: block;
   position: relative;
   box-sizing: border-box;
-}
-
-.perseust1 bor {
   width: 480px;
-  background: linear-gradient(to bottom, #070e14, #80c8d5);
+  margin: 0 auto;
   padding: 3px;
-  margin: 0 auto;
-  box-shadow: 0px 5px 10px black;
-  border-radius: 300px 300px 0 0;
   overflow: hidden;
+  border-radius: 300px 300px 0 0;
+  background: linear-gradient(to bottom, #070e14, #80c8d5);
+  box-shadow: 0 5px 10px #000;
 }
-
 .perseust1 con {
-  border-radius: inherit;
-  width: 100%;
-  padding: 30px 20px 20px;
+  display: block;
+  position: relative;
   box-sizing: border-box;
-  pointer-events: none;
+  width: 100%;
   margin: 0 auto;
-}
-
-.perseust1 con::before {
+  padding: 15px;
   border-radius: inherit;
-  content:'';
-  position:absolute;
-  inset:0;
-  width:100%;
-  height:100%;
-  background: url('https://ik.imagekit.io/arl60/Ardent/personal/Backgrounds/ethereal_4k.png');
-  background-size:cover;
-  background-position:center;
-  background-attachment:fixed;
-  box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.9);
-  filter:grayscale(0.3);
+  pointer-events: none;
 }
-
+.perseust1 con:before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: url('https://ik.imagekit.io/arl60/Ardent/personal/Backgrounds/ethereal_4k.png') center / cover fixed;
+  box-shadow: inset 0 0 10px #000000e6;
+  filter: grayscale(.3);
+}
 .perseust1 inbor {
-  background: linear-gradient(to bottom, #0e1721, #a2a0e9);
+  display: block;
+  position: relative;
+  box-sizing: border-box;
   padding: 1px;
   border-radius: inherit;
+  background: linear-gradient(to bottom, #0e1721, #a2a0e9);
 }
-
 .perseust1 incon {
-  padding: 380px 20px 0px;
+  display: block;
+  position: relative;
+  box-sizing: border-box;
   width: 100%;
-  border-radius: inherit;
-  background: linear-gradient(to bottom, rgb(14, 23, 33), #0f1c29);
-  height: auto;
-  box-shadow: inset 0 0 10px rgb(0, 0, 0);
-  text-align: justify;
-  font-family: "Didact Gothic", sans-serif;
-  font-weight: 400;
-  font-size:13px;
-  color: #dddddd;
-  line-height: 1.4;
+  padding: 380px 20px 0;
   overflow: hidden;
+  border-radius: inherit;
+  background: linear-gradient(to bottom, #0e1721, #0f1c29);
+  box-shadow: inset 0 0 10px #000;
+  text-align: justify;
+  font-size: 14px;
+  line-height: 1.2;
+  color: #ddd;
 }
-
-.perseust1 incon:before {
-  position: absolute;
-  content: '';
-  top: 362px;
-  left: 50%;
-  transform: translateX(-50%);
-  width: 70%;
-  height: 50px;
-  
-  background: url('https://ik.imagekit.io/arl60/Ardent/shop/assets/1155601_OR9Z4R1.png')
-    no-repeat center;
-  background-size: contain;
-  
-  pointer-events: none;
-  
-  filter:brightness(4) sepia(10) hue-rotate(160deg)
-        drop-shadow(1px 1px 1px black);
-  opacity: 0.8;
-  z-index: 5;
-}
-
+.perseust1 incon:before,
 .perseust1 incon:after {
-  position: absolute;
   content: '';
-  bottom: 43px;
+  position: absolute;
   left: 50%;
-  transform: translateX(-50%);
-  width: 60%;
-  height: 50px;
-  
-  background: url('https://ik.imagekit.io/arl60/Ardent/shop/assets/1155601_OR9Z4R1.png')
-    no-repeat center;
-  background-size: contain;
-  
-  pointer-events: none;
-  
-  filter:brightness(4) sepia(10) hue-rotate(160deg)
-    drop-shadow(1px 1px 1px black);
-  opacity: 0.8;
   z-index: 5;
+  height: 50px;
+  background: url('https://ik.imagekit.io/arl60/Ardent/shop/assets/1155601_OR9Z4R1.png') center / contain no-repeat;
+  filter:
+    brightness(4) sepia(10) hue-rotate(160deg)
+    drop-shadow(1px 1px 1px #000);
+  opacity: .8;
+  transform: translateX(-50%);
+  pointer-events: none;
 }
-
-
-.perseust1 incon br {
-  display: inline;
-}
-
-.perseust1 incon speak {
-  display: inline;
+.perseust1 incon:before { top: 362px; width: 70%; }
+.perseust1 incon:after { bottom: 43px; width: 60%; }
+.perseust1 incon speak,
+.perseust1 incon b,
+.perseust1 incon .mycode_b {
+  font-family: "Amarante", serif;
+  font-size: 15px;
+  font-weight: bold;
+  line-height: .9;
   color: #a2a0e9;
-	font-family: 'Amarante';
-  font-size: 16px;
-  text-shadow: 0px 0px 2px #000000;
-  line-height: 0.9;
+  text-shadow: 0 0 2px #000;
 }
-
 .perseust1 speech {
   display: inline-block;
+  position: relative;
+  box-sizing: border-box;
   width: 100%;
-  margin: -30px auto -10px;
-  font-size:30px;
-  color: #6171d2;
-  text-shadow: 1px 1px 2px #0a0906;
+  margin: 0 auto -10px;
   text-align: center;
+  font-size: 30px;
   line-height: 1;
 }
-
-.perseust1 speech speak {
-  font-family: 'perseus';
-  font-weight: bold;
+.perseust1 speech speak,
+.perseust1 incon > b:last-of-type {
+  font-family: "perseus", serif;
   font-size: 25px;
 }
-
-
-
+.perseust1 incon > b:last-of-type {
+  display: block;
+  margin: 0;
+  padding: 26px 0 16.5px;
+  text-align: center;
+  line-height: 30px;
+}
+.perseust1 incon > b:last-of-type ~ br { display: none; }
 @media (max-width: 1200px) {
-  
   .perseust1 {
-    max-width: 450px;
-    width: 100%;
-    margin: 0;
     left: 50%;
-    transform:translateX(-50%);
+    width: 100%;
+    max-width: 450px;
+    margin: 20px 0 10px;
+    transform: translateX(-50%);
   }
-  
-  .perseust1 credit {
-  position:relative;
-  inset:0;
-  margin: 10px auto 0;
-  text-align:center;
-  transform:none;
-  }
-  
-  .perseust1 perseus {
+  .perseust1 credit,
+  .perseust1:has(> art):after,
+  .perseust1 perseus,
+  .perseust1 art,
+  .perseust1 con:before,
+  .perseust1 incon:before,
+  .perseust1 incon:after,
+  .perseust1 speech br {
     display: none;
   }
-  
-  .perseust1 bor, .perseust1 con, .perseust1 inbor, .perseust1 incon {
-    border-radius: 0;
-	width:100%;
-  }
-  
-  .perseust1 con {
-    padding: 15px;
-  }
-  
+  .perseust1 bor,
+  .perseust1 con,
+  .perseust1 inbor,
   .perseust1 incon {
-    padding: 0 20px 3px;
+    width: 100%;
+    padding: 0;
+    border-radius: 0;
+    background: none;
+    box-shadow: none;
   }
-  
-  .perseust1 incon:before {
-    display: none;
+  .perseust1 incon {
+    font-size: 15px;
+    line-height: 1.2;
+    color: inherit;
   }
-  
-  .perseust1 speech {
-    margin: 0 auto -13px;
+  .perseust1 incon speak,
+  .perseust1 incon b,
+  .perseust1 incon .mycode_b {
+    font-size: 15px;
+    line-height: 1.2;
+    color: inherit;
+    text-shadow: none;
   }
-  
-  
+  .perseust1 speech,
+  .perseust1 speech speak,
+  .perseust1 incon > b:last-of-type {
+    display: block;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    font-size: 30px;
+    line-height: 1.2;
+  }
+}
