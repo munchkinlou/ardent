@@ -1,0 +1,278 @@
+@import url('https://fonts.googleapis.com/css2?family=Didact+Gothic&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300..700;1,300..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Grenze:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Love+Light&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Unica+One&display=swap');
+@font-face { font-family: 'Kjartan1'; src: url('VikingNormal-36VL.otf') format('truetype'); }
+.kjardettet1 {
+  position: relative;
+  width: 600px;
+  margin: 40px auto 30px;
+  box-sizing: border-box;
+  font-family: "Didact Gothic", sans-serif;
+  filter: drop-shadow(0 0 2px #0d0b14);
+}
+.kjardettet1:after {
+  content: 'code by andy';
+  position: absolute;
+  bottom: 0px;
+  left: 0;
+  width: 100%;
+  text-align: center;
+  font-family: "Unica One", sans-serif;
+  font-size: 11px;
+  font-weight: bold;
+}
+.kjardettet1 bor {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  width: 600px;
+  margin: 0 auto;
+  padding: 2px;
+  background: #3a3350;
+}
+.kjardettet1 con {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  padding: 20px;
+  background: #1c1924;
+}
+.kjardettet1 con:before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: url('https://ik.imagekit.io/arl60/Ardent/shop/sharedmedia/starrynight.jpg?updatedAt=1753495763500') center / cover no-repeat fixed;
+  opacity: .9;
+  filter: hue-rotate(30deg);
+  pointer-events: none;
+}
+.kjardettet1 inbor {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  padding: 2px;
+  background: #a99ee6;
+}
+.kjardettet1 incon {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  padding: 540px 25px 190px;
+  overflow: hidden;
+  background: #1f1b25;
+  box-shadow: inset 0 0 10px #000;
+  text-align: justify;
+  font-size: 15px;
+  line-height: 1.2;
+  color: #ece8f7;
+}
+.kjardettet1 incon:before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 540px;
+  background: url('https://ik.imagekit.io/arl60/Ardent/personal/Kjartan/Andy.png?updatedAt=1788884903967') center top / cover no-repeat;
+  --fade: linear-gradient(to bottom, #000 75%, transparent);
+  mask: var(--fade);
+  -webkit-mask: var(--fade);
+  pointer-events: none;
+}
+.kjardettet1 incon:after {
+  content: '';
+  position: absolute;
+  top: 481px;
+  left: 0;
+  width: 100%;
+  height: 71px;
+  background: #c9b9f0;
+  --di: url('https://ik.imagekit.io/arl60/Ardent/assets/flowerdiv.png?updatedAt=1791248365127') center / contain no-repeat;
+  mask: var(--di);
+  -webkit-mask: var(--di);
+  pointer-events: none;
+}
+.kjardettet1 incon t {
+  display: block;
+  position: relative;
+  z-index: 5;
+  height: 400px;
+  padding: 20px 12px 0 20px;
+  overflow-y: auto;
+  --scrollbar-thumb: #3f374f;
+  --scrollbar-track: transparent;
+  --scrollbar-width: 6px;
+  scrollbar-width: thin;
+  scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
+  &::-webkit-scrollbar {
+    width: var(--scrollbar-width);
+  }
+  &::-webkit-scrollbar-track {
+    background: var(--scrollbar-track);
+  }
+  &::-webkit-scrollbar-thumb {
+    background: var(--scrollbar-thumb);
+    border-radius: 3px;
+  }
+}
+.kjardettet1 incon t > br:nth-of-type(-n+2) {
+  display: none;
+}
+.kjardettet1 incon b,
+.kjardettet1 incon .mycode_b,
+.kjardettet1 incon u,
+.kjardettet1 incon .mycode_u {
+  font-family: "Cormorant", serif;
+  font-size: 19px;
+  font-weight: 600;
+  line-height: .9;
+  text-decoration: none;
+  color: transparent;
+  background: linear-gradient(to bottom, #91c1ff, #a77fff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  filter:
+    drop-shadow(0 0 1px #000c)
+    drop-shadow(0 0 1px #000c);
+}
+.kjardettet1 incon u,
+.kjardettet1 incon .mycode_u {
+  background-image: linear-gradient(to bottom, #ffdc75, #ea9250);
+}
+.kjardettet1 incon s,
+.kjardettet1 incon .mycode_s {
+  font-family: "Grenze", serif;
+  font-size: 21px;
+  line-height: .9;
+  text-decoration: none;
+  color: #76ccee;
+  filter:
+    drop-shadow(0 0 1px #000c)
+    drop-shadow(0 0 1px #000c);
+}
+.kjardettet1 inbor:after {
+  content: '';
+  position: absolute;
+  bottom: 190px;
+  left: 23px;
+  width: 90%;
+  height: 1.1px;
+  background: linear-gradient(to right, transparent, #c9b9f0, #ffc375, transparent);
+  pointer-events: none;
+}
+.kjardettet1 incon > b:last-of-type,
+.kjardettet1 incon > u:last-of-type,
+.kjardettet1 incon > s:last-of-type {
+  display: block;
+  position: absolute;
+  font-family: "Love Light", cursive;
+  font-weight: 400;
+  line-height: 1;
+}
+.kjardettet1 incon > b:last-of-type {
+  bottom: 93px;
+  left: 203px;
+  font-size: 65px;
+  z-index: 10;
+}
+.kjardettet1 incon > u:last-of-type {
+  bottom: 67px;
+  left: 150px;
+  font-family: "Kjartan1", serif;
+  font-size: 40px;
+}
+.kjardettet1 incon > s:last-of-type {
+  bottom: 54px;
+  left: 335px;
+  font-size: 34px;
+}
+.kjardettet1 incon > br { display: none; }
+.kjardettet1 bor,
+.kjardettet1 con,
+.kjardettet1 inbor,
+.kjardettet1 incon {
+  --tmtop: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 -35 100 140' preserveAspectRatio='none'%3E%3Cpath d='M 0 100 H 100 V 18 Q 90 18, 90 0 H 80 C 65 -35, 35 -35, 20 0 H 10 Q 10 18, 0 18 Z' fill='black'/%3E%3C/svg%3E");
+  --tmbot: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 140' preserveAspectRatio='none'%3E%3Cpath d='M 0 0 H 100 V 82 Q 90 82, 90 100 H 80 C 65 135, 35 135, 20 100 H 10 Q 10 82, 0 82 Z' fill='black'/%3E%3C/svg%3E");
+  --tmask:
+    var(--tmtop) top / 100% 250px no-repeat,
+    linear-gradient(#000, #000) 0 200px / 100% calc(100% - 400px) no-repeat,
+    var(--tmbot) bottom / 100% 250px no-repeat;
+  mask: var(--tmask);
+  -webkit-mask: var(--tmask);
+}
+@media (max-width: 1200px) {
+  .kjardettet1 {
+    left: 50%;
+    width: 100%;
+    max-width: 450px;
+    margin: 20px 0 10px;
+    filter: none;
+    transform: translateX(-50%);
+  }
+  .kjardettet1:after,
+  .kjardettet1 con:before,
+  .kjardettet1 incon:before,
+  .kjardettet1 incon:after,
+  .kjardettet1 inbor:after {
+    display: none;
+  }
+  .kjardettet1 bor,
+  .kjardettet1 con,
+  .kjardettet1 inbor {
+    width: 100%;
+    padding: 0;
+    background: none;
+  }
+  .kjardettet1 incon {
+    padding: 0;
+    background: none;
+    box-shadow: none;
+    font-size: inherit;
+    color: inherit;
+  }
+  .kjardettet1 bor,
+  .kjardettet1 con,
+  .kjardettet1 inbor,
+  .kjardettet1 incon {
+    mask: none;
+    -webkit-mask: none;
+  }
+  .kjardettet1 incon t {
+    height: auto;
+    padding: 0;
+    overflow: visible;
+  }
+  .kjardettet1 incon b,
+  .kjardettet1 incon .mycode_b,
+  .kjardettet1 incon u,
+  .kjardettet1 incon .mycode_u,
+  .kjardettet1 incon s,
+  .kjardettet1 incon .mycode_s {
+    font-size: inherit;
+    font-weight: bold;
+    line-height: inherit;
+    color: inherit;
+    background: none;
+    filter: none;
+  }
+  .kjardettet1 incon s,
+  .kjardettet1 incon .mycode_s {
+    font-size: 15px;
+  }
+  .kjardettet1 incon > b:last-of-type,
+  .kjardettet1 incon > u:last-of-type,
+  .kjardettet1 incon > s:last-of-type {
+    position: static;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    font-weight: 400;
+  }
+  .kjardettet1 incon > b:last-of-type,
+  .kjardettet1 incon > u:last-of-type {
+    font-size: 32px;
+  }
+  .kjardettet1 incon > s:last-of-type { font-size: 16px; }
+}
