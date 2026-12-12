@@ -1,185 +1,213 @@
 @import url('https://fonts.googleapis.com/css2?family=Amarante&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Unica+One&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Didact+Gothic&display=swap');
-@font-face {
-  font-family: 'rengoku';
-  src: url('VikingNormal-36VL.otf') format('truetype');
-}
-
-/*
-
-  font-family: "Unica One", sans-serif;
-  font-weight: bold;
-
-  font-family: "Amarante", serif;
-  font-weight: 400;
-
-  font-family: "rengoku", serif;
-  font-weight: 400;
-
-  font-family: "Didact Gothic", sans-serif;
-  font-weight: 400; 
-
-*/
-
-.rengokut2_content, .rengokut2 {
-	position: relative;
+@font-face { font-family: 'rengoku'; src: url('https://munchkinlou.github.io/ardent/mystuff/rengoku/VikingNormal-36VL.otf') format('truetype'); }
+.rengokut2_content,
+.rengokut2 {
+  position: relative;
   width: 800px;
-  margin: 50px auto 40px;
-  position: relative;
-  overflow: visible;
-  padding: 0;
+  margin: 90px auto 40px;
   box-sizing: border-box;
+  font-family: "Didact Gothic", sans-serif;
 }
-
-.rengokut2_content credit, .rengokut2 credit {
-  display:block;
-  text-align:left;
-  font-size:10px;
+.rengokut2:after { content: 'code by andy'; }
+.rengokut2_content credit,
+.rengokut2:after {
+  display: block;
   margin: 3px 0 0;
+  padding-left: 12px;
+  text-align: left;
   font-family: "Unica One", sans-serif;
+  font-size: 10px;
   font-weight: bold;
-  padding-left: 50px;
 }
-
-.rengokut2_img {
+.rengokut2_img,
+.rengokut2 art {
+  display: block;
   position: absolute;
-  bottom: -51px;
-  left: 316px;
-  width: 68%;
-  height: 542px;
-  background: transparent url('https://ik.imagekit.io/arl60/Ardent/personal/Rengoku/RengokuShaded2.png?updatedAt=1758297026977') no-repeat bottom;
-  background-size: contain; 
+  bottom: -72px;
+  left: 336px;
   z-index: 5;
+  width: 87%;
+  height: 668px;
+  background: url('https://ik.imagekit.io/arl60/Ardent/personal/Rengoku/RengokuShaded2.png?updatedAt=1758297026977') bottom / contain no-repeat;
+  filter: drop-shadow(0 0 3px #1a0503);
   pointer-events: none;
-  filter: drop-shadow(0 0 2px rgb(0, 0, 0));
 }
-
-.rengokut2_bor {
+.rengokut2_bor,
+.rengokut2 bor {
+  display: block;
   position: relative;
-  width: 350px;
-  background: linear-gradient(#862c2c, #ff9f24,#904213);
+  box-sizing: border-box;
+  width: 436px;
+  margin: 0 auto 0 0;
   padding: 2px;
-  border-radius: 10px;
-  box-sizing: border-box;
-  margin: 0 auto 0 40px;
-  box-shadow: 0 0 10px black;
-  overflow:hidden;
-}
-
-.rengokut2_con {
-  position: relative;
-  width: 100%;
-  padding: 15px;
-  box-sizing: border-box;
-  border-radius: 10px;
-  pointer-events: none;
-  margin: 0 auto;
   overflow: hidden;
-  background: #190305;
-  box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.5);
+  border-radius: 10px;
+  background: linear-gradient(#862c2c, #ff9f24, #904213);
+  box-shadow: 0 0 3px #1a0503;
 }
-
-.rengokut2_con speech {
-  position: absolute;
-  bottom: 34px;
-  left: 50%;
-  transform: translateX(-50%);
-  padding-right: 10px;
-  font-family: 'rengoku';
-  font-weight: bold;
-  text-shadow: none;
-  font-size: 40px;
+.rengokut2_con,
+.rengokut2 con {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  width: 100%;
+  margin: 0 auto;
+  padding: 15px;
+  overflow: hidden;
+  border-radius: 9px;
+  background: #190305;
+  box-shadow: inset 0 0 10px #00000080;
+}
+.rengokut2 inbor { display: block; }
+.rengokut2_incon,
+.rengokut2 incon {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  min-height: 400px;
+  padding: 10px 20px 80px;
+  overflow: hidden;
+  border: 2px solid #925200;
+  border-radius: 8px;
+  background: linear-gradient(to bottom, #57191e, #310a17, #000);
+  box-shadow: inset 0 0 10px #000;
+  text-align: justify;
+  font-size: 14px;
+  line-height: 1.2;
+  color: #e6dcd6;
+}
+.rengokut2 incon > t {
+  display: block;
+  height: 350px;
+  margin-left: -25px;
+  padding: 0 14px 10px 5px;
+  overflow-y: auto;
+  transform: scaleX(-1);
+  --scrollbar-thumb: #6c2930;
+  --scrollbar-track: transparent;
+  --scrollbar-width: 6px;
+  scrollbar-width: thin;
+  scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
+  &::-webkit-scrollbar {
+    width: var(--scrollbar-width);
+  }
+  &::-webkit-scrollbar-track {
+    background: var(--scrollbar-track);
+  }
+  &::-webkit-scrollbar-thumb {
+    background: var(--scrollbar-thumb);
+    border-radius: 3px;
+  }
+}
+.rengokut2 incon > t > txt { display: block; transform: scaleX(-1); }
+.rengokut2 incon txt > br:first-child { display: none; }
+.rengokut2 incon > br { display: none; }
+.rengokut2_incon speak,
+.rengokut2_incon .mycode_b,
+.rengokut2 incon b,
+.rengokut2 incon .mycode_b {
+  font-family: "Amarante", serif;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: .9;
   color: transparent;
+  background: linear-gradient(to bottom, #e96f36, #efca50);
+  -webkit-background-clip: text;
+  background-clip: text;
+  filter: drop-shadow(0 0 1px #000c);
+}
+.rengokut2_con speech,
+.rengokut2 incon > b:last-of-type {
+  position: absolute;
+  bottom: 24px;
+  left: 50%;
+  z-index: 10;
+  padding: 20px 10px 10px;
   border-top: 1px solid;
   border-image: linear-gradient(to right, transparent, #efca50, transparent) 1;
-  padding: 20px 0 0;
-  background: linear-gradient(to bottom, #e96f36, #efca50);
-  -webkit-background-clip: text;
-  background-clip: text;
+  font-family: "rengoku", serif;
+  font-size: 40px;
+  font-weight: bold;
   line-height: 1;
-  filter: drop-shadow(0 10px 10px rgba(0,0,0,0.8));
-  z-index:10;
-}
-
-.rengokut2_con speech br {
-  display: none;
-}
-
-.rengokut2_con > * {
-  position: relative;
-  z-index: 2;
-}
-
-.rengokut2_incon {
-  position: relative;
-  overflow: hidden;
-  border-radius: 10px;
-  border: 2px solid #925200;
-  padding: 10px 20px 80px;
-  min-height:400px;
-  box-sizing: border-box;
-  background: linear-gradient(to bottom, #57191e, #310a17, black);
-  height: auto;
-  box-shadow: inset 0 0 10px rgb(0, 0, 0);
-  text-align: justify;
-  font-family: "Didact Gothic", sans-serif;
-  font-weight: 400; 
-  font-size: 11px;
-  color: #dddddd;
-  line-height: 1.2;
-}
-
-.rengokut2_incon speak, .rengokut2_incon .mycode_b {
+  white-space: nowrap;
   color: transparent;
   background: linear-gradient(to bottom, #e96f36, #efca50);
   -webkit-background-clip: text;
   background-clip: text;
-	font-family: 'Amarante';
-  font-size: 12px;
-  font-weight: bold;
-  text-shadow: none !important;
-  line-height: 0.9;
-  filter: drop-shadow(0 10px 10px rgba(0,0,0,0.8));
+  filter: drop-shadow(0 10px 10px #000c);
+  transform: translateX(-50%);
 }
-
-
-
+.rengokut2_con speech br { display: none; }
+.rengokut2 incon > b:last-of-type { display: block; bottom: 7px; }
 @media (max-width: 1200px) {
-
-  .rengokut2_content, .rengokut2 {
-    filter: none;
-    margin: 0 auto;
+  .rengokut2_content,
+  .rengokut2 {
+    left: 50%;
+    width: 100%;
+    max-width: 450px;
+    margin: 20px 0 10px;
+    transform: translateX(-50%);
   }
-
-  .rengokut2_img {
-    display: none;
-  }  
-  
-  .rengokut2_con::before {
+  .rengokut2_content credit,
+  .rengokut2:after,
+  .rengokut2_img,
+  .rengokut2 art {
     display: none;
   }
-
-  .rengokut2_incon, .rengokut2_con {
-    padding: 10px;
-  }  
-  
-  .rengokut2_con speech {
-    position: relative;
-    bottom: auto;
-    left: auto;
-    display: block;
-    text-align: center;
+  .rengokut2_bor,
+  .rengokut2 bor,
+  .rengokut2_con,
+  .rengokut2 con,
+  .rengokut2_incon,
+  .rengokut2 incon {
+    width: 100%;
+    min-height: 0;
+    margin: 0;
+    padding: 0;
+    border: none;
+    border-radius: 0;
+    background: none;
+    box-shadow: none;
+  }
+  .rengokut2 incon > t,
+  .rengokut2 incon > t > txt {
+    height: auto;
+    margin: 0;
+    padding: 0;
+    overflow: visible;
     transform: none;
   }
-.rengokut2_content credit, .rengokut2 credit {
-  margin: 0 auto;
-  text-align: center;
-  padding: 0;
-}
-
-.rengokut2_incon {
-  min-height:10px;
-}
-
+  .rengokut2_incon,
+  .rengokut2 incon {
+    font-size: 15px;
+    line-height: 1.2;
+    color: inherit;
+  }
+  .rengokut2_incon speak,
+  .rengokut2_incon .mycode_b,
+  .rengokut2 incon b,
+  .rengokut2 incon .mycode_b {
+    font-size: 15px;
+    font-weight: bold;
+    line-height: 1.2;
+    color: inherit;
+    background: none;
+    filter: none;
+  }
+  .rengokut2_con speech,
+  .rengokut2 incon > b:last-of-type {
+    display: block;
+    position: static;
+    padding: 0;
+    border: none;
+    text-align: center;
+    font-size: 30px;
+    line-height: 1.2;
+    color: inherit;
+    background: none;
+    filter: none;
+    transform: none;
+  }
 }
