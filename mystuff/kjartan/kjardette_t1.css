@@ -139,7 +139,7 @@
   font-size: 19px;
   font-weight: 600;
   line-height: .9;
-  text-decoration: none;
+  text-decoration: none !important;
   color: transparent;
   background: linear-gradient(to bottom, #91c1ff, #a77fff);
   -webkit-background-clip: text;
