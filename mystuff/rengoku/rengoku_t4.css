@@ -1,161 +1,177 @@
 @import url('https://fonts.googleapis.com/css2?family=Amarante&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Eagle+Lake&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Unica+One&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Didact+Gothic&display=swap');
-@font-face {
-  font-family: 'Kjartan1';
-  src: url('VikingNormal-36VL.otf') format('truetype');
-}
-
-/*
-
-  font-family: "Unica One", sans-serif;
-  font-weight: bold;
-
-  font-family: "Amarante", serif;
-  font-weight: 400;
-
-  font-family: "Kjartan1", serif;
-  font-weight: 400;
-
-  font-family: 'Eagle Lake', serif;
-  font-weight: 400;
-
-  font-family: "Didact Gothic", sans-serif;
-  font-weight: 400; 
-
-*/
-
-
+@font-face { font-family: 'rengoku'; src: url('https://munchkinlou.github.io/ardent/mystuff/rengoku/VikingNormal-36VL.otf') format('truetype'); }
+.rengokut4,
 .rengokut4_bor {
-    position:relative;
-  margin: 20px auto 50px;
-  padding: 2px;
+  position: relative;
   width: 700px;
+  margin: 20px auto 50px;
   box-sizing: border-box;
-  box-shadow: 0px 0px 10px black;
-  background: linear-gradient(to bottom, #8ba3cf, #4e6d3d, #000);
+  font-family: "Didact Gothic", sans-serif;
 }
-
-.rengokut4_bor credit {
+.rengokut4:after { content: 'code by andy'; }
+.rengokut4_bor credit,
+.rengokut4:after {
+  display: block;
   position: absolute;
   bottom: -19px;
+  left: 0;
   right: 0;
-  left:0;
-  width: 100%;
-  display:block;
-  text-align:center;
-  font-size: 11px;
-  font-family: "Unica One", sans-serif;
-  font-weight: bold;
   z-index: 10;
+  width: 100%;
+  text-align: center;
+  font-family: "Unica One", sans-serif;
+  font-size: 11px;
+  font-weight: bold;
 }
-
-.rengokut4_con {
+.rengokut4_bor,
+.rengokut4 bor {
+  display: block;
+  padding: 2px;
+  background: linear-gradient(to bottom, #8ba3cf, #4e6d3d, #000);
+  box-shadow: 0 0 10px #000;
+}
+.rengokut4 bor { position: relative; box-sizing: border-box; }
+.rengokut4_con,
+.rengokut4 con {
+  display: block;
   position: relative;
+  box-sizing: border-box;
   z-index: 0;
   width: 100%;
   padding: 880px 20px 20px;
-  box-sizing: border-box;
   overflow: hidden;
-  background: #2A3354 url('https://ik.imagekit.io/arl60/Ardent/personal/Rengoku/comm._nov25.andy.CLIENT.png?updatedAt=1763648713356') no-repeat top;
-  background-size: 110%;
-  background-position: -30px -20px;
-
+  background: #2a3354 url('https://ik.imagekit.io/arl60/Ardent/personal/Rengoku/comm._nov25.andy.CLIENT.png?updatedAt=1763648713356') -30px -20px / 110% no-repeat;
 }
-
-.rengokut4_con::after {
+.rengokut4_con:after,
+.rengokut4 con:after {
   content: '';
-  width:100%;
-  height:100%;
   position: absolute;
-  inset:0;
-  background: linear-gradient(to bottom, transparent 750px, #111114 1000px, #04090B);
-  pointer-events: none;
+  inset: 0;
+  background: linear-gradient(to bottom, transparent 750px, #111114 1000px, #04090b);
   box-shadow: inset 0 0 10px #000000b5;
+  pointer-events: none;
 }
-
-.rengokut4_incon {
+.rengokut4 inbor { display: block; }
+.rengokut4_incon,
+.rengokut4 incon {
+  display: block;
   position: relative;
-  z-index: 6;
-  padding: 50px 20px 0;
-  width: 100%;
   box-sizing: border-box;
-  overflow: visible;
-  background: linear-gradient(to bottom, rgba(0,0,0,0) 15%, #1c1c20);
+  z-index: 6;
+  width: 100%;
+  padding: 50px 20px 0;
   border: 2px solid;
-  border-image: linear-gradient(to bottom,transparent, #CF5C41, #ED9B44) 1;
   border-top: none;
-
-  font-family: "Didact Gothic", sans-serif;
-  font-weight: 400; 
-  font-size: 11px;
-  color: #fff;
+  border-image: linear-gradient(to bottom, transparent, #cf5c41, #ed9b44) 1;
+  background: linear-gradient(to bottom, #0000 15%, #1c1c20);
   text-align: justify;
-  line-height:1.2;
+  font-size: 14px;
+  line-height: 1.2;
+  color: #fff;
 }
-
-
-.rengokut4_incon speak {
-	font-family: 'Amarante';
-  font-size: 12px;
-  line-height:1;
-  filter: drop-shadow(0 0 1px rgba(0,0,0,0.8)) drop-shadow(0 0 1px rgba(0,0,0,0.8));
-}
-
-.rengokut4_incon speak {
+.rengokut4 incon > br:first-child { display: none; }
+.rengokut4_incon speak,
+.rengokut4 incon b,
+.rengokut4 incon .mycode_b {
+  font-family: "Amarante", serif;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1;
   color: transparent;
-  background: linear-gradient(to bottom, #F8CF56, #DA793F);
+  background: linear-gradient(to bottom, #f8cf56, #da793f);
   -webkit-background-clip: text;
   background-clip: text;
+  filter:
+    drop-shadow(0 0 1px #000c)
+    drop-shadow(0 0 1px #000c);
 }
-
-.rengokut4_speech::before, .rengokut4_spch::before {
-  content: '';
-  display: block;
-  height: 1.1px;
-  line-height: normal;
-  margin: 0 auto;
-  width:100%;
-  background: linear-gradient(to right, transparent 10%, #E28966, #FFC046, #E28966, transparent 90%);
-}
-
 .rengokut4_spch {
   margin: 0 auto;
   text-align: center;
-  font-family: 'Amarante';
+  font-family: "Amarante", serif;
   font-size: 16px;
   font-weight: bold;
 }
-
-
-.rengokut4_spch speak {
+.rengokut4_spch:before,
+.rengokut4 incon > b:last-of-type:before {
+  content: '';
+  display: block;
+  width: 100%;
+  height: 1.1px;
+  margin: 0 auto;
+  line-height: normal;
+  background: linear-gradient(to right, transparent 10%, #e28966, #ffc046, #e28966, transparent 90%);
+}
+.rengokut4 incon > b:last-of-type:before { position: absolute; top: 0; left: 0; }
+.rengokut4_spch speak,
+.rengokut4 incon > b:last-of-type {
   display: block;
   margin: 0 auto -20px;
-  font-family: 'Kjartan1';
-  font-size:30px;
+  font-family: "rengoku", serif;
+  font-size: 30px;
+  font-weight: bold;
 }
-
-@media (max-width: 1200px) {
-  .rengokut4_infade,
-  .rengokut4_con::after {
-    display: none;
-    padding: 0;
-  }
-
-  .rengokut4_incon {
-    filter:none;
-    padding:10px;
-    color:black;
-  }
-
-  .rengokut4_con {
-    padding:0;
-    background:none;
-  }
-  
-.rengokut4_bor credit {
+.rengokut4 incon > b:last-of-type {
   position: relative;
-  inset:auto;
+  margin: 0;
+  padding: 20.3px 0 18.4px;
+  text-align: center;
 }
+.rengokut4 incon > b:last-of-type ~ br { display: none; }
+@media (max-width: 1200px) {
+  .rengokut4,
+  .rengokut4_bor {
+    left: 50%;
+    width: 100%;
+    max-width: 450px;
+    margin: 20px 0 10px;
+    transform: translateX(-50%);
+  }
+  .rengokut4_bor credit,
+  .rengokut4:after,
+  .rengokut4_con:after,
+  .rengokut4 con:after,
+  .rengokut4_spch:before,
+  .rengokut4 incon > b:last-of-type:before,
+  .rengokut4_spch br {
+    display: none;
+  }
+  .rengokut4_bor,
+  .rengokut4 bor,
+  .rengokut4_con,
+  .rengokut4 con,
+  .rengokut4_incon,
+  .rengokut4 incon {
+    padding: 0;
+    border: none;
+    background: none;
+    box-shadow: none;
+  }
+  .rengokut4_incon,
+  .rengokut4 incon {
+    font-size: 15px;
+    line-height: 1.2;
+    color: inherit;
+  }
+  .rengokut4_incon speak,
+  .rengokut4 incon b,
+  .rengokut4 incon .mycode_b {
+    font-size: 15px;
+    font-weight: bold;
+    line-height: 1.2;
+    color: inherit;
+    background: none;
+    filter: none;
+  }
+  .rengokut4_spch,
+  .rengokut4_spch speak,
+  .rengokut4 incon > b:last-of-type {
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    font-size: 30px;
+    line-height: 1.2;
+  }
 }
