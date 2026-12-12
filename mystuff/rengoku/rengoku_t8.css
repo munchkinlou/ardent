@@ -1,195 +1,207 @@
-@import url('https://fonts.googleapis.com/css2?family=Amarante&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Unica+One&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Didact+Gothic&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Fleur+De+Leah&display=swap');
-
-/*
-
-  font-family: "Unica One", sans-serif;
-  font-weight: bold;
-
-  font-family: "Amarante", serif;
-  font-weight: 400;
-
-  font-family: "Fleur De Leah", cursive;
-  font-weight: 400;
-
-  font-family: "Didact Gothic", sans-serif;
-  font-weight: 400; 
-
-*/
-
+@import url('https://fonts.googleapis.com/css2?family=Amarante&display=swap');
+@font-face { font-family: "A Charming Font Expanded"; src: url("https://munchkinlou.github.io/ardent/mystuff/deadlock/ACharmingFontExpanded-ZEpB.ttf") format("truetype"); font-display: swap; }
 .rengokut8 {
-	position: relative;
-  width: 700px;
-  margin: 50px auto 30px;
   position: relative;
-  overflow: visible;
-  padding: 0;
+  width: 800px;
+  margin: 150px auto 45px;
   box-sizing: border-box;
+  font-family: "Didact Gothic", sans-serif;
+  filter: drop-shadow(0 0 2px #12050a);
 }
-
-.rengokut8 credit {
-  position:absolute;
-  bottom: -15px;
-  right: -8px;
-  font-size:10px;
-  margin: 10px 10px 0 auto;
+.rengokut8:has(> art):after { content: 'code by andy'; }
+.rengokut8 credit,
+.rengokut8:has(> art):after {
+  display: block;
+  position: absolute;
+  bottom: -20px;
+  right: 150px;
+  z-index: 10;
   font-family: "Unica One", sans-serif;
+  font-size: 11px;
   font-weight: bold;
 }
-.rengokut8 goku {
-  position: relative;
-  float: right;
-  width: 300px;
-  height: 300px;
-  margin: -10px -35px 5px 20px;
-  border-radius: 50%;
-  pointer-events: none;
-  shape-outside: circle(51%) border-box;
-  border: 10px solid black;
-  shape-margin: 10px;
-  filter:drop-shadow(0 0 2px black) drop-shadow(0 0 2px black);
-}
-.rengokut8 goku:before {
+.rengokut8:before {
   content: '';
   position: absolute;
-  inset: 0;
+  top: -140px;
+  left: 240px;
+  z-index: 9;
+  width: 320px;
+  height: 320px;
+  box-sizing: border-box;
+  border: 3px solid transparent;
   border-radius: 50%;
-  background: linear-gradient(to bottom,black,#731212);
-}
-.rengokut8 goku:after{
-  content: '';
-  position: absolute;
-  top:-14px;
-  right:-34px;
-  width:108%;
-  height: 122%;
-  background:url('https://ik.imagekit.io/arl60/Ardent/personal/Rengoku/loo.png?updatedAt=1759801734570');
-  background-size: contain;
-  background-repeat: no-repeat;
-  background-position: center;
-  filter:drop-shadow(0 0 2px black);
+  background:
+    linear-gradient(to bottom, #120405, #731212) padding-box,
+    linear-gradient(to bottom, #f57855, #eee5b3) border-box;
   pointer-events: none;
 }
-
+.rengokut8 goku,
+.rengokut8 > art {
+  display: block;
+  position: absolute;
+  top: -162px;
+  left: 235px;
+  z-index: 10;
+  width: 353px;
+  height: 371px;
+  background: url('https://ik.imagekit.io/arl60/Ardent/personal/Rengoku/loo.png?updatedAt=1759801734570') center / contain no-repeat;
+  pointer-events: none;
+}
 .rengokut8 bor {
   display: block;
   position: relative;
   box-sizing: border-box;
-  width: 100%;
-  margin: 0 auto;
-  border-radius: 0;
-  overflow: hidden;
-  filter: drop-shadow(1px 1px 2px black);
+  width: 500px;
+  margin: auto;
+  padding: 3px;
+  background: linear-gradient(to bottom, #f57855, #eee5b3);
 }
 .rengokut8 con {
   display: block;
   position: relative;
   box-sizing: border-box;
-  border-radius: inherit;
-  width: 100%;
-  padding: 20px;
-  box-sizing: border-box;
+  padding: 12px;
+  background: linear-gradient(to bottom, #5c0808, #000);
+}
+.rengokut8 con:before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: url('https://ik.imagekit.io/arl60/Ardent/personal/Rengoku/fire.png?updatedAt=1755231359185') bottom / 100% no-repeat;
+  filter: drop-shadow(0 0 2px #000);
+  opacity: .1;
   pointer-events: none;
-  margin: 0 auto;
-  background: linear-gradient(to bottom, #181818, #000);
+}
+.rengokut8 inbor {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  padding: 2px;
+  background: linear-gradient(to bottom, #bf6258, transparent);
 }
 .rengokut8 incon {
   display: block;
   position: relative;
   box-sizing: border-box;
-  padding: 0 25px 5px 20px;
-  width: 100%;
-  min-height: 285px;
-  background: none;
-  box-shadow: 2px 2px 5px black;
+  padding: 210px 25px 80px;
+  background: linear-gradient(to bottom, #2d0505, transparent);
+  box-shadow: inset 0 0 10px #000;
   text-align: justify;
-  font-family: "Didact Gothic", sans-serif;
-  font-weight: 400;
-  font-size: 13px;
-  color: #dddddd;
+  font-size: 14px;
   line-height: 1.2;
-  z-index: 10;
-  border: 2px solid;
-  border-image: linear-gradient(to bottom, #591e15, #6a1820) 1;
+  color: #f4e6dd;
 }
 .rengokut8 incon:after {
   content: '';
   position: absolute;
-  inset: 0;
-  z-index: -2;
-  background: linear-gradient(to bottom, rgb(89, 14, 14), #130208);
-  box-shadow: inset 0 0 10px rgb(36, 13, 7);
-  pointer-events: none;
+  bottom: 84px;
+  left: 113px;
+  width: 240px;
+  height: 1.1px;
+  background: linear-gradient(to right, transparent, #ffa735, transparent);
 }
-.rengokut8 incon:before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  background: url('https://ik.imagekit.io/arl60/Ardent/personal/Rengoku/fire.png?updatedAt=1755231359185') bottom / 100% no-repeat;
-  opacity: .1;
-  filter: saturate(1.4) brightness(1.2) drop-shadow(0 0 2px black);
-  pointer-events: none;
+.rengokut8 incon > br:nth-of-type(-n+2),
+.rengokut8 incon > art > br:nth-of-type(-n+2) {
+  display: none;
 }
-.rengokut8 incon b, .rengokut8 .mycode_b {
-  display: inline;
-  color: #ffc94a;
-	font-family: 'Amarante';
-  font-size: 14px;
+.rengokut8 b,
+.rengokut8 .mycode_b {
+  font-family: "Amarante", serif;
+  font-size: 16px;
   font-weight: 400;
-  text-shadow: 0px 0px 2px #000000;
-  line-height: 0.9;
+  color: transparent;
+  background: linear-gradient(to bottom, #edab8a, #e9bf41);
+  -webkit-background-clip: text;
+  background-clip: text;
 }
-.rengokut8 speech,
-.rengokut8 speech br {display: none;}
-
-.ab00.rengokut8 log {
-  width: 80%;
-  margin: 14px auto 0;
-  border-top: 1px solid;
-  border-image: linear-gradient(to right, transparent, #c98c2c, transparent) 1;
+.rengokut8 speech { display: block; }
+.rengokut8 speech br { display: none; }
+.rengokut8 speech b,
+.rengokut8:has(> art) incon > b:last-of-type {
+  display: block;
+  position: absolute;
+  bottom: 10px;
+  left: 0;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px;
+  text-align: center;
+  font-family: "A Charming Font Expanded", serif;
+  font-size: 52px;
+  line-height: 1;
+  filter: drop-shadow(0 0 2px #000);
 }
-
+.rengokut8:has(> art) incon > b:last-of-type ~ br { display: none; }
+.rengokut8 bor {
+  --tmask: radial-gradient(circle 172px at 50% 20px, transparent 99%, #000 100%);
+}
+.rengokut8 con {
+  --tmask: radial-gradient(circle 175px at 50% 17px, transparent 99%, #000 100%);
+}
+.rengokut8 inbor {
+  --tmask: radial-gradient(circle 187px at 50% 5px, transparent 99%, #000 100%);
+}
+.rengokut8 incon {
+  --tmask: radial-gradient(circle 189px at 50% 3px, transparent 99%, #000 100%);
+}
+.rengokut8 bor,
+.rengokut8 con,
+.rengokut8 inbor,
+.rengokut8 incon {
+  mask: var(--tmask);
+  -webkit-mask: var(--tmask);
+}
 @media (max-width: 1200px) {
-  
   .rengokut8 {
+    left: 50%;
     width: 100%;
-    margin: 0;
-  }
-
-  .rengokut8 bor {
     max-width: 450px;
-    width: 100%;
+    margin: 20px 0 10px;
+    filter: none;
+    transform: translateX(-50%);
   }
-  .rengokut8 con {
-    padding: 10px;
-  }
-  
-  .rengokut8 goku {
+  .rengokut8:before,
+  .rengokut8 credit,
+  .rengokut8:has(> art):after,
+  .rengokut8 goku,
+  .rengokut8 > art,
+  .rengokut8 con:before,
+  .rengokut8 incon:after {
     display: none;
   }
-  
+  .rengokut8 bor,
+  .rengokut8 con,
+  .rengokut8 inbor,
   .rengokut8 incon {
-    padding:  5px 15px;
+    width: 100%;
+    padding: 0;
+    background: none;
+    box-shadow: none;
+    mask: none;
+    -webkit-mask: none;
   }
-  
-  .rengokut8 incon > br:first-of-type {
-    display: none;
+  .rengokut8 incon {
+    font-size: 15px;
+    line-height: 1.2;
+    color: inherit;
   }
-  
-  .rengokut8 credit {
-    display: block;
-    position:relative;
-    inset: auto;
-    margin: 5px auto 0;
-    text-align: center;
+  .rengokut8 b,
+  .rengokut8 .mycode_b {
+    font-size: 15px;
+    font-weight: bold;
+    color: inherit;
+    background: none;
   }
-  
-  .rengokut8 speech {
-    margin: 20px auto 10px -5px;
+  .rengokut8 speech b,
+  .rengokut8:has(> art) incon > b:last-of-type {
+    position: static;
+    padding: 0;
+    font-size: 30px;
+    font-weight: 400;
+    line-height: 1.2;
+    filter: none;
   }
-
-
 }
