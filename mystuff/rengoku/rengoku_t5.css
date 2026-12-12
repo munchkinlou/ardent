@@ -33,6 +33,7 @@
   width: 112%;
   height: 775px;
   background: url('https://ik.imagekit.io/arl60/Ardent/personal/Rengoku/Andy_flat.png?updatedAt=1788647331740') center / contain no-repeat;
+  filter: drop-shadow(0 0 5px #00000078);
   pointer-events: none;
 }
 .rengokut5 bor {
@@ -42,14 +43,14 @@
   width: 520px;
   margin: auto;
   padding: 3px;
-  background: linear-gradient(to bottom, #1e0c14, #330b15, #1e0c14);
+  background: linear-gradient(to bottom, #f57855, #eee5b3);
 }
 .rengokut5 con {
   display: block;
   position: relative;
   box-sizing: border-box;
   padding: 18px 16px;
-  background: linear-gradient(to bottom, #2e0a0a, #090101);
+  background: linear-gradient(to bottom, #5c0808, #000);
   box-shadow: inset 0 0 5px #000;
 }
 .rengokut5 sh { display: block; position: relative; }
@@ -58,14 +59,15 @@
   position: relative;
   box-sizing: border-box;
   padding: 2px;
-  background: linear-gradient(to bottom, #f57855, #eee5b3);
+  background: linear-gradient(to bottom, #bf6258, transparent);
 }
 .rengokut5 incon {
   display: block;
   position: relative;
   box-sizing: border-box;
   padding: 95px 30px 500px;
-  background: linear-gradient(to bottom, #180b05, #3a0719);
+  background: linear-gradient(to bottom, #2d0505, transparent);
+  box-shadow: inset 0 0 10px black;
   text-align: justify;
   font-size: 14px;
   line-height: 1.2;
