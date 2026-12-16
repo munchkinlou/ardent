@@ -14,6 +14,7 @@
   --bsize: 5px;
   --shadow1: #000000;
   --shadow2: #000000;
+  --shadow3: #000000ba;
   --font: Garamond, 'EB Garamond', serif;
   --text: #e1e1e1;
   --size: 13px;
@@ -74,7 +75,7 @@
   font-size: var(--size);
   line-height: 1.3;
   color: var(--text);
-  text-shadow: 1px 1px 1px var(--shadow2);
+  text-shadow: 1px 1px 1px var(--shadow3);
 }
 .at2 b,
 .at2 .mycode_b {
