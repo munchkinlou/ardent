@@ -157,7 +157,7 @@
   font-family: "Grenze", serif;
   font-size: 21px;
   line-height: .9;
-  text-decoration: none;
+  text-decoration: none !important;
   color: #76ccee;
   filter:
     drop-shadow(0 0 1px #000c)
