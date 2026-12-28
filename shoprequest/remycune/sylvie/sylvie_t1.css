@@ -1,0 +1,219 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Unica+One&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
+.sylviet1 {
+  position: relative;
+  width: 800px;
+  margin: 70px auto 40px;
+  box-sizing: border-box;
+  font-family: "Nunito", sans-serif;
+}
+.sylviet1:after {
+  content: 'code by andy';
+  position: absolute;
+  bottom: -20px;
+  right: 128px;
+  font-family: "Unica One", sans-serif;
+  font-size: 11px;
+  font-weight: bold;
+}
+.sylviet1 bor {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  width: 600px;
+  margin: 0 auto;
+  padding: 9px;
+  border-radius: 24px;
+  filter: drop-shadow(1px 1px 2px #1e1210);
+}
+.sylviet1 bor:before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  padding: 3px;
+  border-radius: inherit;
+  background: linear-gradient(to bottom, #e7b7a8, #8a5c5c);
+  -webkit-mask: linear-gradient(#000, #000) content-box, linear-gradient(#000, #000);
+  -webkit-mask-composite: xor;
+  mask: linear-gradient(#000, #000) content-box exclude, linear-gradient(#000, #000);
+  pointer-events: none;
+}
+.sylviet1 con {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  padding: 15px;
+  border-radius: 15px;
+  background: #2b1d1b;
+  box-shadow: 0 0 2px #1e1210;
+}
+.sylviet1 con:before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: url('https://images.unsplash.com/photo-1635503295179-23d2204905d2?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D') center / cover fixed;
+  filter: sepia(0.6) saturate(1.05) brightness(.9);
+  pointer-events: none;
+}
+.sylviet1 inbor {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  padding: 2px;
+  border-radius: 6px;
+  background: linear-gradient(to bottom, #f4cbbd, #a8706a);
+}
+.sylviet1 incon {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  min-height: 500px;
+  padding: 30px 30px 90px;
+  border-radius: 4px;
+  background: linear-gradient(to bottom, #4a302ced, #2e1e1cf2);
+  box-shadow: inset 0 0 10px #1e1210;
+  text-align: justify;
+  font-size: 15px;
+  line-height: 1.2;
+  color: #f6e8e2;
+}
+.sylviet1 art {
+  float: right;
+  width: 225px;
+  height: 229px;
+  position: relative;
+  margin: 0 0 10px 20px;
+}
+.sylviet1 art:before {
+  content: '';
+  position: absolute;
+  top: -3px;
+  right: -27px;
+  z-index: 3;
+  width: 269px;
+  height: 229px;
+  background: url('https://ik.imagekit.io/arl60/Ardent/shop/remycune/sylvie/sylvie_dsl01.png') center / contain no-repeat;
+  filter: drop-shadow(0 0 1px #fbe9e1) drop-shadow(0 0 1px #fbe9e1) drop-shadow(0 0 8px #f7b09fcc);
+  transform: scaleX(-1);
+  pointer-events: none;
+}
+.sylviet1 inbor:after {
+  content: '';
+  position: absolute;
+  top: 36px;
+  right: 11px;
+  width: 257px;
+  height: 237px;
+  --heart: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 92' preserveAspectRatio='none'%3E%3Cpath d='M50 88C20 66 2 50 2 28C2 13 14 2 28 2C38 2 46 8 50 16C54 8 62 2 72 2C86 2 98 13 98 28C98 50 80 66 50 88Z'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
+  -webkit-mask: var(--heart);
+  mask: var(--heart);
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 92' preserveAspectRatio='none'%3E%3Cpath d='M50 88C20 66 2 50 2 28C2 13 14 2 28 2C38 2 46 8 50 16C54 8 62 2 72 2C86 2 98 13 98 28C98 50 80 66 50 88Z' fill='none' stroke='%23f4cbbd' stroke-width='3' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E") center / 100% 100% no-repeat,
+    linear-gradient(#f7e1d6b8, #f7e1d6b8), url('https://images.unsplash.com/photo-1635503295179-23d2204905d2?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D') center / cover fixed;
+  filter: sepia(.15) saturate(1.05) brightness(.9);
+  pointer-events: none;
+}
+.sylviet1 incon:after {
+  content: '';
+  position: absolute;
+  bottom: 63px;
+  left: 0;
+  z-index: 5;
+  width: 100%;
+  height: 30px;
+  background: #f2a89a;
+  --di: url('https://ik.imagekit.io/arl60/Ardent/shop/assets/2378399_323869-P9DO7B-875.png') center / contain no-repeat;
+  mask: var(--di);
+  -webkit-mask: var(--di);
+  filter: drop-shadow(1px 1px 1px #000);
+  opacity: .7;
+  pointer-events: none;
+}
+.sylviet1 incon > br:nth-of-type(-n+2) { display: none; }
+.sylviet1 b,
+.sylviet1 .mycode_b {
+  font-family: "Fredoka", sans-serif;
+  font-size: 17px;
+  font-weight: 500;
+  line-height: .9;
+  color: #f7b09f;
+  text-shadow: 0 0 2px #1e1210;
+}
+.sylviet1 incon > b:last-of-type {
+  display: block;
+  position: absolute;
+  bottom: 10px;
+  left: 0;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px;
+  text-align: center;
+  font-family: "Pacifico", cursive;
+  font-size: 36px;
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: 1px;
+  text-shadow: none;
+  color: transparent;
+  background: linear-gradient(to right, #ffd9c9, #f7b09f, #e7b7a8);
+  -webkit-background-clip: text;
+  background-clip: text;
+  filter: drop-shadow(1px 1px 1px #1e1210);
+}
+.sylviet1 incon > b:last-of-type ~ br { display: none; }
+@media (max-width: 1200px) {
+  .sylviet1 {
+    left: 50%;
+    width: 100%;
+    max-width: 450px;
+    margin: 20px 0 10px;
+    transform: translateX(-50%);
+  }
+  .sylviet1:after,
+  .sylviet1 bor:before,
+  .sylviet1 inbor:after,
+  .sylviet1 art,
+  .sylviet1 con:before,
+  .sylviet1 incon:after {
+    display: none;
+  }
+  .sylviet1 bor,
+  .sylviet1 con,
+  .sylviet1 inbor,
+  .sylviet1 incon {
+    width: 100%;
+    padding: 0;
+    border-radius: 0;
+    background: none;
+    box-shadow: none;
+    filter: none;
+  }
+  .sylviet1 incon {
+    min-height: 0;
+    padding: 0;
+    font-size: 15px;
+    line-height: 1.2;
+    color: inherit;
+  }
+  .sylviet1 b,
+  .sylviet1 .mycode_b {
+    font-size: 15px;
+    font-weight: bold;
+    line-height: 1.2;
+    color: inherit;
+    text-shadow: none;
+  }
+  .sylviet1 incon > b:last-of-type {
+    position: static;
+    margin: 10px 0 0;
+    padding: 0;
+    font-size: 30px;
+    font-weight: 400;
+    color: inherit;
+    background: none;
+    filter: none;
+  }
+}
