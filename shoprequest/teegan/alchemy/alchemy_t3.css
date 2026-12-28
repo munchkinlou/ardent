@@ -27,12 +27,12 @@
 
 .alchemyt3 alchemy {
     position: absolute;
-    bottom: -85px;
+    bottom: -71px;
     top: auto;
-    left: 21px;
+    left: -19px;
     right: auto;
-    width: 101%;
-    height: 502px;
+    width: 108%;
+    height: 466px;
     background: transparent url('https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/d4c64f54-d40d-4085-b0fb-50444fde2d42/dkxwn0q-f58349a2-7b18-4e33-b85c-4c6c84133056.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi9kNGM2NGY1NC1kNDBkLTQwODUtYjBmYi01MDQ0NGZkZTJkNDIvZGt4d24wcS1mNTgzNDlhMi03YjE4LTRlMzMtYjg1Yy00YzZjODQxMzMwNTYucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.GPZim7lC3qWS6Zf7VQkvFmF0iKPJXw0pS6YT1XVfX5A') no-repeat bottom;
     background-size: contain;
     z-index: 5;
@@ -49,7 +49,7 @@
 }
 
 .alchemyt3 bor {
-  width: 420px;
+  width: 360px;
   margin: 10px auto 80px;
   display: block;
   position: relative;
@@ -64,15 +64,15 @@
 .alchemyt3 bor t {
   display: block;
   position: absolute;
-  bottom: 262px;
-  left: 53px;
+  bottom: 291px;
+  left: 30px;
   padding-left: 15px;
   padding-right: 5px;
   
   color: white;
   font-family: "Carattere", cursive;
   font-weight: 400;
-  font-size: 50px;
+  font-size: 43px;
   
   z-index: 10;
   text-align: left;
@@ -174,4 +174,28 @@
     background: linear-gradient(to right, #ff1ef1, #a471ff) !important;;
     -webkit-background-clip: text !important;;
     background-clip: text !important;
+}
+@media (max-width: 1200px) {
+  .alchemyt3 {
+    left: 50%;
+    width: calc(100% - 110px);
+    max-width: 360px;
+    transform: translateX(-50%);
+  }
+  .alchemyt3 bor { width: 100%; }
+  .alchemyt3 alchemy {
+    bottom: -19px;
+    left: -23%;
+    width: 144%;
+    height: auto;
+    margin-bottom: -24%;
+    aspect-ratio: 1;
+  }
+  .alchemyt3 bor t {
+    bottom: 0;
+    left: 8.3%;
+    margin-bottom: 81%;
+    font-size: min(43px, 10vw);
+  }
+  .alchemyt3 incon { padding-bottom: 107%; }
 }
