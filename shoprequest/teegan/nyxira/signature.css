@@ -11,7 +11,7 @@
 .nyxirasig art {
   display: block;
   position: absolute;
-  bottom: -65px;
+  bottom: -58px;
   left: -54px;
   z-index: 5;
   width: 434px;
@@ -92,8 +92,8 @@
 .nyxirasig > b {
   display: block;
   position: absolute;
-  bottom: 157px;
-  left: 72px;
+  bottom: 167px;
+  left: 81px;
   z-index: 6;
   width: 288px;
   text-align: center;
@@ -151,9 +151,9 @@
 }
 .nyxirasig warn {
   display: block;
-  margin-top: 6px;
+  margin-top: 7px;
   text-align: right;
-  font-size: 12px;
+  font-size: 14px;
   font-style: italic;
   margin-right: 44px;
 }
