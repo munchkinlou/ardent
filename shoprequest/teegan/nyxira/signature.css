@@ -6,7 +6,7 @@
   margin: 20px auto 30px;
   box-sizing: border-box;
   font-family: "Didact Gothic", sans-serif;
-  filter: drop-shadow(0 0 2px #0f0929);
+  filter: drop-shadow(0 0 1px #0f0929);
 }
 .nyxirasig art {
   display: block;
@@ -208,7 +208,8 @@
     padding: 360px 8px 8px;
   }
   .nyxirasig con:before {
-    background-attachment: scroll;
+    background-size:200%;
+    background-position: top;
   }
   .nyxirasig bor,
   .nyxirasig con {
@@ -234,7 +235,7 @@
     height: 34px;
   }
   .nyxirasig > b {
-    top: 280px;
+    top: 294px;
     bottom: auto;
     left: 0;
     width: 100%;
