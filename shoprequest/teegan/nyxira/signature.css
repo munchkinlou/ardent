@@ -1,0 +1,266 @@
+@import url('https://fonts.googleapis.com/css2?family=Didact+Gothic&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300..700;1,300..700&display=swap');
+.nyxirasig {
+  position: relative;
+  width: 800px;
+  margin: 20px auto 30px;
+  box-sizing: border-box;
+  font-family: "Didact Gothic", sans-serif;
+  filter: drop-shadow(0 0 2px #0f0929);
+}
+.nyxirasig art {
+  display: block;
+  position: absolute;
+  bottom: -65px;
+  left: -54px;
+  z-index: 5;
+  width: 434px;
+  height: 389px;
+  background: url('https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/d4c64f54-d40d-4085-b0fb-50444fde2d42/dmfg9bh-164f3c72-a12b-4dba-871b-569807adf7e9.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi9kNGM2NGY1NC1kNDBkLTQwODUtYjBmYi01MDQ0NGZkZTJkNDIvZG1mZzliaC0xNjRmM2M3Mi1hMTJiLTRkYmEtODcxYi01Njk4MDdhZGY3ZTkucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.0r2wZP6tvmrOCYk04-Wu_rvFNgUek9-PAiFgNXaTOYg') center / contain no-repeat;
+  filter: drop-shadow(0 0 2px #0f0929);
+  animation: nyxglow 20s linear infinite;
+  pointer-events: none;
+}
+@keyframes nyxglow {
+  0%, 100% { filter: drop-shadow(0 0 2px #ff85cd); }
+  20% { filter: drop-shadow(0 0 2px #e7ff3f); }
+  40% { filter: drop-shadow(0 0 2px #42ffde); }
+  60% { filter: drop-shadow(0 0 2px #3d95d7); }
+  80% { filter: drop-shadow(0 0 2px #8223ec); }
+}
+.nyxirasig bor {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  width: 800px;
+  margin: auto;
+  padding: 3px;
+  background: #0f0929;
+}
+.nyxirasig con {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  padding: 8px;
+}
+.nyxirasig con:before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: url('https://images.unsplash.com/photo-1677926405168-fa86268b7295?q=80&w=3464&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D') 
+    0 20% / cover;
+  pointer-events: none;
+}
+.nyxirasig inbor {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  width: 420px;
+  margin-left: auto;
+  padding: 2px;
+  background: linear-gradient(45deg, #8223ec8a, #3d95d7bf, #d1a14d);
+}
+.nyxirasig incon {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  height: 238px;
+  background: #1a103073;
+  box-shadow: inset 0 0 20px #0b154ea3;
+  text-align: center;
+  font-family: "Cormorant", serif;
+  font-size: 15px;
+  line-height: 1.2;
+  color: #fff;
+  text-shadow: 0 0 2px #000;
+}
+.nyxirasig incon:after {
+  content: '';
+  position: absolute;
+  bottom: 93px;
+  left: 57px;
+  width: 300px;
+  height: 40px;
+  background: linear-gradient(to right, #d2a34e, #ffd964, #d1a24c);
+  --di: url('https://ik.imagekit.io/arl60/Ardent/shop/assets/div1.png?updatedAt=1790012744353') center / contain no-repeat;
+  mask: var(--di);
+  -webkit-mask: var(--di);
+  filter: drop-shadow(0 0 1px #000);
+  pointer-events: none;
+}
+.nyxirasig incon > br { display: none; }
+.nyxirasig > b {
+  display: block;
+  position: absolute;
+  bottom: 157px;
+  left: 72px;
+  z-index: 6;
+  width: 288px;
+  text-align: center;
+}
+.nyxirasig incon > b {
+  display: block;
+  position: absolute;
+  bottom: 134px;
+  left: 19px;
+  width: 364px;
+}
+.nyxirasig b,
+.nyxirasig .mycode_b {
+  padding: 0 4px;
+  font-family: "Cormorant", serif;
+  font-size: 20px;
+  font-style: italic;
+  font-weight: 600;
+  line-height: 1.15;
+  text-shadow: none;
+  color: transparent;
+  background: linear-gradient(to right, #ff85cd, #e7ff3f, #42ffde);
+  -webkit-background-clip: text;
+  background-clip: text;
+  filter: drop-shadow(0 0 1px #000) drop-shadow(0 0 1px #000);
+}
+.nyxirasig em {
+  display: block;
+  position: absolute;
+  bottom: 16px;
+  left: 25px;
+  width: 364px;
+  margin: 0;
+  padding: 8px 0;
+  border-top: 1px solid;
+  border-bottom: 1px solid;
+  border-image: linear-gradient(to right, transparent, #ffe58e, transparent) 1;
+  font-family: "Didact Gothic", sans-serif;
+  font-size: 10px;
+  font-style: normal;
+  line-height: 1.4;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #fff;
+}
+.nyxirasig em:before {
+  content: '✦';
+  position: absolute;
+  top: -21px;
+  left: 0;
+  width: 100%;
+  font-size: 12px;
+  line-height: 1;
+  color: #ffe58e;
+}
+.nyxirasig warn {
+  display: block;
+  margin-top: 6px;
+  text-align: right;
+  font-size: 12px;
+  font-style: italic;
+  margin-right: 44px;
+}
+.nyxirasig {
+  --tmtop: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 40' preserveAspectRatio='none'%3E%3Cpath d='M 0 40 V 22 A 22 22 0 0 0 22 0 H 778 A 22 22 0 0 0 800 22 V 40 Z' fill='black'/%3E%3C/svg%3E");
+  --tmbot: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 40' preserveAspectRatio='none'%3E%3Cpath d='M 0 0 H 800 V 18 A 22 22 0 0 0 778 40 H 22 A 22 22 0 0 0 0 18 Z' fill='black'/%3E%3C/svg%3E");
+}
+.nyxirasig {
+  --intop: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 40' preserveAspectRatio='none'%3E%3Cpath d='M 0 40 V 18 A 18 18 0 0 0 18 0 H 402 A 18 18 0 0 0 420 18 V 40 Z' fill='black'/%3E%3C/svg%3E");
+  --inbot: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 40' preserveAspectRatio='none'%3E%3Cpath d='M 0 0 H 420 V 22 A 18 18 0 0 0 402 40 H 18 A 18 18 0 0 0 0 22 Z' fill='black'/%3E%3C/svg%3E");
+}
+.nyxirasig bor,
+.nyxirasig con {
+  --tmask:
+    var(--tmtop) top / 100% 40px no-repeat,
+    linear-gradient(#000, #000) 0 39px / 100% calc(100% - 78px) no-repeat,
+    var(--tmbot) bottom / 100% 40px no-repeat;
+}
+.nyxirasig inbor,
+.nyxirasig incon {
+  --tmask:
+    var(--intop) top / 100% 40px no-repeat,
+    linear-gradient(#000, #000) 0 39px / 100% calc(100% - 78px) no-repeat,
+    var(--inbot) bottom / 100% 40px no-repeat;
+}
+.nyxirasig bor,
+.nyxirasig con,
+.nyxirasig inbor,
+.nyxirasig incon {
+  mask: var(--tmask);
+  -webkit-mask: var(--tmask);
+}
+@media (max-width: 850px) {
+  .nyxirasig {
+    left: 50%;
+    width: 100%;
+    max-width: 450px;
+    margin: 20px 0 10px;
+    transform: translateX(-50%);
+  }
+  .nyxirasig art {
+    top: 14px;
+    bottom: auto;
+    left: 14px;
+    width: calc(100% - 28px);
+    height: 260px;
+  }
+  .nyxirasig bor {
+    width: 100%;
+  }
+  .nyxirasig con {
+    padding: 360px 8px 8px;
+  }
+  .nyxirasig con:before {
+    background-attachment: scroll;
+    background-size: 200%;
+    background-position: top;
+  }
+  .nyxirasig bor,
+  .nyxirasig con {
+    --tmask:
+      var(--intop) top / 100% 40px no-repeat,
+      linear-gradient(#000, #000) 0 39px / 100% calc(100% - 78px) no-repeat,
+      var(--inbot) bottom / 100% 40px no-repeat;
+  }
+  .nyxirasig inbor {
+    width: 100%;
+  }
+  .nyxirasig incon {
+    display: flex;
+    flex-direction: column;
+    height: auto;
+    padding: 46px 20px 20px;
+  }
+  .nyxirasig incon:after {
+    top: 6px;
+    bottom: auto;
+    left: 0;
+    width: 100%;
+    height: 34px;
+  }
+  .nyxirasig > b {
+    top: 280px;
+    bottom: auto;
+    left: 0;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 0 20px;
+  }
+  .nyxirasig incon > b {
+    position: static;
+    width: auto;
+  }
+  .nyxirasig b,
+  .nyxirasig .mycode_b {
+    font-size: 17px;
+  }
+  .nyxirasig em {
+    position: static;
+    order: 2;
+    width: auto;
+    margin: 30px 0 0;
+    letter-spacing: 1px;
+  }
+  .nyxirasig warn {
+    margin: 6px 0 0;
+    text-align: center;
+    font-size: 12px;
+  }
+}
