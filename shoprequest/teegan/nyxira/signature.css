@@ -2,7 +2,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300..700;1,300..700&display=swap');
 .nyxirasig {
   position: relative;
-  width: 800px;
+  width: 700px;
   margin: 20px auto 30px;
   box-sizing: border-box;
   font-family: "Didact Gothic", sans-serif;
@@ -11,11 +11,11 @@
 .nyxirasig art {
   display: block;
   position: absolute;
-  bottom: -58px;
-  left: -54px;
+  bottom: -49px;
+  left: -46px;
   z-index: 5;
-  width: 434px;
-  height: 389px;
+  width: 431px;
+  height: 367px;
   background: url('https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/d4c64f54-d40d-4085-b0fb-50444fde2d42/dmfg9bh-164f3c72-a12b-4dba-871b-569807adf7e9.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi9kNGM2NGY1NC1kNDBkLTQwODUtYjBmYi01MDQ0NGZkZTJkNDIvZG1mZzliaC0xNjRmM2M3Mi1hMTJiLTRkYmEtODcxYi01Njk4MDdhZGY3ZTkucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.0r2wZP6tvmrOCYk04-Wu_rvFNgUek9-PAiFgNXaTOYg') center / contain no-repeat;
   filter: drop-shadow(0 0 2px #0f0929);
   animation: nyxglow 20s linear infinite;
@@ -32,7 +32,7 @@
   display: block;
   position: relative;
   box-sizing: border-box;
-  width: 800px;
+  width: 750px;
   margin: auto;
   padding: 3px;
   background: #0f0929;
@@ -47,7 +47,7 @@
   content: '';
   position: absolute;
   inset: 0;
-  background: url('https://images.unsplash.com/photo-1677926405168-fa86268b7295?q=80&w=3464&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D') 
+  background: url('https://images.unsplash.com/photo-1677926405168-fa86268b7295?q=80&w=3464&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D')
     0 20% / cover;
   pointer-events: none;
 }
@@ -55,7 +55,7 @@
   display: block;
   position: relative;
   box-sizing: border-box;
-  width: 420px;
+  width: 380px;
   margin-left: auto;
   padding: 2px;
   background: linear-gradient(45deg, #8223ec8a, #3d95d7bf, #d1a14d);
@@ -78,7 +78,7 @@
   content: '';
   position: absolute;
   bottom: 93px;
-  left: 57px;
+  left: 38px;
   width: 300px;
   height: 40px;
   background: linear-gradient(to right, #d2a34e, #ffd964, #d1a24c);
@@ -92,24 +92,24 @@
 .nyxirasig > b {
   display: block;
   position: absolute;
-  bottom: 167px;
-  left: 81px;
+  bottom: 174px;
+  left: 71px;
   z-index: 6;
-  width: 288px;
+  width: 285px;
   text-align: center;
 }
 .nyxirasig incon > b {
   display: block;
   position: absolute;
-  bottom: 134px;
-  left: 19px;
-  width: 364px;
+  bottom: 143px;
+  left: 18px;
+  width: 340px;
 }
 .nyxirasig b,
 .nyxirasig .mycode_b {
   padding: 0 4px;
   font-family: "Cormorant", serif;
-  font-size: 20px;
+  font-size: 19px;
   font-style: italic;
   font-weight: 600;
   line-height: 1.15;
@@ -124,8 +124,8 @@
   display: block;
   position: absolute;
   bottom: 16px;
-  left: 25px;
-  width: 364px;
+  left: 18px;
+  width: 340px;
   margin: 0;
   padding: 8px 0;
   border-top: 1px solid;
@@ -151,19 +151,19 @@
 }
 .nyxirasig warn {
   display: block;
-  margin-top: 7px;
+  margin-top: 11px;
   text-align: right;
-  font-size: 14px;
+  font-size: 12px;
   font-style: italic;
-  margin-right: 44px;
+  margin-right: -22px;
 }
 .nyxirasig {
-  --tmtop: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 40' preserveAspectRatio='none'%3E%3Cpath d='M 0 40 V 22 A 22 22 0 0 0 22 0 H 778 A 22 22 0 0 0 800 22 V 40 Z' fill='black'/%3E%3C/svg%3E");
-  --tmbot: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 40' preserveAspectRatio='none'%3E%3Cpath d='M 0 0 H 800 V 18 A 22 22 0 0 0 778 40 H 22 A 22 22 0 0 0 0 18 Z' fill='black'/%3E%3C/svg%3E");
+  --tmtop: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 40' preserveAspectRatio='none'%3E%3Cpath d='M 0 40 V 22 A 22 22 0 0 0 22 0 H 678 A 22 22 0 0 0 700 22 V 40 Z' fill='black'/%3E%3C/svg%3E");
+  --tmbot: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 40' preserveAspectRatio='none'%3E%3Cpath d='M 0 0 H 700 V 18 A 22 22 0 0 0 678 40 H 22 A 22 22 0 0 0 0 18 Z' fill='black'/%3E%3C/svg%3E");
 }
 .nyxirasig {
-  --intop: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 40' preserveAspectRatio='none'%3E%3Cpath d='M 0 40 V 18 A 18 18 0 0 0 18 0 H 402 A 18 18 0 0 0 420 18 V 40 Z' fill='black'/%3E%3C/svg%3E");
-  --inbot: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 40' preserveAspectRatio='none'%3E%3Cpath d='M 0 0 H 420 V 22 A 18 18 0 0 0 402 40 H 18 A 18 18 0 0 0 0 22 Z' fill='black'/%3E%3C/svg%3E");
+  --intop: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 380 40' preserveAspectRatio='none'%3E%3Cpath d='M 0 40 V 18 A 18 18 0 0 0 18 0 H 362 A 18 18 0 0 0 380 18 V 40 Z' fill='black'/%3E%3C/svg%3E");
+  --inbot: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 380 40' preserveAspectRatio='none'%3E%3Cpath d='M 0 0 H 380 V 22 A 18 18 0 0 0 362 40 H 18 A 18 18 0 0 0 0 22 Z' fill='black'/%3E%3C/svg%3E");
 }
 .nyxirasig bor,
 .nyxirasig con {
@@ -186,7 +186,7 @@
   mask: var(--tmask);
   -webkit-mask: var(--tmask);
 }
-@media (max-width: 850px) {
+@media (max-width: 1100px) {
   .nyxirasig {
     left: 50%;
     width: 100%;
@@ -209,8 +209,6 @@
   }
   .nyxirasig con:before {
     background-attachment: scroll;
-    background-size: 200%;
-    background-position: top;
   }
   .nyxirasig bor,
   .nyxirasig con {
