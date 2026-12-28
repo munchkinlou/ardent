@@ -29,10 +29,10 @@
     position: absolute;
     bottom: -66px;
     top: auto;
-    left: 35px;
+    left: 8px;
     right: auto;
-    width: 101%;
-    height: 449px;
+    width: 108%;
+    height: 476px;
     background: transparent url('https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/d4c64f54-d40d-4085-b0fb-50444fde2d42/dlfcori-ca936152-927a-449c-beb3-70f62006cf35.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi9kNGM2NGY1NC1kNDBkLTQwODUtYjBmYi01MDQ0NGZkZTJkNDIvZGxmY29yaS1jYTkzNjE1Mi05MjdhLTQ0OWMtYmViMy03MGY2MjAwNmNmMzUucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.SESsgglqokgw6FVgZA3D7eyZBTql_sxdnITzV_Zem5w') no-repeat bottom;
     background-size: contain;
     z-index: 5;
@@ -49,7 +49,7 @@
 }
 
 .alchemyt2 bor {
-  width: 420px;
+  width: 360px;
   margin: 0 auto 80px;
   display: block;
   position: relative;
@@ -64,15 +64,15 @@
 .alchemyt2 bor t {
   display: block;
   position: absolute;
-  bottom: 191px;
-  left: 44px;
+  bottom: 220px;
+  left: 21px;
   padding-left: 15px;
   padding-right: 5px;
   
   color: white;
   font-family: "Carattere", cursive;
   font-weight: 400;
-  font-size: 43px;
+  font-size: 37px;
   
   z-index: 10;
   text-align: left;
@@ -176,4 +176,28 @@
     background: linear-gradient(to left, #fc5ae3, #efef7e, #7de77d) !important;;
     -webkit-background-clip: text !important;;
     background-clip: text !important;
+}
+@media (max-width: 1200px) {
+  .alchemyt2 {
+    left: 50%;
+    width: calc(100% - 110px);
+    max-width: 360px;
+    transform: translateX(-50%);
+  }
+  .alchemyt2 bor { width: 100%; }
+  .alchemyt2 alchemy {
+    bottom: 0;
+    left: -4%;
+    width: 125%;
+    height: auto;
+    margin-bottom: -18%;
+    aspect-ratio: 1;
+  }
+  .alchemyt2 bor t {
+    bottom: 0;
+    left: 6%;
+    margin-bottom: 63%;
+    font-size: min(37px, 10vw);
+  }
+  .alchemyt2 incon { padding-bottom: 97%; }
 }
