@@ -102,7 +102,7 @@ a {color: #ffca67 !important;}
   color: white;
   text-align: center;
   box-shadow: 0 0 10px black;
-  padding: 15px 0 30px;
+  padding: 15px 30px 25px;
 }
 .blocky::before {
   content: '';
@@ -531,7 +531,7 @@ info[misc] h2, info[pers] h2:first-of-type:before{
 .profile-master a:before {
   --img: url('https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/d4c64f54-d40d-4085-b0fb-50444fde2d42/dmffbcc-201853f0-55ac-448d-af33-c91b19004c69.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi9kNGM2NGY1NC1kNDBkLTQwODUtYjBmYi01MDQ0NGZkZTJkNDIvZG1mZmJjYy0yMDE4NTNmMC01NWFjLTQ0OGQtYWYzMy1jOTFiMTkwMDRjNjkucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.GGiky-6f4s92WHLUVR4H-8jhOI8Kerw0NQ6QJU2DpB8');
   top: -60px;
-  right: -30px;
+  right: -66px;
   width: 156px;
   height: 136px;
 }
@@ -541,6 +541,24 @@ info[misc] h2, info[pers] h2:first-of-type:before{
   h1 {display: none;}
   info[misc] box[wrap]{
     flex-direction: column;
+  }
+  info h2 {padding: 0 10px;}
+  info[pers] h2:first-of-type:before {
+    color: #e8c46a;
+    -webkit-text-fill-color: #e8c46a;
+    background: none;
+  }
+  gal {
+    width: 100%;
+    aspect-ratio: auto;
+    padding: 50px 15px 40px;
+    box-sizing: border-box;
+  }
+  gal img[cur],
+  gal:not(:has(img[cur])) img:first-of-type {
+    display: block;
+    width: 100%;
+    height: auto;
   }
 }
 
