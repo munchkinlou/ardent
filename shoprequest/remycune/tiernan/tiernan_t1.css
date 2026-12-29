@@ -1,0 +1,218 @@
+@import url('https://fonts.googleapis.com/css2?family=IM+Fell+English&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Unica+One&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lora:wght@400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Parisienne&display=swap');
+.tiernant1 {
+  position: relative;
+  width: 800px;
+  margin: 70px auto 40px;
+  box-sizing: border-box;
+  font-family: "Lora", serif;
+}
+.tiernant1:after {
+  content: 'code by andy';
+  position: absolute;
+  bottom: -20px;
+  right: 128px;
+  font-family: "Unica One", sans-serif;
+  font-size: 11px;
+  font-weight: bold;
+}
+.tiernant1 bor {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  width: 600px;
+  margin: 0 auto;
+  padding: 9px;
+  border-radius: 24px;
+  filter: drop-shadow(1px 1px 2px #140808);
+}
+.tiernant1 bor:before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  padding: 3px;
+  border-radius: inherit;
+  background: linear-gradient(to bottom, #e2c27a, #5c1a1a);
+  -webkit-mask: linear-gradient(#000, #000) content-box, linear-gradient(#000, #000);
+  -webkit-mask-composite: xor;
+  mask: linear-gradient(#000, #000) content-box exclude, linear-gradient(#000, #000);
+  pointer-events: none;
+}
+.tiernant1 con {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  padding: 15px;
+  border-radius: 15px;
+  background: #2a1212;
+  box-shadow: 0 0 2px #140808;
+}
+.tiernant1 con:before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: url('https://images.unsplash.com/photo-1536302829663-a460b9ec95b9?q=80&w=2950&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D') right / cover fixed;
+  filter: sepia(.15) saturate(1.05) brightness(.9);
+  pointer-events: none;
+}
+.tiernant1 inbor {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  padding: 2px;
+  border-radius: 6px;
+  background: linear-gradient(to bottom, #ecd498, #8a5a2a);
+}
+.tiernant1 incon {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  min-height: 500px;
+  padding: 30px 30px 90px;
+  border-radius: 4px;
+  background: linear-gradient(to bottom, #3d1616ed, #241010f2);
+  box-shadow: inset 0 0 10px #140808;
+  text-align: justify;
+  font-size: 15px;
+  line-height: 1.2;
+  color: #f3ece8;
+}
+.tiernant1 art {
+  float: right;
+  width: 225px;
+  height: 262px;
+  position: relative;
+  margin: 0 0 10px 20px;
+}
+.tiernant1 art:before {
+  content: '';
+  position: absolute;
+  top: -3px;
+  right: -34px;
+  z-index: 3;
+  width: 266px;
+  height: 271px;
+  background: url('https://ik.imagekit.io/arl60/Ardent/shop/remycune/Tiernan/TiernanCheeb1.png') center / contain no-repeat;
+  filter: drop-shadow(0 0 1px #fbefee) drop-shadow(0 0 1px #fbefee) drop-shadow(0 0 8px #e2c27a99);
+  transform: scaleX(-1);
+  pointer-events: none;
+}
+.tiernant1 inbor:after {
+  content: '';
+  position: absolute;
+  top: 24px;
+  right: 30px;
+  width: 210px;
+  height: 260px;
+  box-sizing: border-box;
+  border: 3px solid #e2c27a;
+  border-radius: 50%;
+  background: radial-gradient(circle at 50% 40%, #d9b26ab3, #6e2a1ae0 75%), url('https://images.unsplash.com/photo-1536302829663-a460b9ec95b9?q=80&w=2950&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D') center / cover fixed;
+  box-shadow: 0 0 0 4px #2a1212, 0 0 0 6px #b8862f, 0 0 12px 6px #140808;
+  pointer-events: none;
+}
+.tiernant1 incon:after {
+  content: '';
+  position: absolute;
+  bottom: 63px;
+  left: 0;
+  z-index: 5;
+  width: 100%;
+  height: 30px;
+  background: #e2c27a;
+  --di: url('https://ik.imagekit.io/arl60/Ardent/shop/assets/2.png?updatedAt=1761259622322') center / contain no-repeat;
+  mask: var(--di);
+  -webkit-mask: var(--di);
+  filter: drop-shadow(1px 1px 1px #000);
+  opacity: .7;
+  pointer-events: none;
+}
+.tiernant1 incon > br:nth-of-type(-n+2) { display: none; }
+.tiernant1 b,
+.tiernant1 .mycode_b {
+  font-family: "IM Fell English", serif;
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 1;
+  color: #e6c27a;
+  text-shadow: 0 0 2px #140808;
+}
+.tiernant1 incon > b:last-of-type {
+  display: block;
+  position: absolute;
+  bottom: 10px;
+  left: 0;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px;
+  text-align: center;
+  font-family: "Parisienne", cursive;
+  font-size: 42px;
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: 0;
+  text-shadow: none;
+  color: transparent;
+  background: linear-gradient(to right, #f6e3a8, #e2c27a, #b8862f);
+  -webkit-background-clip: text;
+  background-clip: text;
+  filter: drop-shadow(1px 1px 1px #140808);
+}
+.tiernant1 incon > b:last-of-type ~ br { display: none; }
+@media (max-width: 1200px) {
+  .tiernant1 {
+    left: 50%;
+    width: 100%;
+    max-width: 450px;
+    margin: 20px 0 10px;
+    transform: translateX(-50%);
+  }
+  .tiernant1:after,
+  .tiernant1 bor:before,
+  .tiernant1 inbor:after,
+  .tiernant1 art,
+  .tiernant1 con:before,
+  .tiernant1 incon:after {
+    display: none;
+  }
+  .tiernant1 bor,
+  .tiernant1 con,
+  .tiernant1 inbor,
+  .tiernant1 incon {
+    width: 100%;
+    padding: 0;
+    border-radius: 0;
+    background: none;
+    box-shadow: none;
+    filter: none;
+  }
+  .tiernant1 incon {
+    min-height: 0;
+    padding: 0;
+    font-size: 15px;
+    line-height: 1.2;
+    color: inherit;
+  }
+  .tiernant1 b,
+  .tiernant1 .mycode_b {
+    font-size: 15px;
+    font-weight: bold;
+    line-height: 1.2;
+    color: inherit;
+    text-shadow: none;
+  }
+  .tiernant1 incon > b:last-of-type {
+    position: static;
+    margin: 10px 0 0;
+    padding: 0;
+    font-size: 30px;
+    font-weight: 400;
+    color: inherit;
+    background: none;
+    filter: none;
+  }
+}
