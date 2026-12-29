@@ -70,7 +70,7 @@
   display: block;
   position: relative;
   box-sizing: border-box;
-  min-height: 500px;
+  min-height: 400px;
   padding: 30px 30px 90px;
   border-radius: 4px;
   background: linear-gradient(to bottom, #3d1616ed, #241010f2);
