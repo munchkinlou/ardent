@@ -1,0 +1,166 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Corinthia:wght@700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Unica+One&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Didact+Gothic&display=swap');
+.kalypsot1 {
+  position: relative;
+  width: 700px;
+  margin: 20px auto 50px;
+  box-sizing: border-box;
+  font-family: "Didact Gothic", sans-serif;
+}
+.kalypsot1:after {
+  content: 'code by andy';
+  display: block;
+  position: absolute;
+  bottom: -20px;
+  left: 0;
+  right: 0;
+  z-index: 10;
+  width: 100%;
+  text-align: center;
+  font-family: "Unica One", sans-serif;
+  font-size: 11px;
+  font-weight: bold;
+}
+.kalypsot1 bor {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  padding: 9px;
+  filter: drop-shadow(1px 1px 2px #1c1f33);
+}
+.kalypsot1 bor:before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  padding: 2px;
+  background: linear-gradient(to bottom, #ffffff, #c9d6ee 35%, #a0a7ba 70%, #6f7896);
+  -webkit-mask: linear-gradient(#000, #000) content-box, linear-gradient(#000, #000);
+  -webkit-mask-composite: xor;
+  mask: linear-gradient(#000, #000) content-box exclude, linear-gradient(#000, #000);
+  pointer-events: none;
+}
+.kalypsot1 con {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  z-index: 0;
+  padding: 740px 20px 20px;
+  overflow: hidden;
+  background: #353a55 url('https://ik.imagekit.io/arl60/Ardent/shop/remycune/kalypso/ForRemi1.png') top / 100% no-repeat;
+  box-shadow: inset 0 0 20px #e6f3ffcc, 0 0 2px #000;
+}
+.kalypsot1 con:after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background:
+    radial-gradient(ellipse 120px 80px at 93% 745px, #a0a7ba 55%, transparent),
+    radial-gradient(ellipse 190px 26px at 50% 772px, #a0a7ba 60%, transparent),
+    linear-gradient(to bottom, transparent 720px, #a0a7ba 790px, #7a829c 900px, #4f5675 1050px, #353a55);
+  box-shadow: inset 0 0 20px #c9d6ee;
+  pointer-events: none;
+}
+.kalypsot1 inbor { display: block; }
+.kalypsot1 incon {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  z-index: 6;
+  padding: 50px 20px 0;
+  background: linear-gradient(to bottom, #0000 15%, #4a527a80);
+  border: 2px solid;
+  border-top: none;
+  border-image: linear-gradient(to bottom, transparent, #ffffff, #c9d6ee) 1;
+  text-align: justify;
+  font-size: 11px;
+  line-height: 1.2;
+  color: #fff;
+}
+.kalypsot1 incon > br:first-child { display: none; }
+.kalypsot1 incon b,
+.kalypsot1 incon .mycode_b {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1;
+  color: transparent;
+  background: linear-gradient(to bottom, #ffe1e4, #f0a6a6);
+  -webkit-background-clip: text;
+  background-clip: text;
+  filter: drop-shadow(0 0 1px #000c) drop-shadow(0 0 1px #000c);
+}
+.kalypsot1 incon > b:last-of-type {
+  display: block;
+  position: relative;
+  margin: 0;
+  padding: 22px 0 14px;
+  line-height: 48px;
+  text-align: center;
+  font-family: "Corinthia", cursive;
+  font-size: 62px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  background: linear-gradient(to bottom, #ffe1e4, #f0a6a6);
+  -webkit-background-clip: text;
+  background-clip: text;
+}
+.kalypsot1 incon:after {
+  content: '';
+  display: block;
+  position: absolute;
+  bottom: 75px;
+  z-index: 2;
+  left: 0;
+  width: 100%;
+  height: 16px;
+  background: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 16'><defs><linearGradient id='l'><stop offset='0' stop-color='%23f0a6a6' stop-opacity='0'/><stop offset='1' stop-color='%23ffe1e4'/></linearGradient><linearGradient id='r'><stop offset='0' stop-color='%23ffe1e4'/><stop offset='1' stop-color='%23f0a6a6' stop-opacity='0'/></linearGradient></defs><rect x='10' y='7.5' width='172' height='1' fill='url(%23l)'/><rect x='218' y='7.5' width='172' height='1' fill='url(%23r)'/><circle cx='186' cy='8' r='1.3' fill='%23ffe1e4'/><circle cx='214' cy='8' r='1.3' fill='%23ffe1e4'/><path d='M200 0Q201.4 6.6 208 8Q201.4 9.4 200 16Q198.6 9.4 192 8Q198.6 6.6 200 0Z' fill='%23ffe1e4'/></svg>") center / auto 100% no-repeat;
+}
+.kalypsot1 incon > b:last-of-type ~ br { display: none; }
+@media (max-width: 1200px) {
+  .kalypsot1 {
+    left: 50%;
+    width: 100%;
+    max-width: 450px;
+    margin: 20px auto 10px;
+    transform: translateX(-50%);
+  }
+  .kalypsot1:after,
+  .kalypsot1 bor:before,
+  .kalypsot1 con:after,
+  .kalypsot1 incon:after {
+    display: none;
+  }
+  .kalypsot1 bor,
+  .kalypsot1 con {
+    padding: 0;
+    background: none;
+    box-shadow: none;
+    filter: none;
+  }
+  .kalypsot1 incon {
+    padding: 0;
+    background: none;
+    border: none;
+    font-size: inherit;
+    color: inherit;
+  }
+  .kalypsot1 incon b,
+  .kalypsot1 incon .mycode_b {
+    font-size: inherit;
+    font-weight: bold;
+    line-height: inherit;
+    color: inherit;
+    background: none;
+    filter: none;
+  }
+  .kalypsot1 incon > b:last-of-type {
+    margin: 0;
+    padding: 0;
+    font-size: 30px;
+    line-height: 1.2;
+    text-align: center;
+  }
+}
