@@ -90,8 +90,8 @@
 .tiernant1 art:before {
   content: '';
   position: absolute;
-  top: 13px;
-  right: -26px;
+  top: 4px;
+  right: -37px;
   z-index: 3;
   width: 266px;
   height: 271px;
