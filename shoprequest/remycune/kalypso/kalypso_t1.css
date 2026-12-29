@@ -57,10 +57,7 @@
   inset: 0;
   z-index: 1;
   background:
-    radial-gradient(ellipse 120px 80px at 93% 745px, #a0a7ba 55%, transparent),
-    radial-gradient(ellipse 190px 26px at 50% 772px, #a0a7ba 60%, transparent),
-    linear-gradient(to bottom, transparent 720px, #a0a7ba 790px, #7a829c 900px, #4f5675 1050px, #353a55);
-  box-shadow: inset 0 0 20px #c9d6ee;
+    radial-gradient(120px 80px at 93% 745px, #a0a7ba 55%, #0000), radial-gradient(190px 26px at 50% 772px, #a0a7ba 60%, #0000), linear-gradient(#0000 720px, #a3acbe 790px, #8993ab 1050px);
   pointer-events: none;
 }
 .kalypsot1 inbor { display: block; }
@@ -75,7 +72,7 @@
   border-top: none;
   border-image: linear-gradient(to bottom, transparent, #ffffff, #c9d6ee) 1;
   text-align: justify;
-  font-size: 11px;
+  font-size: 14px;
   line-height: 1.2;
   color: #fff;
 }
@@ -83,14 +80,14 @@
 .kalypsot1 incon b,
 .kalypsot1 incon .mycode_b {
   font-family: "Cormorant Garamond", serif;
-  font-size: 14px;
+  font-size: 16px;
   font-weight: 700;
   line-height: 1;
   color: transparent;
   background: linear-gradient(to bottom, #ffe1e4, #f0a6a6);
   -webkit-background-clip: text;
   background-clip: text;
-  filter: drop-shadow(0 0 1px #000c) drop-shadow(0 0 1px #000c);
+  filter: drop-shadow(0 0 1px #9742becc) drop-shadow(0 0 1px #000c);
 }
 .kalypsot1 incon > b:last-of-type {
   display: block;
