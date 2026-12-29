@@ -56,8 +56,7 @@
   position: absolute;
   inset: 0;
   z-index: 1;
-  background:
-    radial-gradient(120px 80px at 93% 745px, #a0a7ba 55%, #0000), radial-gradient(190px 26px at 50% 772px, #a0a7ba 60%, #0000), linear-gradient(#0000 720px, #a3acbe 790px, #8993ab 1050px);
+  background: linear-gradient(#0000 720px, #a0a7ba 790px, #353a55 1050px);
   pointer-events: none;
 }
 .kalypsot1 inbor { display: block; }
