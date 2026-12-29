@@ -28,14 +28,14 @@
   position: relative;
   box-sizing: border-box;
   padding: 9px;
-  filter: drop-shadow(1px 1px 2px #1c1f33);
+  filter: drop-shadow(1px 1px 1px #1c1f33ad);
 }
 .kalypsot1 bor:before {
   content: '';
   position: absolute;
   inset: 0;
   padding: 2px;
-  background: linear-gradient(to bottom, #ffffff, #c9d6ee 35%, #a0a7ba 70%, #6f7896);
+  background: linear-gradient(to bottom, #fff, #c9d6ee 35%, #a0a7ba 70%, #cbd0e2);
   -webkit-mask: linear-gradient(#000, #000) content-box, linear-gradient(#000, #000);
   -webkit-mask-composite: xor;
   mask: linear-gradient(#000, #000) content-box exclude, linear-gradient(#000, #000);
@@ -56,7 +56,7 @@
   position: absolute;
   inset: 0;
   z-index: 1;
-  background: linear-gradient(#0000 720px, #a0a7ba 790px, #929dbe 1050px);
+  background: linear-gradient(#0000 720px, #9ea4b6 790px, #a7adc1 1050px);
   pointer-events: none;
 }
 .kalypsot1 inbor { display: block; }
@@ -66,7 +66,7 @@
   box-sizing: border-box;
   z-index: 6;
   padding: 50px 20px 0;
-  background: linear-gradient(to bottom, #0000 15%, #4a527a80);
+  background: linear-gradient(to bottom, #0000 15%, #748ea4a1);
   border: 2px solid;
   border-top: none;
   border-image: linear-gradient(to bottom, transparent, #ffffff, #c9d6ee) 1;
@@ -86,13 +86,13 @@
   background: linear-gradient(to bottom, #ffe1e4, #f0a6a6);
   -webkit-background-clip: text;
   background-clip: text;
-  filter: drop-shadow(0 0 1px #9742becc) drop-shadow(0 0 1px #000c);
+  filter: drop-shadow(0 0 1px #9742becc) drop-shadow(0 0 1px #67444ecc);
 }
 .kalypsot1 incon > b:last-of-type {
   display: block;
   position: relative;
   margin: 0;
-  padding: 22px 0 14px;
+  padding: 22px 0 16px;
   line-height: 48px;
   text-align: center;
   font-family: "Corinthia", cursive;
