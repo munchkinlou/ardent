@@ -71,7 +71,7 @@
   position: relative;
   box-sizing: border-box;
   min-height: 400px;
-  padding: 30px 30px 90px;
+  padding: 20px 30px 90px;
   border-radius: 4px;
   background: linear-gradient(to bottom, #3d1616ed, #241010f2);
   box-shadow: inset 0 0 10px #140808;
@@ -90,8 +90,8 @@
 .tiernant1 art:before {
   content: '';
   position: absolute;
-  top: -3px;
-  right: -34px;
+  top: 13px;
+  right: -26px;
   z-index: 3;
   width: 266px;
   height: 271px;
@@ -103,7 +103,7 @@
 .tiernant1 inbor:after {
   content: '';
   position: absolute;
-  top: 24px;
+  top: 36px;
   right: 30px;
   width: 210px;
   height: 260px;
@@ -117,7 +117,7 @@
 .tiernant1 incon:after {
   content: '';
   position: absolute;
-  bottom: 63px;
+  bottom: 76px;
   left: 0;
   z-index: 5;
   width: 100%;
@@ -144,7 +144,7 @@
 .tiernant1 incon > b:last-of-type {
   display: block;
   position: absolute;
-  bottom: 10px;
+  bottom: 5px;
   left: 0;
   width: 100%;
   box-sizing: border-box;
