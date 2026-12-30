@@ -117,11 +117,11 @@
 .indirat1 incon::before {
   content: '';
   position: absolute;
-  top: 429px;
+  top: 437px;
   left: 50%;
   transform: translateX(-50%);
   width: 100%;
-  height: 55px;
+  height: 49px;
   --di: url('https://ik.imagekit.io/arl60/Ardent/assets/divi2.png?updatedAt=1791305290566');
   background: var(--di) center / contain no-repeat;
   filter: brightness(0) invert(65%) sepia(58%) saturate(1638%) hue-rotate(331deg) brightness(145%) contrast(58%) drop-shadow(1px 2px 2px #000c);
