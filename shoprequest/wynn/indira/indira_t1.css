@@ -10,7 +10,7 @@
   box-sizing: border-box;
   overflow: visible;
   font-family: "EB Garamond", serif;
-  filter: drop-shadow(0 0 2px #000000ad);
+  filter: drop-shadow(0 0 2px #000000e0);
 }
 .indirat1:after{
   content:'code by andy';
@@ -18,7 +18,7 @@
   font-family: "Unica One", sans-serif;
   text-align: right;
   width: 216px;
-  right: -22px;
+  right: -19px;
   bottom: 177px;
   transform: rotate(90deg);
 }
@@ -40,10 +40,9 @@
   width: 600px;
   margin: 0 auto;
   padding: 2px;
-  background: linear-gradient(to bottom, #6b4e2a, #d9bf86 50%, #6b4e2a);
+  background: linear-gradient(to bottom, #fff, #d9bf86 50%, #fff4e6);
   border-radius: 0;
   overflow: hidden;
-  box-shadow: 2px 2px 3px black, 1px 1px 2px black;
 }
 .indirat1 con {
   display: block;
@@ -53,7 +52,7 @@
   padding: 10px;
   margin: 0 auto;
   border-radius: inherit;
-  background: linear-gradient(to bottom, #e9c9d9 20%, #2a2463, #c9a8e0 80%);
+  background: linear-gradient(to bottom, #e9c9d9 20%, #736bc7, #c9a8e0 80%);
 }
 .indirat1 inbor {
   display: block;
