@@ -63,10 +63,8 @@
   background:
     var(--pearlstop) top / 100% 295px no-repeat,
     var(--pearlsbot) bottom / 100% 295px no-repeat,
-    radial-gradient(circle at 40% 40%, #fff 0 .8px, #f3eef4 1.6px, #b9adc8 2.8px, #ffffff38 3.2px, transparent 4px) 0 0 / 7px 9px repeat-y,
-    radial-gradient(circle at 40% 40%, #fff 0 .8px, #f3eef4 1.6px, #b9adc8 2.8px, #ffffff38 3.2px, transparent 4px) 100% 0 / 7px 9px repeat-y,
-    radial-gradient(circle, #ece4f2 1.2px, transparent 1.8px) 0 4.5px / 7px 9px repeat-y,
-    radial-gradient(circle, #ece4f2 1.2px, transparent 1.8px) 100% 4.5px / 7px 9px repeat-y;
+    radial-gradient(circle, #f3eef4 3px, transparent 3.5px) 0 0 / 7px 9px repeat-y,
+    radial-gradient(circle, #f3eef4 3px, transparent 3.5px) 100% 0 / 7px 9px repeat-y;
 }
 .indirat1 incon {
   display: block;
